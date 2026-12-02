@@ -1,21 +1,21 @@
-export const SITE_DOMAIN = 'buytarkovcheats.net';
+export const SITE_DOMAIN = 'buyr6cheats.net';
 /** Canonical HTTPS origin for sitemaps, IndexNow, and Search Console — must match the live Worker custom domain. */
 export const SITE_URL = `https://${SITE_DOMAIN}`;
 export const CANONICAL_SITE_ORIGIN = SITE_URL;
 /** Square mark (JSON-LD, compact UI). Regenerate: npm run brand:icons */
 export const SITE_LOGO = '/logo.svg';
 /** Wide header/footer wordmark (transparent PNG). Regenerate: npm run brand:icons */
-export const SITE_WORDMARK = '/brand/tarkov-wordmark.png';
+export const SITE_WORDMARK = '/brand/r6-wordmark.png';
 /** Navbar + mobile drawer primary logo (full mark + lettering) */
 export const SITE_MARK_IMAGE = SITE_WORDMARK;
 /** Navbar pill icon (square mark from brand source). Regenerate: npm run brand:icons */
 export const SITE_NAV_MARK = '/favicon-192.png';
-/** Navbar hover wordmark — cropped TARKOV lettering from brand source */
-export const SITE_NAV_WORDMARK = '/brand/tarkov-nav-wordmark.png';
+/** Navbar hover wordmark — cropped R6 lettering from brand source */
+export const SITE_NAV_WORDMARK = '/brand/r6-nav-wordmark.png';
 /** Forum sidebar square mark */
 export const FORUM_LOGO = SITE_NAV_MARK;
-export const PRODUCT_BASE = '/products/tarkov-hacks/';
-export const TITLE_PREFIX = 'Escape from Tarkov Hacks';
+export const PRODUCT_BASE = '/products/r6-hacks/';
+export const TITLE_PREFIX = "Tom Clancy’s Rainbow Six Siege Hacks";
 export const SUPPORT_EMAIL = `support@${SITE_DOMAIN}`;
 /** Support invite for support tickets. Override with PUBLIC_DISCORD_URL. */
 export const DISCORD_URL =

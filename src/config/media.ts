@@ -1,28 +1,26 @@
-/** Canonical Escape from Tarkov hero & blog imagery (Supabase seo-media-library / tarkov). */
-export const TARKOV_SUPABASE_IMAGES = [
-  'https://ooszazcwzmwhitdxwtom.supabase.co/storage/v1/object/public/seo-media-library/tarkov/cca2201a-cc10-4e8d-8111-5846274d9396/1795973876924-bcf76p-i-tried-the-best-tarkov-cheat-2-6-screenshot.webp',
-  'https://ooszazcwzmwhitdxwtom.supabase.co/storage/v1/object/public/seo-media-library/tarkov/cca2201a-cc10-4e8d-8111-5846274d9396/1795973851358-lh7px1-i-tried-the-best-tarkov-cheat-3-12-screenshot.webp',
-  'https://ooszazcwzmwhitdxwtom.supabase.co/storage/v1/object/public/seo-media-library/tarkov/cca2201a-cc10-4e8d-8111-5846274d9396/1795973827871-60cbqf-i-tried-the-best-tarkov-cheat-3-20-screenshot.webp',
-  'https://ooszazcwzmwhitdxwtom.supabase.co/storage/v1/object/public/seo-media-library/tarkov/a9f4c0ff-33ca-4a16-975b-30648c04cb8c/1794650282570-d0xc5g-first-person-warehouse-esp-encounter.webp',
-  'https://ooszazcwzmwhitdxwtom.supabase.co/storage/v1/object/public/seo-media-library/tarkov/17b9a1bf-b085-4c30-aa99-c77f87181cc5/1794424763252-8qceyr-tactical-warehouse-sightline.webp',
-  'https://ooszazcwzmwhitdxwtom.supabase.co/storage/v1/object/public/seo-media-library/tarkov/a0f5bd09-1a27-4419-abd8-b568665f8a40/1794263462907-9g6dw1-voltkeys-eft-cheating-with-best-firmware-and-cheat-jhvvsutx23e-873x491-2m34s.webp',
-  'https://ooszazcwzmwhitdxwtom.supabase.co/storage/v1/object/public/seo-media-library/tarkov/c7f7b806-cb3e-4eea-8fa1-eca85c479073/1793620107713-f70bow-levo-escapefromtarkov-2-aimbot.webp',
-  'https://ooszazcwzmwhitdxwtom.supabase.co/storage/v1/object/public/seo-media-library/tarkov/c7f7b806-cb3e-4eea-8fa1-eca85c479073/1793620106865-4q7gvn-zadeyo-escapefromtarkov-4-misc.webp',
-  'https://ooszazcwzmwhitdxwtom.supabase.co/storage/v1/object/public/seo-media-library/tarkov/c7f7b806-cb3e-4eea-8fa1-eca85c479073/1793620104474-r45hnh-zadeyo-escapefromtarkov-1-visuals.webp',
+/** Canonical Tom Clancy’s Rainbow Six Siege hero & blog imagery (Supabase seo-media-library / r6). */
+export const R6_SUPABASE_IMAGES = [
+  'https://ooszazcwzmwhitdxwtom.supabase.co/storage/v1/object/public/seo-media-library/r6/225f6a30-6122-4c29-9cf0-e9e2b7459c9b/1796202781676-qg5cpl-img1.webp',
+  'https://ooszazcwzmwhitdxwtom.supabase.co/storage/v1/object/public/seo-media-library/r6/225f6a30-6122-4c29-9cf0-e9e2b7459c9b/1796202853902-5sni3y-img2.webp',
+  'https://ooszazcwzmwhitdxwtom.supabase.co/storage/v1/object/public/seo-media-library/r6/225f6a30-6122-4c29-9cf0-e9e2b7459c9b/1796202791162-it7cw6-img3.webp',
+  'https://ooszazcwzmwhitdxwtom.supabase.co/storage/v1/object/public/seo-media-library/r6/225f6a30-6122-4c29-9cf0-e9e2b7459c9b/1796202801809-t5pb37-img4.webp',
+  'https://ooszazcwzmwhitdxwtom.supabase.co/storage/v1/object/public/seo-media-library/r6/c7f7b806-cb3e-4eea-8fa1-eca85c479073/1793619884081-hhf4k2-levo-rainbowsixsiege-1-visuals.webp',
+  'https://ooszazcwzmwhitdxwtom.supabase.co/storage/v1/object/public/seo-media-library/r6/f8fb1df6-697d-4d9b-b239-91326d061bf8/1793466989730-wh94c1-1.webp',
+  'https://ooszazcwzmwhitdxwtom.supabase.co/storage/v1/object/public/seo-media-library/r6/f8fb1df6-697d-4d9b-b239-91326d061bf8/1793466995758-0n86gr-2.webp',
 ] as const;
 
 /** Local hero asset (optional blog/OG pool). */
-export const TARKOV_HERO_LOCAL_GAMEPLAY = '/images/hero/tarkov-gameplay-shot.png';
+export const R6_HERO_LOCAL_GAMEPLAY = '/images/hero/r6-gameplay-shot.png';
 
-/** @deprecated Use TARKOV_SUPABASE_IMAGES — kept for productGallery import name. */
-export const TARKOV_HERO_IMAGES = TARKOV_SUPABASE_IMAGES;
+/** @deprecated Use R6_SUPABASE_IMAGES — kept for productGallery import name. */
+export const R6_HERO_IMAGES = R6_SUPABASE_IMAGES;
 
 /** Pool for blog fallbacks — Supabase only (local paths need prebuilt -{width}.webp). */
-export const TARKOV_MEDIA_URLS: readonly string[] = [...TARKOV_SUPABASE_IMAGES];
+export const R6_MEDIA_URLS: readonly string[] = [...R6_SUPABASE_IMAGES];
 
-/** Blog cards & article heroes — stable Escape from Tarkov screenshot per slug from your Supabase library. */
+/** Blog cards & article heroes — stable Tom Clancy’s Rainbow Six Siege screenshot per slug from your Supabase library. */
 export function resolveBlogPostImage(slug: string): string {
-  return tarkovBlogImageForSlug(slug);
+  return r6BlogImageForSlug(slug);
 }
 
 export interface HeroCarouselSlide {
@@ -32,61 +30,49 @@ export interface HeroCarouselSlide {
   captionDesc: string;
 }
 
-/** Homepage hero carousel — all nine Supabase Escape from Tarkov screenshots. */
+/** Homepage hero carousel — Supabase Rainbow Six Siege screenshots. */
 export const HERO_CAROUSEL_SLIDES: HeroCarouselSlide[] = [
   {
-    src: TARKOV_SUPABASE_IMAGES[3]!,
-    alt: 'First-person warehouse firefight with Escape from Tarkov ESP markers',
-    caption: 'Warehouse ESP',
-    captionDesc: 'See contacts before you swing on Factory and reserve loot runs.',
+    src: R6_SUPABASE_IMAGES[0]!,
+    alt: 'Rainbow Six Siege ranked match with ESP overlay on PC',
+    caption: 'Ranked reads',
+    captionDesc: 'See defenders and gadgets before you swing on site.',
   },
   {
-    src: TARKOV_SUPABASE_IMAGES[4]!,
-    alt: 'Tactical warehouse sightlines in Escape from Tarkov with overlay callouts',
-    caption: 'Sightline reads',
-    captionDesc: 'Hold angles knowing who is pushing the far aisle.',
+    src: R6_SUPABASE_IMAGES[1]!,
+    alt: 'Rainbow Six Siege gameplay screenshot with cheat awareness overlay',
+    caption: 'Site awareness',
+    captionDesc: 'Track attackers and utility while you hold an angle.',
   },
   {
-    src: TARKOV_SUPABASE_IMAGES[1]!,
-    alt: 'Escape from Tarkov Lite ESP boxes on an outdoor raid screenshot',
-    caption: 'Outdoor awareness',
-    captionDesc: 'Distance caps and team colors for mixed PMC and Scav raids.',
+    src: R6_SUPABASE_IMAGES[2]!,
+    alt: 'Close-quarters Rainbow Six Siege engagement with on-screen ESP',
+    caption: 'Close fights',
+    captionDesc: 'Pair Lite callouts with Pro aim help when trades collapse.',
   },
   {
-    src: TARKOV_SUPABASE_IMAGES[0]!,
-    alt: 'Escape from Tarkov cheat overlay during a mid-raid firefight on PC',
-    caption: 'Live raid overlay',
+    src: R6_SUPABASE_IMAGES[3]!,
+    alt: 'Rainbow Six Siege map control with ESP and distance tags',
+    caption: 'Map control',
+    captionDesc: 'Hold rotates and flanks with radar plus on-screen tags.',
+  },
+  {
+    src: R6_SUPABASE_IMAGES[4]!,
+    alt: 'Rainbow Six Siege player ESP and visuals from the Lite loader',
+    caption: 'Lite visuals',
+    captionDesc: 'Player boxes, distance, and HUD tags tuned for long sessions.',
+  },
+  {
+    src: R6_SUPABASE_IMAGES[5]!,
+    alt: 'Rainbow Six Siege live match with external overlay on Windows',
+    caption: 'Live match overlay',
     captionDesc: 'ESP and radar stack for matchmaking queues on Windows.',
   },
   {
-    src: TARKOV_SUPABASE_IMAGES[2]!,
-    alt: 'Escape from Tarkov overlay during a close-range engagement',
-    caption: 'Close fights',
-    captionDesc: 'Pair Lite reads with Pro aim help when trades get messy.',
-  },
-  {
-    src: TARKOV_SUPABASE_IMAGES[8]!,
-    alt: 'Escape from Tarkov player ESP and visuals overlay on a live raid screenshot',
-    caption: 'Lite visuals',
-    captionDesc: 'Player boxes, distance, and HUD tags tuned for long PMC sessions.',
-  },
-  {
-    src: TARKOV_SUPABASE_IMAGES[6]!,
-    alt: 'Escape from Tarkov aimbot menu with FOV and smoothing on PC',
-    caption: 'Pro aimbot',
+    src: R6_SUPABASE_IMAGES[6]!,
+    alt: 'Rainbow Six Siege Pro combat overlay during a firefight on PC',
+    caption: 'Pro combat stack',
     captionDesc: 'Soft aim, bone priority, and recoil profiles from the portal loader.',
-  },
-  {
-    src: TARKOV_SUPABASE_IMAGES[7]!,
-    alt: 'Escape from Tarkov misc cheat modules on the desktop loader',
-    caption: 'Portal modules',
-    captionDesc: 'Toggle ESP, radar, and assist tools from one loader UI.',
-  },
-  {
-    src: TARKOV_SUPABASE_IMAGES[5]!,
-    alt: 'Escape from Tarkov external loader running on PC with gameplay preview',
-    caption: 'Loader in action',
-    captionDesc: 'External overlay on top of live Tarkov—status-checked after every patch.',
   },
 ];
 
@@ -94,19 +80,19 @@ export const HERO_CAROUSEL_SLIDES: HeroCarouselSlide[] = [
 export const PRIMARY_HERO_IMAGE = HERO_CAROUSEL_SLIDES[0]!.src;
 
 /** ESP-heavy shot for pages that want cheat-overlay art in OG cards. */
-export const OG_ESP_HERO_IMAGE = TARKOV_SUPABASE_IMAGES[3]!;
+export const OG_ESP_HERO_IMAGE = R6_SUPABASE_IMAGES[4]!;
 
 /** Stable cover per blog slug (cycles Supabase library). */
-export function tarkovBlogImageForSlug(slug: string): string {
+export function r6BlogImageForSlug(slug: string): string {
   let hash = 0;
   for (let i = 0; i < slug.length; i++) {
     hash = (hash * 31 + slug.charCodeAt(i)) >>> 0;
   }
-  const index = hash % TARKOV_MEDIA_URLS.length;
-  return TARKOV_MEDIA_URLS[index]!;
+  const index = hash % R6_MEDIA_URLS.length;
+  return R6_MEDIA_URLS[index]!;
 }
 
-/** @deprecated Use tarkovBlogImageForSlug */
-export function tarkovCoverForSlug(slug: string): string {
-  return tarkovBlogImageForSlug(slug);
+/** @deprecated Use r6BlogImageForSlug */
+export function r6CoverForSlug(slug: string): string {
+  return r6BlogImageForSlug(slug);
 }

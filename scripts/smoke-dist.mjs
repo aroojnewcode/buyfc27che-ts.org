@@ -33,7 +33,7 @@ if (fs.existsSync(robotsPath)) {
 const sitemapPath = mustExist('sitemap-index.xml');
 if (fs.existsSync(sitemapPath)) {
   const xml = fs.readFileSync(sitemapPath, 'utf8');
-  if (!xml.includes('https://buytarkovcheats.net/sitemap-')) {
+  if (!xml.includes('https://buyr6cheats.net/sitemap-')) {
     failures.push('sitemap-index.xml missing HTTPS child sitemaps');
   }
 }
@@ -49,8 +49,8 @@ if (fs.existsSync(llmsPath)) {
 const home = path.join(dist, 'index.html');
 if (fs.existsSync(home)) {
   const html = fs.readFileSync(home, 'utf8');
-  if (!html.includes('rel="canonical" href="https://buytarkovcheats.net/"')) {
-    failures.push('home canonical missing https://buytarkovcheats.net/');
+  if (!html.includes('rel="canonical" href="https://buyr6cheats.net/"')) {
+    failures.push('home canonical missing https://buyr6cheats.net/');
   }
   if (!html.includes('name="robots" content="index, follow')) {
     failures.push('home missing index,follow robots');

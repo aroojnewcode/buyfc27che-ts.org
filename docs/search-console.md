@@ -1,4 +1,4 @@
-# Search Console workflow (buytarkovcheats.net)
+# Search Console workflow (buyr6cheats.net)
 
 First-time setup (env, HTML tag verify, sitemap): [`SITEMAP-AND-VERIFICATION.md`](SITEMAP-AND-VERIFICATION.md).
 
@@ -6,8 +6,8 @@ Use this checklist after each content or SEO deploy.
 
 ## Property & sitemap
 
-1. Open [Google Search Console](https://search.google.com/search-console) and add the **domain** property for `buytarkovcheats.net` if it is not already there.
-2. Under **Sitemaps**, submit: `https://buytarkovcheats.net/sitemap-index.xml`
+1. Open [Google Search Console](https://search.google.com/search-console) and add the **domain** property for `buyr6cheats.net` if it is not already there.
+2. Under **Sitemaps**, submit: `https://buyr6cheats.net/sitemap-index.xml`
 3. Confirm the sitemap reports success (no “couldn’t fetch” errors).
 
 ## After deploy
@@ -20,9 +20,9 @@ Use this checklist after each content or SEO deploy.
 
 | Intent | Primary URL |
 |--------|-------------|
-| Escape from Tarkov hacks, Escape from Tarkov hacks | `/` |
-| Pro aimbot tier | `/products/tarkov-hacks/pro/` |
-| hwid, skin changer | `/products/tarkov-hacks/utilities/` |
+| Rainbow Six Siege hacks, Rainbow Six Siege hacks | `/` |
+| Pro aimbot tier | `/products/r6-hacks/pro/` |
+| hwid, skin changer | `/products/r6-hacks/utilities/` |
 | setup / patch day | `/blog/` |
 | FAQ | `/faq/` |
 

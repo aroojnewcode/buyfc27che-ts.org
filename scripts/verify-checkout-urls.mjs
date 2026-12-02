@@ -1,5 +1,5 @@
 import {
-  TARKOV_CHECKOUT_URL,
+  R6_CHECKOUT_URL,
   HWID_SPOOFER_CHECKOUT_URL,
   UGC_CHECKOUT_URL,
   CLOUD_DMA_CHECKOUT_URL,
@@ -8,7 +8,7 @@ import {
 } from '../src/config/checkout-redirects.mjs';
 
 const expected = {
-  tarkov: 'https://zadeyo.com/go/RIJA?to=%2Fproducts%2Fescape-from-tarkov&sf=zadeyo',
+  r6: 'https://zadeyo.com/go/RIJA?to=%2Fproducts%2Frainbow-six-siege&sf=zadeyo',
   skinChanger: 'https://zadeyo.com/go/RIJA?to=%2Fproducts%2Fskin-changer&sf=zadeyo',
   hwidSpoofer: 'https://zadeyo.com/go/RIJA?to=%2Fproducts%2Fhwid-spoofer&sf=zadeyo',
   ugc: 'https://zadeyo.com/go/RIJA?to=%2Fproducts%2Fugc&sf=zadeyo',
@@ -24,7 +24,7 @@ for (const [key, url] of Object.entries(expected)) {
 }
 
 const singles = [
-  ['TARKOV_CHECKOUT_URL', TARKOV_CHECKOUT_URL, expected.tarkov],
+  ['R6_CHECKOUT_URL', R6_CHECKOUT_URL, expected.r6],
   ['SKIN_CHANGER_CHECKOUT_URL', SKIN_CHANGER_CHECKOUT_URL, expected.skinChanger],
   ['HWID_SPOOFER_CHECKOUT_URL', HWID_SPOOFER_CHECKOUT_URL, expected.hwidSpoofer],
   ['UGC_CHECKOUT_URL', UGC_CHECKOUT_URL, expected.ugc],

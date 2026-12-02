@@ -27,7 +27,7 @@ export const GA_MEASUREMENT_ID =
   normalizeGaId(SITE_GA_MEASUREMENT_ID) ??
   undefined;
 
-/** @example @buytarkovcheats */
+/** @example @buyr6cheats */
 export const TWITTER_SITE = import.meta.env.PUBLIC_TWITTER_SITE as string | undefined;
 
 export const TWITTER_CREATOR = import.meta.env.PUBLIC_TWITTER_CREATOR as string | undefined;
@@ -39,8 +39,20 @@ export function getOrganizationSameAs(): string[] {
     ?.split(',')
     .map((entry) => entry.trim())
     .filter(Boolean);
-  if (fromEnv?.length) return fromEnv;
-  return DISCORD_URL ? [DISCORD_URL] : [];
+  const brandPage = canonicalUrl('/brand/');
+  const defaults = [brandPage, ...(DISCORD_URL ? [DISCORD_URL] : [])];
+  if (fromEnv?.length) {
+    const seen = new Set<string>();
+    const merged: string[] = [];
+    for (const u of [...fromEnv, ...defaults]) {
+      const key = u.toLowerCase();
+      if (seen.has(key)) continue;
+      seen.add(key);
+      merged.push(u);
+    }
+    return merged;
+  }
+  return defaults;
 }
 
 export const INDEXNOW_KEY = import.meta.env.INDEXNOW_KEY as string | undefined;

@@ -8,7 +8,7 @@ import { breadcrumbSchema, itemListSchema, webPageSchema } from '../../../utils/
 import Breadcrumbs from '../../../components/Breadcrumbs.astro';
 import CatalogCard from '../../../components/CatalogCard.astro';
 import ProductHubCompare from '../../../components/ProductHubCompare.astro';
-import TarkovCheatVsLegit from '../../../components/TarkovCheatVsLegit.astro';
+import R6CheatVsLegit from '../../../components/R6CheatVsLegit.astro';
 import SeoRelatedLinks from '../../../components/SeoRelatedLinks.astro';
 import { productPath } from '../../../utils/path';
 import { cheatTierIcons, productCategoryIcons } from '../../../data/sectionIcons';
@@ -17,8 +17,8 @@ import { PRODUCT_HUB_H1 } from '../../../config/homeCopy';
 import type { ProductPage } from '../../../data/products';
 import type { IconName } from '../../../components/icons/types';
 
-const seo = resolvePageSeo('/products/tarkov-hacks/');
-const seoEntry = getPageSeoEntry('/products/tarkov-hacks/');
+const seo = resolvePageSeo('/products/r6-hacks/');
+const seoEntry = getPageSeoEntry('/products/r6-hacks/');
 const hubH1 = seoEntry?.h1 ?? PRODUCT_HUB_H1;
 
 const breadcrumbs = [
@@ -75,7 +75,7 @@ const hubBuyLabels: Record<string, string> = {
     webPageSchema({
       name: hubH1,
       description: seo.description,
-      url: '/products/tarkov-hacks/',
+      url: '/products/r6-hacks/',
     }),
     breadcrumbSchema(breadcrumbs),
     itemListSchema(
@@ -93,16 +93,9 @@ const hubBuyLabels: Record<string, string> = {
       <header class="products-hub__hero products-hub__hero--ref mt-6 max-w-3xl">
         <PageHeading title={hubH1} variant="page" class="page-heading--products-hub" />
         <p class="products-hub__hero-lede mt-4 text-base leading-relaxed text-muted-foreground md:text-lg">
-          Compare Escape from Tarkov cheat tiers on one page: Lite ESP and radar, Pro aim modules, plus HWID spoofer, UGC, skin
-          preview, and Cloud DMA. Combat tiers ship through an external loader and buyer portal—see{' '}
-          <a href="/blog/external/" class="text-primary hover:underline">external vs internal cheats</a> if that wording
-          is new. Each card opens its own checkout. Full module list:{' '}
-          <a href="/blog/tarkov-hacks-features/" class="text-primary hover:underline">features guide</a>. Mode labels:{' '}
-          <a href="/blog/tarkov-modes-guide/" class="text-primary hover:underline">mode glossary</a>.
-          Check{' '}
-          <a href="/status/" class="text-primary hover:underline">live cheat status</a> and{' '}
-          <a href="/blog/ban-risk-official/" class="text-primary hover:underline">ban risk</a> before you buy—we do not promise
-          permanent undetected access.
+          Explore Rainbow Six Siege cheats with Lite ESP and radar, Pro aim modules, HWID spoofer, UGC, skin preview, and Cloud
+          DMA. Compare features, check live status and ban risks, and choose the tier that suits your needs. Combat tiers use an
+          external loader and buyer portal, with separate checkout for each option.
         </p>
       </header>
 
@@ -131,7 +124,7 @@ const hubBuyLabels: Record<string, string> = {
           }
       </div>
 
-      <TarkovCheatVsLegit class="mt-14 md:mt-16" />
+      <R6CheatVsLegit class="mt-14 md:mt-16" />
 
       <ProductHubCompare class="mt-14 md:mt-16" />
 

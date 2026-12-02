@@ -32,4 +32,4 @@ Disallow: /go/
 Disallow: /404.html
 Disallow: /404/
 
-Sitemap: https://buytarkovcheats.net/sitemap-index.xml
+Sitemap: https://buyr6cheats.net/sitemap-index.xml

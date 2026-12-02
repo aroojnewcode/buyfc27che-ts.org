@@ -1,54 +1,72 @@
 {
   "market": "global_english",
-  "updated": "2026-11-27",
+  "updated": "2026-12-02",
   "p1": [
-  {
-    "keyword": "tarkov radar hack",
-    "url": "/products/tarkov-hacks/lite/",
-    "intent": "commercial"
-  },
-  {
-    "keyword": "minimap esp tarkov",
-    "url": "/blog/esp/",
-    "intent": "informational"
-  },
-  {
-    "keyword": "tarkov triggerbot settings",
-    "url": "/blog/script/",
-    "intent": "informational"
-  },
-  {
-    "keyword": "tarkov dma cheats",
-    "url": "/products/tarkov-hacks/cloud-dma/",
-    "intent": "commercial"
-  },
-  {
-    "keyword": "cloud dma tarkov",
-    "url": "/products/tarkov-hacks/cloud-dma/",
-    "intent": "commercial"
-  }
-],
+    {
+      "keyword": "r6 radar hack",
+      "url": "/products/r6-hacks/lite/",
+      "intent": "commercial"
+    },
+    {
+      "keyword": "minimap esp r6",
+      "url": "/blog/r6-esp-explained/",
+      "intent": "informational"
+    },
+    {
+      "keyword": "gadget esp r6",
+      "url": "/blog/r6-loot-esp/",
+      "intent": "informational"
+    },
+    {
+      "keyword": "r6 triggerbot settings",
+      "url": "/blog/script/",
+      "intent": "informational"
+    },
+    {
+      "keyword": "r6 dma cheats",
+      "url": "/products/r6-hacks/cloud-dma/",
+      "intent": "commercial"
+    },
+    {
+      "keyword": "cloud dma r6",
+      "url": "/products/r6-hacks/cloud-dma/",
+      "intent": "commercial"
+    },
+    {
+      "keyword": "operator ability esp r6",
+      "url": "/products/r6-hacks/lite/",
+      "intent": "commercial"
+    },
+    {
+      "keyword": "streamproof obs r6",
+      "url": "/blog/stream-proof/",
+      "intent": "informational"
+    }
+  ],
   "p2": [
-  "aimbot vs esp vs wallhack"
-],
-  "added_on_site_2026_11_27": [
-  "tarkov weapon esp",
-  "tarkov deathbox esp",
-  "tarkov map hack",
-  "tarkov no recoil",
-  "best tarkov cheats 2026",
-  "tarkov skeleton esp",
-  "tarkov box esp",
-  "tarkov soft aim settings",
-  "javelin tarkov cheats",
-  "tarkov hack price",
-  "shield esp tarkov",
-  "health bar esp tarkov",
-  "undetected tarkov cheats",
-  "undetected tarkov hacks"
-],
+    "aimbot vs esp vs wallhack",
+    "out of fov arrows r6",
+    "live detection status r6"
+  ],
+  "added_on_site_2026_12_02": [
+    "operator ability esp r6",
+    "camera esp r6",
+    "drone esp r6",
+    "r6 object esp",
+    "minimap esp r6",
+    "hwid reset r6",
+    "multipoint aimbot r6",
+    "streamproof geforce r6",
+    "streamproof medal r6"
+  ],
+  "removed_off_niche_2026_12_02": [
+    "quest helper r6",
+    "quest esp r6",
+    "extract esp r6",
+    "container esp r6"
+  ],
   "gsc_checklist": [
-    "Add property https://buytarkovcheats.net",
+    "Add property https://buyr6cheats.net",
     "Submit sitemap-index.xml",
     "After 14 days, export top 50 queries",
     "Compare queries to docs/seo-inventory.csv h1 column",

@@ -56,7 +56,7 @@ export const heroStatusPills: { icon: IconName; label: string }[] = [
   { icon: 'mapHack', label: 'Map Hack' },
   { icon: 'support247', label: '24/7 Support' },
   { icon: 'instantDelivery', label: 'Instant Delivery' },
-  { icon: 'raidSafe', label: 'Patch Ready' },
+  { icon: 'matchSafe', label: 'Patch Ready' },
   { icon: 'triggerBot', label: 'Trigger Bot' },
   { icon: 'boneSelect', label: 'Target priority' },
   { icon: 'liveStatus', label: 'Live Status' },
@@ -101,7 +101,7 @@ export const productAcquisitionStepIcons: IconName[] = [
 /** Product detail requirement tiles — prefer compat-style icons where mapped */
 export const productRequirementIcons: Partial<Record<IconName, IconName>> = {
   reqWindows: 'compatWindows',
-  reqTarkov: 'compatTarkov',
+  reqR6: 'compatR6',
   reqSettings: 'compatPackage',
   reqWifi: 'compatWifi',
   reqCpu: 'compatMonitor',
@@ -119,7 +119,7 @@ export function requirementDisplayIcon(icon: IconName): IconName {
 export const compatibilityIcons: IconName[] = [
   'compatWindows',
   'compatPackage',
-  'compatTarkov',
+  'compatR6',
   'compatMonitor',
   'compatRefresh',
   'compatWifi',

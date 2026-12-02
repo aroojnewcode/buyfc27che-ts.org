@@ -55,7 +55,7 @@ const breadcrumbs = [
 const related = getRelatedBlogPosts(post.slug, 3);
 const checkoutNavLabel = getBlogCheckoutLabel(post.slug);
 const productsNavLabel =
-  post.slug === 'client-tips' ? 'Open live-server feature picker' : 'Browse Escape from Tarkov products';
+  post.slug === 'client-tips' ? 'Open live-server feature picker' : 'Browse Tom Clancy’s Rainbow Six Siege products';
 const blogIndexNavLabel =
   post.slug === 'client-tips' ? 'More practice-to-live articles' : 'More checkout walkthrough articles';
 
@@ -71,9 +71,9 @@ function linkify(text: string): string {
       return `<a href="${outHref}"${rel}>${label}</a>`;
     })
     .replace(
-      /(https:\/\/(?:buytarkovcheats\.com|www\.buytarkovcheats\.com|buytarkovcheats\.net|www\.buytarkovcheats\.net)[^\s.,;)]*)/g,
+      /(https:\/\/(?:buyr6cheats\.com|www\.buyr6cheats\.com|buyr6cheats\.net|www\.buyr6cheats\.net)[^\s.,;)]*)/g,
       (_match, url: string) => {
-      const path = url.replace(/^https:\/\/(?:www\.)?(?:buytarkovcheats\.(?:com|net))/, '');
+      const path = url.replace(/^https:\/\/(?:www\.)?(?:buyr6cheats\.(?:com|net))/, '');
       const normalized = normalizeInternalPath(path);
       const href = normalized.startsWith('http') ? normalized : `${SITE_ORIGIN}${normalized}`;
       return `<a href="${href}">${url}</a>`;
@@ -123,7 +123,7 @@ const articleJsonLd = [
               <figure class="blog-article__hero">
                 <ResponsiveImage
                   src={post.image}
-                  alt={`${post.title} — Escape from Tarkov hacks guide cover`}
+                  alt={`${post.title} — Rainbow Six Siege hacks guide cover`}
                   width={960}
                   height={540}
                   loading="eager"
@@ -132,7 +132,7 @@ const articleJsonLd = [
                   class="w-full object-cover"
                 />
                 <figcaption class="sr-only">
-                  Escape from Tarkov hacks guide cover for {post.title}. Shop combat access at buytarkovcheats.net.
+                  Rainbow Six Siege hacks guide cover for {post.title}. Shop combat access at buyr6cheats.net.
                 </figcaption>
               </figure>
             ) : null
@@ -210,10 +210,10 @@ const articleJsonLd = [
           <nav class="blog-article__actions" aria-label="Continue reading">
             <Button
               as="a"
-              href={checkoutPath('tarkov')}
+              href={checkoutPath('r6')}
               variant="primary"
               aria-label={t.ui.checkoutAria}
-              {...externalLinkProps(checkoutPath('tarkov'))}
+              {...externalLinkProps(checkoutPath('r6'))}
             >
               {checkoutNavLabel}
               <Icon name="arrowRight" size={17} />

@@ -1,5 +1,5 @@
 /**
- * Generate favicon + logo assets from public/brand/tarkov-favicon-source.png
+ * Generate favicon + logo assets from public/brand/r6-favicon-source.png
  * Run: npm run brand:icons
  */
 import sharp from 'sharp';
@@ -8,9 +8,9 @@ import path from 'node:path';
 
 const root = process.cwd();
 const candidates = [
-  path.join(root, 'public/brand/tarkov-favicon-source.png'),
-  path.join(root, 'public/brand/tarkov-favicon-source.jpg'),
-  path.join(root, 'public/brand/tarkov-favicon-source.jpeg'),
+  path.join(root, 'public/brand/r6-favicon-source.png'),
+  path.join(root, 'public/brand/r6-favicon-source.jpg'),
+  path.join(root, 'public/brand/r6-favicon-source.jpeg'),
 ];
 const fromEnv = process.env.BRAND_ICON_SOURCE?.trim();
 const existing = candidates.filter((p) => existsSync(p));
@@ -65,14 +65,14 @@ function resizeLogo(pipeline, size, { sharpen = false } = {}) {
 }
 
 if (!src || !existsSync(src)) {
-  console.error('Missing brand source. Add public/brand/tarkov-favicon-source.png (or .jpg).');
+  console.error('Missing brand source. Add public/brand/r6-favicon-source.png (or .jpg).');
   process.exit(1);
 }
 
 const publicDir = path.join(root, 'public');
 mkdirSync(path.join(publicDir, 'brand'), { recursive: true });
 
-const normalizedPng = path.join(publicDir, 'brand/tarkov-favicon-source.png');
+const normalizedPng = path.join(publicDir, 'brand/r6-favicon-source.png');
 if (path.resolve(src) !== path.resolve(normalizedPng)) {
   await sharp(src).png({ compressionLevel: 9 }).toFile(normalizedPng);
 }
@@ -136,9 +136,9 @@ async function writeWordmark(relPath, ww, hh) {
 }
 
 const wordmarks = [
-  ['brand/tarkov-wordmark.png', wordmarkW, wordmarkH],
-  ['brand/tarkov-wordmark-sm.png', Math.round(wordmarkW * 0.5), Math.round(wordmarkH * 0.5)],
-  ['brand/tarkov-nav-wordmark.png', Math.round(wordmarkW * 0.675), Math.round(wordmarkH * 0.675)],
+  ['brand/r6-wordmark.png', wordmarkW, wordmarkH],
+  ['brand/r6-wordmark-sm.png', Math.round(wordmarkW * 0.5), Math.round(wordmarkH * 0.5)],
+  ['brand/r6-nav-wordmark.png', Math.round(wordmarkW * 0.675), Math.round(wordmarkH * 0.675)],
 ];
 
 for (const [rel, ww, hh] of wordmarks) {
@@ -146,7 +146,7 @@ for (const [rel, ww, hh] of wordmarks) {
 }
 
 const png256 = (await resizeLogo(brand, 256).toBuffer()).toString('base64');
-const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Escape from Tarkov Hacks">
+const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="buyr6cheats.net logo">
   <image href="data:image/png;base64,${png256}" width="256" height="256" preserveAspectRatio="xMidYMid meet"/>
 </svg>
 `;

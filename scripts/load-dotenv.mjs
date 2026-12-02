@@ -1,8 +1,8 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
-const PRODUCTION_ORIGIN = 'https://buytarkovcheats.net';
-const PRODUCTION_HOST = 'buytarkovcheats.net';
+const PRODUCTION_ORIGIN = 'https://buyr6cheats.net';
+const PRODUCTION_HOST = 'buyr6cheats.net';
 
 /** Ensure builds default to production canonicals when `.env` is empty (local preview included). */
 export function applyCanonicalDefaults() {

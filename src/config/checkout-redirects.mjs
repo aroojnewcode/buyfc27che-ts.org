@@ -4,8 +4,8 @@
  */
 
 /** Lite, Pro, hub, header, blog combat CTAs, and generic “Get access” buttons */
-export const TARKOV_CHECKOUT_URL =
-  'https://zadeyo.com/go/RIJA?to=%2Fproducts%2Fescape-from-tarkov&sf=zadeyo';
+export const R6_CHECKOUT_URL =
+  'https://zadeyo.com/go/RIJA?to=%2Fproducts%2Frainbow-six-siege&sf=zadeyo';
 
 /** HWID Spoofer product buttons only */
 export const HWID_SPOOFER_CHECKOUT_URL =
@@ -25,7 +25,7 @@ export const SKIN_CHANGER_CHECKOUT_URL =
 
 /** Checkout destinations keyed by internal product id. */
 export const CHECKOUT_URLS = {
-  tarkov: TARKOV_CHECKOUT_URL,
+  r6: R6_CHECKOUT_URL,
   skinChanger: SKIN_CHANGER_CHECKOUT_URL,
   hwidSpoofer: HWID_SPOOFER_CHECKOUT_URL,
   ugc: UGC_CHECKOUT_URL,

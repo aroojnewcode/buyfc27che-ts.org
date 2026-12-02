@@ -24,22 +24,22 @@ import {
 } from '@/components/starwind/table';
 
 const utilities = productPages.filter((p) => p.kind === 'utility');
-const seo = resolvePageSeo('/products/tarkov-hacks/utilities/');
-const seoEntry = getPageSeoEntry('/products/tarkov-hacks/utilities/');
-const utilitiesH1 = seoEntry?.h1 ?? 'Escape from Tarkov Cheat Utilities — HWID Spoofer, Appeals & Skins';
+const seo = resolvePageSeo('/products/r6-hacks/utilities/');
+const seoEntry = getPageSeoEntry('/products/r6-hacks/utilities/');
+const utilitiesH1 = seoEntry?.h1 ?? 'Rainbow Six Siege Cheat Utilities — HWID Spoofer, Appeals & Skins';
 const breadcrumbs = [
   { name: 'Home', path: '/' },
   { name: 'Products', path: productHub.path },
-  { name: 'Compare utilities', path: '/products/tarkov-hacks/utilities/' },
+  { name: 'Compare utilities', path: '/products/r6-hacks/utilities/' },
 ];
 
-const checkout = checkoutPath('tarkov');
+const checkout = checkoutPath('r6');
 const checkoutAttrs = externalLinkProps(checkout);
 
 const utilityUseCases: Record<string, string> = {
   'hwid-spoofer': 'New PC or hardware flag after a ban—reset how your machine appears before a new account.',
   ugc: 'Structured appeal and account recovery workflows when access is restricted.',
-  'unlock-all': 'Local cosmetic preview and loadouts without unlocking every Escape from Tarkov cosmetic locally.',
+  'unlock-all': 'Local cosmetic preview and loadouts without unlocking every Tom Clancy’s Rainbow Six Siege cosmetic locally.',
 };
 ---
 
@@ -50,7 +50,7 @@ const utilityUseCases: Record<string, string> = {
     webPageSchema({
       name: utilitiesH1,
       description: seo.description,
-      url: '/products/tarkov-hacks/utilities/',
+      url: '/products/r6-hacks/utilities/',
     }),
     breadcrumbSchema(breadcrumbs),
     itemListSchema(
@@ -70,7 +70,7 @@ const utilityUseCases: Record<string, string> = {
         <p class="text-lg text-muted-foreground">
           Cheat utility comparison for PC—match HWID Spoofer or account recovery recovery to your ban or appeal goal before checkout.
           For Skin preview and Unlock All, see the{' '}
-          <a href="/products/tarkov-hacks/unlock-all/" class="text-primary underline-offset-2 hover:underline">Unlock All product page</a>.
+          <a href="/products/r6-hacks/unlock-all/" class="text-primary underline-offset-2 hover:underline">Unlock All product page</a>.
         </p>
       </header>
 
@@ -79,13 +79,13 @@ const utilityUseCases: Record<string, string> = {
         <p>
           HWID Spoofer helps when BattlEye flagged your machine. Ban appeal tools organize cases when your account or hardware is restricted
           access is restricted. Cosmetic previews live on the{' '}
-          <a href="/products/tarkov-hacks/unlock-all/">Unlock All / Skin preview</a> page. Combat access (combat and utility listings)
+          <a href="/products/r6-hacks/unlock-all/">Unlock All / Skin preview</a> page. Combat access (combat and utility listings)
           are on the <a href={productHub.path}>products hub</a> when you need ESP or script.
         </p>
         <h3>How checkout works</h3>
         <p>
           Open a utility product page for screenshots and requirements, then use Get access on that page for secure
-          checkout. Need combat modules too? Compare the <a href="/products/tarkov-hacks/pro/">Pro</a> or read{' '}
+          checkout. Need combat modules too? Compare the <a href="/products/r6-hacks/pro/">Pro</a> or read{' '}
           <a href="/blog/features/">the features guide</a> before you buy.
         </p>
       </Prose>
@@ -142,7 +142,7 @@ const utilityUseCases: Record<string, string> = {
         <Button as="a" href={productHub.path} variant="outline">Back to products</Button>
       </div>
 
-      <SeoRelatedLinks title="Shop Escape from Tarkov hacks & utilities" />
+      <SeoRelatedLinks title="Shop Rainbow Six Siege hacks & utilities" />
     </div>
   </section>
 </BaseLayout>

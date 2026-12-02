@@ -29,12 +29,12 @@ const seoEntry = getPageSeoEntry(path);
 const seo = resolvePageSeo(path);
 const title = seoEntry?.title ? normalizeDocumentTitle(seoEntry.title) : seo.title;
 const description = seoEntry?.description ?? seo.description;
-const h1 = seoEntry?.h1 ?? 'Secure checkout — Escape from Tarkov products';
+const h1 = seoEntry?.h1 ?? 'Secure checkout — Tom Clancy’s Rainbow Six Siege products';
 const destination = checkoutExternalUrl(product);
 const checkoutLink = externalLinkProps(destination);
 const breadcrumbs = [
   { name: 'Home', path: '/' },
-  { name: 'Products', path: '/products/tarkov-hacks/' },
+  { name: 'Products', path: '/products/r6-hacks/' },
   { name: 'Checkout', path },
 ];
 ---
@@ -55,7 +55,7 @@ const breadcrumbs = [
       <p class="text-muted-foreground leading-relaxed">{description}</p>
     </header>
     <p class="mt-6 text-sm text-muted-foreground">
-      Checkout runs on our secure partner site. You stay on buytarkovcheats.net until you choose to continue.
+      Checkout runs on our secure partner site. You stay on buyr6cheats.net until you choose to continue.
     </p>
     <p class="mt-8">
       <a

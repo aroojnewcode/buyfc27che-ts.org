@@ -1,5 +1,5 @@
 ---
-import { sanitizePageH1 } from '../config/pageSeoTypes';
+import { displayPageH1 } from '../config/pageSeoTypes';
 import { splitPageHeading } from '../utils/pageHeading';
 
 interface Props {
@@ -7,11 +7,16 @@ interface Props {
   id?: string;
   /** hero = homepage; page = route headers; article = blog/forum posts; compact = checkout & tight layouts */
   variant?: 'hero' | 'page' | 'article' | 'compact';
+  /** Homepage hero keeps full “Rainbow Six Siege”; other routes show “R6” in H1 lines */
+  home?: boolean;
+  /** Support page keeps “hack” wording in the visible H1 */
+  support?: boolean;
   class?: string;
 }
 
-const { title, id, variant = 'page', class: className } = Astro.props;
-const { primary, secondary } = splitPageHeading(sanitizePageH1(title));
+const { title, id, variant = 'page', home = false, support = false, class: className } = Astro.props;
+const isHomeHero = home || (className?.includes('page-heading--hero-home') ?? false);
+const { primary, secondary } = splitPageHeading(displayPageH1(title, { home: isHomeHero, support }));
 ---
 
 <div

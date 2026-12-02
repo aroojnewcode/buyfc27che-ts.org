@@ -1,4 +1,4 @@
-# Complete technical SEO audit — buytarkovcheats.net (2026-12-01)
+# Complete technical SEO audit — buyr6cheats.net (2026-12-01)
 
 **Scope:** 109 built HTML routes · 84 URLs in XML sitemaps (indexable) · local `dist/` after `npm run build:lean`  
 **Method:** Automated scripts + codebase review (no UI/design changes)  
@@ -14,11 +14,11 @@
 |-------|--------|
 | `robots.txt` allows `/` for Googlebot & default `*` | ✅ |
 | `Disallow: /go/` and `/404/` (checkout stubs + error page) | ✅ |
-| Sitemap URL in robots → `https://buytarkovcheats.net/sitemap-index.xml` | ✅ |
+| Sitemap URL in robots → `https://buyr6cheats.net/sitemap-index.xml` | ✅ |
 | `llms.txt` published at `/llms.txt` + footer link | ✅ |
 | AI crawlers defined (GPTBot, ClaudeBot, etc.; CCBot blocked only) | ✅ |
 | HTTP → HTTPS 301 (worker + `run_worker_first`) | ✅ |
-| `www` → apex `buytarkovcheats.net` 301 | ✅ |
+| `www` → apex `buyr6cheats.net` 301 | ✅ |
 | HSTS (`public/_headers` + worker) | ✅ |
 | Trailing slash policy (`always`) matches canonicals | ✅ |
 | **Live** robots/sitemap fetch after deploy | ✅ `npm run seo:smoke:local` pre-deploy; run `npm run seo:smoke` on your network after deploy |
@@ -58,7 +58,7 @@
 | Open Graph + Twitter cards | ✅ |
 | Meta keywords from `seoKeywords.ts` (12-term cap/route) | ✅ |
 | Competitor terms tied to routes (quest/container/exfil ESP) | ✅ |
-| **ESP duplicate URL** `/blog/esp/` removed; **301** → `/blog/tarkov-esp-explained/` | ✅ |
+| **ESP duplicate URL** `/blog/esp/` removed; **301** → `/blog/r6-esp-explained/` | ✅ |
 
 ### JSON-LD (schema)
 
@@ -118,14 +118,14 @@
 
 ## Competitor keyword coverage (on-site implementation)
 
-| Cluster | On buytarkovcheats.net | Status |
+| Cluster | On buyr6cheats.net | Status |
 |---------|------------------------|--------|
 | Buy / compare / best 2026 / price | Meta + hub + compare blog | ✅ |
-| ESP / map hack / radar | Single pillar `/blog/tarkov-esp-explained/` | ✅ |
+| ESP / map hack / radar | Single pillar `/blog/r6-esp-explained/` | ✅ |
 | Aim / soft / silent / trigger / no recoil | Pro + script blogs | ✅ |
 | HWID / VAN 152 / BattlEye / status | Support, FAQ, status | ✅ |
 | Quest / container / exfil ESP | Keywords + Lite meta + loot blog | ✅ |
-| EFT Full/Lite naming, daily/weekly subs | Weak unless checkout copy added | ❌ Optional |
+| R6S Full/Lite naming, daily/weekly subs | Weak unless checkout copy added | ❌ Optional |
 | Kernel bypass / “undetected forever” | Hub links `/status/` + ban-risk; meta de-emphasizes undetected | ✅ |
 
 ---
@@ -135,7 +135,7 @@
 1. ESP canonical consolidation (301, removed duplicate blog route).
 2. Forum mirror threads: `noindex` + sitemap exclusion.
 3. `llms.txt` + robots AI policy.
-4. `shield esp tarkov` removed from keywords; gap doc updated.
+4. `shield esp r6` removed from keywords; gap doc updated.
 5. `verify-edge-seo.mjs` syntax repair; `verify-indexability` CCBot false-positive fix.
 6. Homepage H1 clip (`overflow`/`nowrap`) fixed in CSS (typography only).
 7. `valorant-src/` removed from repo (legacy Valorant template).
@@ -169,7 +169,7 @@ npm run verify:integrations   # requires GSC/Bing/GA4 Build env
 
 1. Deploy latest `dist/`.
 2. Cloudflare **Build** env: `PUBLIC_GOOGLE_SITE_VERIFICATION`, `PUBLIC_BING_SITE_VERIFICATION`, `PUBLIC_GA_MEASUREMENT_ID`.
-3. Submit `https://buytarkovcheats.net/sitemap-index.xml` in GSC and Bing.
+3. Submit `https://buyr6cheats.net/sitemap-index.xml` in GSC and Bing.
 4. Run live smoke checks and spot-test redirects (`/blog/esp/` → ESP guide).
 
 Related: [`seo-audit-2026-12-01.md`](seo-audit-2026-12-01.md), [`keyword-gap-report.md`](keyword-gap-report.md), [`seo-inventory.csv`](seo-inventory.csv).

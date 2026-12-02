@@ -1,11 +1,11 @@
 /**
  * Post-deploy smoke: fetch live HTML/assets from SMOKE_ORIGIN (Workers or custom domain).
- * Canonical/sitemap/robots content is always validated against CANONICAL_ORIGIN (buytarkovcheats.net).
+ * Canonical/sitemap/robots content is always validated against CANONICAL_ORIGIN (buyr6cheats.net).
  *
  * Env:
  *   SMOKE_ORIGIN — where to HTTP-fetch (default: Workers preview URL below)
- *   CANONICAL_ORIGIN / SITE_ORIGIN — expected apex in HTML & sitemap (default: buytarkovcheats.net)
- *   SMOKE_DOMAIN_CHECKS=1 — run http/www redirect checks against buytarkovcheats.net (needs live DNS)
+ *   CANONICAL_ORIGIN / SITE_ORIGIN — expected apex in HTML & sitemap (default: buyr6cheats.net)
+ *   SMOKE_DOMAIN_CHECKS=1 — run http/www redirect checks against buyr6cheats.net (needs live DNS)
  */
 import { loadDotEnv } from './load-dotenv.mjs';
 import { resolveIndexNowKey } from './resolve-indexnow-key.mjs';
@@ -14,11 +14,11 @@ loadDotEnv();
 
 const apexMode = process.argv.includes('--apex');
 
-const DEFAULT_WORKERS_ORIGIN = 'https://buyt-rkovcheats-net.rijaroziroti.workers.dev';
+const DEFAULT_WORKERS_ORIGIN = 'https://buyr6cheats-net.rijaroziroti.workers.dev';
 const canonicalOrigin = (
   process.env.CANONICAL_ORIGIN ||
   process.env.SITE_ORIGIN ||
-  'https://buytarkovcheats.net'
+  'https://buyr6cheats.net'
 ).replace(/\/$/, '');
 const smokeOrigin = (
   apexMode ? canonicalOrigin : process.env.SMOKE_ORIGIN || DEFAULT_WORKERS_ORIGIN
@@ -110,8 +110,8 @@ for (const [label, path, expect200] of [
 
 if (runDomainChecks) {
   for (const [label, url] of [
-    ['HTTP apex redirect', `http://buytarkovcheats.net/`],
-    ['HTTPS www redirect', `https://www.buytarkovcheats.net/`],
+    ['HTTP apex redirect', `http://buyr6cheats.net/`],
+    ['HTTPS www redirect', `https://www.buyr6cheats.net/`],
   ]) {
     try {
       const res = await headOrGet(url, 'HEAD');
@@ -131,7 +131,7 @@ if (runDomainChecks) {
   }
 } else {
   skipped.push(
-    'Custom-domain redirects (http://buytarkovcheats.net/, https://www.buytarkovcheats.net/) — run after DNS attaches apex; use: npm run seo:smoke:apex',
+    'Custom-domain redirects (http://buyr6cheats.net/, https://www.buyr6cheats.net/) — run after DNS attaches apex; use: npm run seo:smoke:apex',
   );
 }
 

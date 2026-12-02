@@ -15,7 +15,7 @@ import { externalLinkProps } from '../utils/externalLink';
 
 const seo = resolvePageSeo('/status/');
 const seoEntry = getPageSeoEntry('/status/');
-const h1 = seoEntry?.h1 ?? 'Escape from Tarkov Cheat Status — ESP & Aimbot Online Today?';
+const h1 = seoEntry?.h1 ?? 'Rainbow Six Siege Cheat Status — ESP & Aimbot Online Today?';
 
 const statusLabel: Record<StatusLevel, string> = {
   online: 'Online',
@@ -52,12 +52,12 @@ const statusClass: Record<StatusLevel, string> = {
     <p class="mt-4 text-sm text-muted-foreground">
       Last reviewed: <time datetime={STATUS_LAST_REVIEWED}>{STATUS_LAST_REVIEWED}</time> (live updates log for portal
       builds). These labels reflect our last tested build. Nothing stays patch-ready forever.
-      After a Escape from Tarkov or BattlEye patch, confirm in Support <strong>#status</strong> before you queue PMC raids.
+      After a Tom Clancy’s Rainbow Six Siege or BattlEye patch, confirm in Support <strong>#status</strong> before you queue ranked matches.
     </p>
 
     <div class="status-table-wrap mt-8 overflow-x-auto rounded-2xl border border-border">
       <table class="status-table w-full min-w-[36rem] text-left text-sm">
-        <caption class="sr-only">Escape from Tarkov cheat module status by product</caption>
+        <caption class="sr-only">Rainbow Six Siege cheat module status by product</caption>
         <thead>
           <tr class="border-b border-border bg-muted/40">
             <th scope="col" class="px-4 py-3 font-semibold">Module</th>
@@ -90,7 +90,7 @@ const statusClass: Record<StatusLevel, string> = {
       <h2>When status is yellow or red</h2>
       <p>
         If status is yellow or red, stop using the old loader. Pull the build from your buyer portal, load a
-        conservative preset, and run one offline practice session before raiding online.
+        conservative preset, and run one offline practice session before matching online.
       </p>
       <p>
         Step-by-step: <a href="/blog/security-patch/">game patch day checklist</a>.

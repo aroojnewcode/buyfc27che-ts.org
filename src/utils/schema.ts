@@ -26,17 +26,17 @@ export function websiteSchema() {
     '@context': 'https://schema.org',
     '@type': 'WebSite',
     '@id': `${SITE_ORIGIN}/#website`,
-    name: 'Escape from Tarkov Hacks',
+    name: 'Rainbow Six Siege Hacks',
     url: `${SITE_ORIGIN}/`,
     inLanguage: 'en-US',
     description:
-      'Escape from Tarkov hacks for PC: ESP, radar, Lite and Pro loaders, status updates, and setup guides at buytarkovcheats.net.',
+      'Rainbow Six Siege hacks for PC: ESP, radar, Lite and Pro loaders, status updates, and setup guides at buyr6cheats.net.',
     publisher: { '@id': `${SITE_ORIGIN}/#organization` },
   };
 }
 
 const ORGANIZATION_KNOWS_ABOUT = [
-  'Escape from Tarkov',
+  'Tom Clancy’s Rainbow Six Siege',
   'BattlEye',
   'ESP overlays',
   'Game cheats',
@@ -50,8 +50,8 @@ export function organizationSchema() {
     '@context': 'https://schema.org',
     '@type': 'Organization',
     '@id': `${SITE_ORIGIN}/#organization`,
-    name: 'Escape from Tarkov Hacks',
-    alternateName: ['buytarkovcheats.net', 'Escape from Tarkov Cheats'],
+    name: 'Rainbow Six Siege Hacks',
+    alternateName: ['buyr6cheats.net', 'Rainbow Six Siege Cheats'],
     url: `${SITE_ORIGIN}/`,
     logo: {
       '@type': 'ImageObject',
@@ -83,7 +83,7 @@ export function collectionPageSchema(input: { name: string; description: string;
     inLanguage: 'en-US',
     isPartOf: {
       '@type': 'WebSite',
-      name: 'Escape from Tarkov Hacks',
+      name: 'Rainbow Six Siege Hacks',
       url: `${SITE_ORIGIN}/`,
     },
   };
@@ -102,7 +102,7 @@ export function webPageSchema(input: { name: string; description: string; url: s
     isPartOf: {
       '@type': 'WebSite',
       '@id': `${SITE_ORIGIN}/#website`,
-      name: 'Escape from Tarkov Hacks',
+      name: 'Rainbow Six Siege Hacks',
       url: `${SITE_ORIGIN}/`,
     },
   };
@@ -159,7 +159,7 @@ export function discussionForumPostingSchema(input: {
     isPartOf: {
       '@type': 'CollectionPage',
       '@id': `${canonicalUrl('/forum/')}#webpage`,
-      name: 'Escape from Tarkov Hacks Forum — Discussions & Tips',
+      name: 'Rainbow Six Siege Hacks Forum — Discussions & Tips',
       url: canonicalUrl('/forum/'),
     },
   };
@@ -172,7 +172,7 @@ function offerUrl(path: string): string {
 
 const productOfferSeller = {
   '@type': 'Organization' as const,
-  name: 'Escape from Tarkov Hacks',
+  name: 'Rainbow Six Siege Hacks',
 };
 
 function productOffersBlock(productSlug: string, checkoutUrl: string) {
@@ -220,7 +220,7 @@ export function productSchema(input: {
     sku: input.sku ?? input.url.replace(/\//g, '-'),
     brand: {
       '@type': 'Brand',
-      name: 'Escape from Tarkov Hacks',
+      name: 'Rainbow Six Siege Hacks',
     },
     ...(input.image ? { image: absoluteAssetUrl(input.image) } : {}),
     offers: productOffersBlock(input.productSlug, input.offerUrl),
@@ -270,12 +270,12 @@ export function articleSchema(input: {
     author: {
       '@type': 'Organization',
       '@id': `${SITE_ORIGIN}/#organization`,
-      name: 'Escape from Tarkov Hacks',
+      name: 'Rainbow Six Siege Hacks',
     },
     publisher: {
       '@type': 'Organization',
       '@id': `${SITE_ORIGIN}/#organization`,
-      name: 'Escape from Tarkov Hacks',
+      name: 'Rainbow Six Siege Hacks',
       logo: {
         '@type': 'ImageObject',
         url: absoluteAssetUrl(SITE_LOGO),
@@ -284,7 +284,7 @@ export function articleSchema(input: {
     isPartOf: {
       '@type': 'Blog',
       '@id': `${canonicalUrl('/blog/')}#blog`,
-      name: 'Escape from Tarkov Cheat Guides',
+      name: 'Rainbow Six Siege Cheat Guides',
       url: canonicalUrl('/blog/'),
     },
     mainEntityOfPage: {
@@ -301,9 +301,9 @@ export function useCodesHowToSchema() {
     '@context': 'https://schema.org',
     '@type': 'HowTo',
     '@id': `${pageUrl}#howto`,
-    name: 'Set up Escape from Tarkov hacks after checkout',
+    name: 'Set up Rainbow Six Siege hacks after checkout',
     description:
-      'Complete checkout, open the buyer portal, download the loader, test in the shooting range, confirm live status, then enter a raid.',
+      'Complete checkout, open the buyer portal, download the loader, test in the shooting range, confirm live status, then enter a match.',
     url: pageUrl,
     inLanguage: 'en-US',
     step: [
@@ -335,7 +335,7 @@ export function useCodesHowToSchema() {
         '@type': 'HowToStep',
         position: 5,
         name: 'Check live status',
-        text: 'Confirm the status banner on buytarkovcheats.net is online for your tier before launching into PMC or Scav raids.',
+        text: 'Confirm the status banner on buyr6cheats.net is online for your tier before launching into attackers or defenders matches.',
       },
       {
         '@type': 'HowToStep',

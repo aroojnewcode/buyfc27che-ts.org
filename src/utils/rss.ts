@@ -33,9 +33,9 @@ export function buildRssFeed(): string {
   return `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Escape from Tarkov Hacks Blog</title>
+    <title>Rainbow Six Siege Hacks Blog</title>
     <link>${SITE_ORIGIN}/blog/</link>
-    <description>Escape from Tarkov hack guides, patch notes, and setup walkthroughs from buytarkovcheats.net.</description>
+    <description>Rainbow Six Siege hack guides, patch notes, and setup walkthroughs from buyr6cheats.net.</description>
     <language>en-us</language>
     <lastBuildDate>${new Date().toUTCString()}</lastBuildDate>
     <atom:link href="${feedUrl}" rel="self" type="application/rss+xml" />

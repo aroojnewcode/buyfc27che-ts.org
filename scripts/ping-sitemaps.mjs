@@ -6,11 +6,12 @@ import { loadDotEnv } from './load-dotenv.mjs';
 
 loadDotEnv();
 
-const origin = (process.env.SITE_ORIGIN || 'https://buytarkovcheats.net').replace(/\/$/, '');
+const origin = (process.env.SITE_ORIGIN || 'https://buyr6cheats.net').replace(/\/$/, '');
 const sitemap = `${origin}/sitemap-index.xml`;
 const encoded = encodeURIComponent(sitemap);
 
 const targets = [
+  ['Google ping (legacy)', `https://www.google.com/ping?sitemap=${encoded}`],
   ['Bing ping', `https://www.bing.com/webmaster/ping.aspx?siteMap=${encoded}`],
 ];
 

@@ -3,141 +3,141 @@ import type { PageSeoEntry } from './pageSeoTypes';
 /** Per-article SEO. Titles ~50–60 chars; descriptions ≤150 chars. H1: white line — purple line (em dash split). */
 export const BLOG_PAGE_SEO: Record<string, PageSeoEntry> = {
   '/blog/cheat-codes/': {
-    title: 'Escape from Tarkov Cheat Codes vs Loader | Live Queues',
+    title: 'R6 Cheat Codes vs Loader | Live Queues',
     description:
-      'Custom lobby codes are not online raid wallhacks. See what Escape from Tarkov ESP loaders run in live matchmaking and when Lite makes sense on PC.',
-    h1: 'Tarkov cheat codes — What works in live matchmaking',
+      'Custom game codes are not ranked wallhacks. What R6 ESP loaders actually run in matchmaking and when Lite is enough on PC.',
+    h1: 'Rainbow Six Siege cheat codes — What works in live matchmaking',
   },
   '/blog/client-tips/': {
-    title: 'Escape from Tarkov Range to online raid | Practice Guide',
+    title: 'R6 Training Grounds to Ranked | Practice Guide',
     description:
-      'Move from the shooting range to live Escape from Tarkov with ESP and aim help. What changes on real servers and which hack tier fits how you play.',
-    h1: 'Tarkov practice range — Live raids & ESP picks',
+      'Move from Training Grounds to live R6 with ESP and aim help. What changes on real servers and which tier fits how you play.',
+    h1: 'R6 practice range — Live matches & ESP picks',
   },
   '/blog/use-codes/': {
-    title: 'Escape from Tarkov Loader Setup | After Checkout',
+    title: 'R6 Loader Setup | After Checkout',
     description:
-      'Download the portal loader, import presets, test in the shooting range, then enter a raid. Step-by-step Escape from Tarkov hack setup after you pay.',
-    h1: 'Tarkov loader setup — First launch after checkout',
+      'Download the portal loader, import presets, test in the Training Grounds, then enter a match. Step-by-step R6 hack setup after you pay.',
+    h1: 'R6 loader setup — First launch after checkout',
   },
   '/blog/features/': {
-    title: 'Escape from Tarkov Hack Features | Lite & Pro List',
+    title: 'R6 Cheat Features | Lite & Pro Module List',
     description:
-      'Map ESP, radar, soft aim, and utilities to Escape from Tarkov Lite, Pro, and standalone tools. Know what each checkout tier unlocks on PC.',
-    h1: 'Tarkov hack features — Lite & Pro modules',
+      'Map ESP, radar, soft aim, and utilities to R6 Lite, Pro, and standalone tools. Know what each checkout tier unlocks on PC.',
+    h1: 'Rainbow Six Siege Cheat Features — Lite ESP & Pro Aimbot List',
   },
   '/blog/console-cmds/': {
-    title: 'Escape from Tarkov Debug vs Live Wallhack | PC Guide',
+    title: 'R6 Debug vs Live Wallhack | PC Guide',
     description:
-      'Practice Range tweaks are not PMC raid wallhacks. Compare scope, BattlEye risk, and loader paths for Escape from Tarkov on Windows.',
-    h1: 'Tarkov console commands — Not the same as live ESP',
+      'Practice Range tweaks are not ranked match wallhacks. Compare scope, BattlEye risk, and loader paths for R6 on Windows.',
+    h1: 'R6 console commands — Not the same as live ESP',
   },
   '/blog/lite-vs-pro/': {
-    title: 'Escape from Tarkov Lite vs Pro | Which Hack to Buy',
+    title: 'R6 Lite vs Pro | Which Cheat to Buy',
     description:
-      'Lite is ESP and radar only. Pro adds soft aim and triggerbot. Side-by-side Escape from Tarkov modules and honest queue fit before checkout.',
-    h1: 'Tarkov Lite vs Pro — Which tier fits you',
+      'Lite is ESP and radar only. Pro adds soft aim and triggerbot. Side-by-side R6 modules and honest queue fit before checkout.',
+    h1: 'Rainbow Six Siege Lite vs Pro — Which Cheat Tier to Buy',
   },
   '/blog/script/': {
-    title: 'Escape from Tarkov Soft Aim Settings | Pro Triggerbot',
+    title: 'R6 Soft Aim Settings | Pro Triggerbot Guide',
     description:
-      'Tune smoothing, FOV, and triggerbot on Escape from Tarkov Pro. Cut through no-recoil hype and set aim that still looks natural in online raid.',
-    h1: 'Tarkov soft aim — Natural-looking aim settings',
+      'Tune smoothing, FOV, and triggerbot on R6 Pro. Skip rage presets and set aim that still looks natural in ranked play.',
+    h1: 'R6 soft aim — Natural-looking aim settings',
   },
   '/blog/fov/': {
-    title: 'Escape from Tarkov FOV Hack | Wider View + ESP',
+    title: 'R6 FOV Hack | Wider View + ESP',
     description:
-      'Widen FOV on Escape from Tarkov Lite or Pro without breaking your aim feel. Pair with ESP in open fights—avoid extreme values that look off.',
-    h1: 'Tarkov FOV hack — Wider view with your ESP',
+      'Widen FOV on R6 Lite or Pro without breaking aim feel. Pair with ESP in open fights. Extreme values look obvious on replay.',
+    h1: 'R6 FOV hack — Wider view with your ESP',
   },
   '/blog/skins/': {
-    title: 'Escape from Tarkov Skin Changer Guide | Local Preview',
+    title: 'R6 Skin Changer Guide | Local Preview',
     description:
       'Local weapon skin and buddy preview on your client. Teammates keep real inventories. Cosmetic utility checkout apart from combat tiers.',
-    h1: 'Tarkov skin changer — Local preview & Unlock All',
+    h1: 'R6 skin changer — Local preview & Unlock All',
   },
   '/blog/security-patch/': {
-    title: 'Escape from Tarkov Patch Day | BattlEye Loader Status',
+    title: 'R6 Patch Day | BattlEye Loader Status',
     description:
-      'After Escape from Tarkov or BattlEye updates: check status, grab a fresh loader, and skip undetected ads until the build note is stable and green.',
-    h1: 'Tarkov patch day — BattlEye & loader status',
+      'After R6 or BattlEye updates: check status, pull a fresh loader, and skip undetected ads until the build note is green.',
+    h1: 'R6 patch day — BattlEye & loader status',
   },
   '/blog/hwid/': {
-    title: 'Escape from Tarkov HWID Spoofer | After BattlEye Ban',
+    title: 'R6 HWID Spoofer | After BattlEye Ban',
     description:
       'New account dies on one PC only? Hardware may be flagged. Spoof steps, restore points, and when ban appeals beat another purchase.',
-    h1: 'Tarkov HWID spoofer — After a hardware ban',
+    h1: 'R6 HWID spoofer — After a hardware ban',
   },
   '/blog/buy-guide/': {
-    title: 'How to Buy Escape from Tarkov Hacks | 2026 Checkout',
+    title: 'How to Buy R6 Hacks | 2026 Checkout',
     description:
       'Pick Lite or Pro, pay on partner checkout, open the buyer portal for loader and configs. Status checks and pricing tips included.',
-    h1: 'Buy Tarkov hacks — Prices, tiers & checkout 2026',
+    h1: 'How to Buy Rainbow Six Siege Hacks — Prices, Tiers & Checkout',
   },
   '/blog/bones/': {
-    title: 'Escape from Tarkov Aimbot Bones | Head vs Body',
+    title: 'R6 Aimbot Bones | Head vs Body Picks',
     description:
-      'Head vs body priority and gun profiles on Escape from Tarkov Pro. Example settings for online raid without looking robotic on death screen review.',
-    h1: 'Tarkov aimbot bones — Head vs thorax profiles',
+      'Head vs body priority and gun profiles on R6 Pro. Example settings for ranked play without looking robotic on kill replay.',
+    h1: 'R6 aimbot bones — Head vs thorax profiles',
   },
   '/blog/security-error/': {
-    title: 'BattlEye Failed to Initialize | Escape from Tarkov Fix',
+    title: 'BattlEye Failed to Init | R6 Fix Guide',
     description:
-      'BattlEye startup errors are often broken installs—not instant bans. Repair steps before you buy HWID tools or appeal help.',
+      'BattlEye startup errors are often broken installs, not instant bans. Repair steps before you buy HWID tools or appeal help.',
     h1: 'BattlEye init errors — Fix before you relaunch',
   },
   '/blog/external/': {
-    title: 'External vs Internal Escape from Tarkov Cheats',
+    title: 'External vs Internal R6 Cheats',
     description:
-      'Why buytarkovcheats.net uses an external loader, how overlays attach, and how portal updates differ from injected Escape from Tarkov DLL cheats.',
-    h1: 'External Tarkov cheats — How the loader stays separate',
+      'Why we use an external R6 loader, how overlays attach, and how portal updates differ from injected internal DLLs.',
+    h1: 'External Rainbow Six Siege cheats — How the loader stays separate',
   },
   '/blog/stream-proof/': {
-    title: 'Stream-Proof Escape from Tarkov ESP | OBS Checklist',
+    title: 'Stream-Proof R6 ESP | OBS Capture Test',
     description:
-      'Hide Escape from Tarkov ESP from OBS and Discord capture before you stream. Quick record-and-review workflow for Lite and Pro on Windows.',
-    h1: 'Stream-proof Tarkov ESP — Test before you go live',
+      'Streamproof R6 ESP for OBS, GeForce Experience, and Medal—test capture before you go live. Record-and-review steps for Lite and Pro on Windows.',
+    h1: 'Stream-proof R6 ESP — Test before you go live',
   },
-  '/blog/tarkov-esp-explained/': {
-    title: 'Escape from Tarkov Map Hack | ESP Boxes & Radar',
+  '/blog/r6-esp-explained/': {
+    title: 'R6 Map Hack | ESP Boxes & Radar',
     description:
-      'Escape from Tarkov map hack means player ESP plus 2D radar: boxes, health, distance caps, and loot tags. Lite tuning before your first live raid.',
-    h1: 'Tarkov map hack — ESP boxes, radar & wallhack',
+      'R6 ESP plus 2D radar: player boxes, health, distance caps, and gadget tags. Lite tuning tips before your first ranked match.',
+    h1: 'Rainbow Six Siege ESP & Wallhack — Player Boxes & 2D Radar',
   },
-  '/blog/tarkov-loot-esp/': {
-    title: 'Escape from Tarkov Loot ESP | Containers & Items',
+  '/blog/r6-loot-esp/': {
+    title: 'R6 Gadget ESP | Utility & Defender Tags',
     description:
-      'Loot, extract, and weapon ESP filters for PMC and Scav raids. Keep Tarkov container highlights readable without HUD clutter on PC.',
-    h1: 'Tarkov loot ESP — Containers, weapons & extracts',
+      'Gadget ESP for cameras, drones, claymores, and defender utility on R6. Filter what Lite shows so ranked overlays stay readable on PC.',
+    h1: 'Rainbow Six Siege Gadget ESP — Utility & Defender Tags',
   },
-  '/blog/tarkov-modes-guide/': {
-    title: 'Escape from Tarkov Modes Guide | PMC & Scav Raids',
+  '/blog/r6-modes-guide/': {
+    title: 'R6 Modes Guide | Ranked & Quick Match',
     description:
-      'How PMC, Scav, offline, and the shooting range map to Tarkov hack modules. Search terms vs product labels on buytarkovcheats.net.',
-    h1: 'Tarkov raid modes — PMC, Scav & offline presets',
+      'How attackers and defenders, offline, and the Training Grounds map to R6 hack modules. Search terms vs product labels on buyr6cheats.net.',
+    h1: 'R6 match modes — ranked, quick match & offline presets',
   },
   '/blog/ban-risk-official/': {
-    title: 'Escape from Tarkov Ban Risk | BattlEye & Reports',
+    title: 'R6 Ban Risk | BattlEye & Reports',
     description:
-      'BattlEye, player reports, and patch-day risk in official Escape from Tarkov matchmaking. What buyers should expect—no undetected promises.',
-    h1: 'Tarkov ban risk — BattlEye on official servers',
+      'BattlEye, player reports, and patch-day risk in official R6 matchmaking. What buyers should expect, no undetected promises.',
+    h1: 'R6 ban risk — BattlEye on official servers',
   },
-  '/blog/compare-tarkov-hacks/': {
-    title: 'Best Escape from Tarkov Hacks 2026 | Compare Prices',
+  '/blog/compare-r6-hacks/': {
+    title: 'Best R6 Hacks 2026 | Compare Prices',
     description:
-      'Best Escape from Tarkov hacks 2026: Lite vs Pro modules, real hub prices, status workflow, and support paths before you checkout on PC.',
-    h1: 'Best Tarkov hacks 2026 — Compare Lite, Pro & prices',
+      'Best R6 hacks 2026: Lite vs Pro modules, real hub prices, status workflow, and support paths before you checkout on PC.',
+    h1: 'Best Rainbow Six Siege hacks 2026 — Compare Lite, Pro & prices',
   },
   '/blog/script-limits/': {
-    title: 'Escape from Tarkov Aimbot Limits | FOV & Smoothing',
+    title: 'R6 Aimbot Limits | FOV & Smoothing',
     description:
-      'FOV circles, smoothing caps, and hotkeys on Escape from Tarkov Pro. Why rage aim burns accounts—and how to test safely in the shooting range.',
-    h1: 'Tarkov aimbot limits — FOV, smoothing & reports',
+      'FOV circles, smoothing caps, and hotkeys on R6 Pro. Why rage aim burns accounts and how to test safely in Training Grounds.',
+    h1: 'R6 aimbot limits — FOV, smoothing & reports',
   },
-  '/blog/tarkov-hacks-features/': {
-    title: 'Escape from Tarkov Cheats List 2026 | All Modules',
+  '/blog/r6-hacks-features/': {
+    title: 'R6 Cheats List 2026 | All Modules',
     description:
-      'Full Escape from Tarkov cheats list: Lite vs Pro ESP, aimbot stacks, pricing, status workflow, and links to ban risk and loader setup.',
-    h1: 'Tarkov cheats list — Every Lite & Pro module',
+      'Full R6 cheats list: Lite vs Pro ESP, aimbot stacks, pricing, status workflow, and links to ban risk and loader setup.',
+    h1: 'Rainbow Six Siege cheats list — Every Lite & Pro module',
   },
 };

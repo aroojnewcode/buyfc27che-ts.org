@@ -64,7 +64,7 @@ export interface ProductPage {
 
 /** Guides paired with each product detail page */
 export const productRelatedBlogSlugs: Record<string, string[]> = {
-  lite: ['tarkov-esp-explained', 'tarkov-loot-esp', 'lite-vs-pro', 'fov', 'security-patch'],
+  lite: ['r6-esp-explained', 'r6-loot-esp', 'lite-vs-pro', 'fov', 'security-patch'],
   pro: [
     'script-limits',
     'script',
@@ -91,13 +91,13 @@ export const productRelatedBlogSlugs: Record<string, string[]> = {
   'cloud-dma': ['external', 'features', 'buy-guide'],
 };
 
-const productBase = '/products/tarkov-hacks/';
+const productBase = '/products/r6-hacks/';
 
 const defaultAcquisitionSteps: AcquisitionStep[] = [
   {
     num: '01',
     title: 'Review current status',
-    desc: 'Check the live status banner on buytarkovcheats.net and the status channel before purchase—especially after a Escape from Tarkov patch day update or a game patch.',
+    desc: 'Check the live status banner on buyr6cheats.net and the status channel before purchase—especially after a R6 patch day update or a game patch.',
   },
   {
     num: '02',
@@ -112,7 +112,7 @@ const defaultAcquisitionSteps: AcquisitionStep[] = [
   {
     num: '04',
     title: 'Follow guided setup',
-    desc: 'Use the buyer portal, patch the loader, and follow the setup guide. Test in the shooting range, load presets, then queue live raids.',
+    desc: 'Use the buyer portal, patch the loader, and follow the setup guide. Test in the Training Grounds, load presets, then queue live matches.',
   },
 ];
 
@@ -124,17 +124,17 @@ function acquisitionFor(productName: string): ProductAcquisition {
 }
 
 const sharedGoodToKnow =
-  'Escape from Tarkov and BattlEye receive frequent updates, especially on monthly major patch and patch days. Confirm module availability on the live status panel at buytarkovcheats.net before you purchase or launch. Overlay behavior may differ between PMC, Scav and Custom matches after patches.';
+  'R6 and BattlEye receive frequent updates, especially on monthly major patch and patch days. Confirm module availability on the live status panel at buyr6cheats.net before you purchase or launch. Overlay behavior may differ between ranked, quick match and Custom matches after patches.';
 
 const sharedLimitations =
-  'Third-party software in Escape from Tarkov can violate Escape from Tarkov Terms of Service and lead to BattlEye bans, account restrictions or account action. You use this software at your own risk. Compatibility and availability can change after game, BattlEye, or Windows updates without notice.';
+  'Third-party software in R6 can violate R6 Terms of Service and lead to BattlEye and kernel bans, account restrictions or account action. You use this software at your own risk. Compatibility and availability can change after game, BattlEye, or Windows updates without notice.';
 
-const tarkovSystemRequirements: SystemRequirement[] = [
+const r6SystemRequirements: SystemRequirement[] = [
   { icon: 'reqWindows', text: 'Supported 64-bit edition of Windows 10 or Windows 11.' },
-  { icon: 'reqTarkov', text: 'Current Escape from Tarkov install (BSG Launcher) with latest patches applied.' },
+  { icon: 'reqR6', text: 'Current R6 install (Ubisoft Connect) with latest patches applied.' },
   { icon: 'reqSettings', text: 'Administrator access for loader installation and patch updates.' },
   { icon: 'reqWifi', text: 'Stable internet connection for portal access and patch delivery.' },
-  { icon: 'reqCpu', text: 'A system that meets Escape from Tarkov published hardware requirements.' },
+  { icon: 'reqCpu', text: 'A system that meets R6 published hardware requirements.' },
 ];
 
 function toProductSlide(slide: GallerySlideConfig): ProductSlide {
@@ -154,14 +154,14 @@ function slidesForProduct(slug: string): ProductSlide[] {
 
 function slugFromHref(href: string): string {
   const segment = href.replace(productBase, '').replace(/^\//, '').replace(/\/$/, '');
-  return segment || 'tarkov-hacks';
+  return segment || 'r6-hacks';
 }
 
 const tierAbout: Record<string, ProductPage['about']> = {
   lite: [
     {
       type: 'p',
-      text: 'Escape from Tarkov Lite is built for players who want information first. Knowing enemy positions, objective timers, and pickups before you commit beats guessing in fog. Lite keeps aim manual while ESP and radar do the reading.',
+      text: 'R6 Lite is built for players who want information first. Knowing enemy positions, objective timers, and pickups before you commit beats guessing in fog. Lite keeps aim manual while ESP and radar do the reading.',
     },
     { type: 'h2', text: 'Low-profile by design' },
     {
@@ -172,7 +172,7 @@ const tierAbout: Record<string, ProductPage['about']> = {
   pro: [
     {
       type: 'p',
-      text: 'Escape from Tarkov Pro fits players who fight often. Aimbot, soft aim, and timing profiles help you win trades when you tune smoothing and FOV from portal presets instead of max sliders.',
+      text: 'R6 Pro fits players who fight often. Aimbot, soft aim, and timing profiles help you win trades when you tune smoothing and FOV from portal presets instead of max sliders.',
     },
     { type: 'h2', text: 'Combat tools + awareness combined' },
     {
@@ -187,7 +187,7 @@ const tierBodies: Record<string, ProductPage['body']> = {
     { type: 'h2', text: 'Included modules' },
     {
       type: 'p',
-      text: 'Player ESP with distance and name tags, raid timer and extract callouts, radar, FOV changer, and stream-safe overlay hiding. Presets for PMC and Scav raids ship in the portal. Load one before you queue.',
+      text: 'Player ESP with distance and name tags, match timer and extract callouts, radar, FOV changer, and stream-safe overlay hiding. Presets for attackers and defenders matches ship in the portal. Load one before you queue.',
     },
     { type: 'h2', text: 'Upgrade path' },
     {
@@ -199,12 +199,12 @@ const tierBodies: Record<string, ProductPage['body']> = {
     { type: 'h2', text: 'Combat tools and automation' },
     {
       type: 'p',
-      text: 'Aim help, speed control, target selection, and profiles for AK-74, M4A1, and PMC. Smoothing and FOV limits keep aim natural in live matchmaking. Start with portal presets, not max sliders.',
+      text: 'Aim help, speed control, target selection, and profiles for R4-C, 556XI, and ARX200. Smoothing and FOV limits keep aim natural in live matchmaking. Start with portal presets, not max sliders.',
     },
     { type: 'h2', text: 'Recommended pairing' },
     {
       type: 'p',
-      text: 'Pro is the most popular tier here for players who queue live raids often. Read the aim settings guide on the blog before your first live session.',
+      text: 'Pro is the most popular tier here for players who queue live matches often. Read the aim settings guide on the blog before your first live session.',
     },
   ],
 };
@@ -214,7 +214,7 @@ const utilityBodies: Record<string, ProductPage['body']> = {
     { type: 'h2', text: 'When you need it' },
     {
       type: 'p',
-      text: 'Use when fresh Escape from Tarkov accounts fail instantly on one PC but work elsewhere—classic hardware ban enforcement after a BattlEye action. Do not use for account-only bans; see [account recovery](/products/tarkov-hacks/ugc/) instead.',
+      text: 'Use when fresh R6 accounts fail instantly on one PC but work elsewhere—classic hardware ban enforcement after a BattlEye action. Do not use for account-only bans; see [account recovery](/products/r6-hacks/ugc/) instead.',
     },
     { type: 'h2', text: 'Full workflow' },
     {
@@ -226,12 +226,12 @@ const utilityBodies: Record<string, ProductPage['body']> = {
     { type: 'h2', text: 'What account recovery covers' },
     {
       type: 'p',
-      text: 'account recovery (Unban & Governance Control) is an appeal workspace for Escape from Tarkov account restrictions, BattlEye flags, trade holds and security flags. Build custom workflows, automate dispute steps and track case status from one dashboard—not a guaranteed unban service.',
+      text: 'account recovery (Unban & Governance Control) is an appeal workspace for R6 account restrictions, BattlEye flags, trade holds and security flags. Build custom workflows, automate dispute steps and track case status from one dashboard—not a guaranteed unban service.',
     },
     { type: 'h2', text: 'Realistic expectations' },
     {
       type: 'p',
-      text: 'Some BattlEye bans cannot be reversed. account recovery organizes evidence and follow-ups for Escape from Tarkov and BattlEye appeal review. Pair with [HWID Spoofer](/products/tarkov-hacks/hwid-spoofer/) when hardware is flagged, or a new account when reputation is burned.',
+      text: 'Some BattlEye and kernel bans cannot be reversed. account recovery organizes evidence and follow-ups for R6 and BattlEye appeal review. Pair with [HWID Spoofer](/products/r6-hacks/hwid-spoofer/) when hardware is flagged, or a new account when reputation is burned.',
     },
   ],
   'unlock-all': [
@@ -249,7 +249,7 @@ const utilityBodies: Record<string, ProductPage['body']> = {
     { type: 'h2', text: 'What Cloud DMA includes' },
     {
       type: 'p',
-      text: 'Cloud DMA is a separate hardware path from our external loader tiers. The portal walks you through provisioning, compatibility checks and first connection tests before you join live raids.',
+      text: 'Cloud DMA is a separate hardware path from our external loader tiers. The portal walks you through provisioning, compatibility checks and first connection tests before you join live matches.',
     },
     { type: 'h2', text: 'Who it is for' },
     {
@@ -267,7 +267,7 @@ const productContent: Record<
     images: slidesForProduct('lite'),
     goodToKnow: sharedGoodToKnow,
     limitations: sharedLimitations,
-    systemRequirements: tarkovSystemRequirements,
+    systemRequirements: r6SystemRequirements,
     fullFeatures: [
       'Player ESP & skeleton boxes',
       'Missing player callouts',
@@ -279,15 +279,15 @@ const productContent: Record<
       'Team color filter',
       'Extract, quest, and loot alerts',
       'FOV changer',
-      'PMC raid / raid preset config',
+      'ranked match / match preset config',
       'Public server / custom layer preset config',
       'Cloud config backup',
       'Patch auto-updater',
     ],
     overview: {
-      title: 'Built around a clear Escape from Tarkov awareness workflow',
+      title: 'Built around a clear R6 awareness workflow',
       paragraphs: [
-        'Lite is for map control without touching your aim. Player ESP, extract cues, loot filters, radar, and FOV tweaks all live in the portal so you can tune distance and colors before your first live raid.',
+        'Lite is for map control without touching your aim. Player ESP, extract cues, loot filters, radar, and FOV tweaks all live in the portal so you can tune distance and colors before your first live match.',
         'No aimbot modules ship on Lite. Your mouse stays yours while overlays do the reading. Stream-proof mode hides boxes on many capture setups, but record a short OBS test before you stream anyway.',
       ],
     },
@@ -296,7 +296,7 @@ const productContent: Record<
     images: slidesForProduct('pro'),
     goodToKnow: sharedGoodToKnow,
     limitations: sharedLimitations,
-    systemRequirements: tarkovSystemRequirements,
+    systemRequirements: r6SystemRequirements,
     fullFeatures: [
       'All ESP & radar modules',
       'Aimbot with smoothing',
@@ -315,23 +315,23 @@ const productContent: Record<
       'Support operator support',
     ],
     overview: {
-      title: 'Built around a clear Escape from Tarkov combat workflow',
+      title: 'Built around a clear R6 combat workflow',
       paragraphs: [
-        'Escape from Tarkov Pro adds aimbot, soft aim, and loadout profiles on top of every Lite module. Smoothing, FOV limits, and hotkeys live in one combat tab. Start with portal presets before live raids, not max sliders.',
-        'Pro is what most buyers pick when they raid several nights a week. Target priority and recoil profiles keep fights efficient while defaults still look human if someone reviews your death screen.',
+        'R6 Pro adds aimbot, soft aim, and loadout profiles on top of every Lite module. Smoothing, FOV limits, and hotkeys live in one combat tab. Start with portal presets before live matches, not max sliders.',
+        'Pro is what most buyers pick when they match several nights a week. Target priority and recoil profiles keep fights efficient while defaults still look human if someone reviews your death screen.',
       ],
     },
   },
   'hwid-spoofer': {
     images: slidesForProduct('hwid-spoofer'),
     goodToKnow:
-      'Run the compatibility scan in the portal before spoofing. Create a Windows restore point first. Verify identifiers changed after a cold reboot before launching Escape from Tarkov.',
+      'Run the compatibility scan in the portal before spoofing. Create a Windows restore point first. Verify identifiers changed after a cold reboot before launching R6.',
     limitations:
       'Spoofing does not help account-only bans. Never stack two spoof tools. Shared or work PCs may not be suitable. You accept all risk from driver-level changes.',
     systemRequirements: [
       { icon: 'reqWindows', text: 'Windows 10 or 11 64-bit with administrator access.' },
       { icon: 'reqRestorePoint', text: 'Ability to create a system restore point before running.' },
-      { icon: 'reqShieldGuide', text: 'Follow the portal setup guide before launching Escape from Tarkov after spoofing.' },
+      { icon: 'reqShieldGuide', text: 'Follow the portal setup guide before launching R6 after spoofing.' },
       { icon: 'reqWifi', text: 'Stable connection for portal verification tools.' },
     ],
     fullFeatures: [
@@ -349,8 +349,8 @@ const productContent: Record<
     overview: {
       title: 'Built around a clear hardware recovery workflow',
       paragraphs: [
-        'This Escape from Tarkov HWID spoofer helps players recover when BattlEye flags PC hardware but the Escape from Tarkov account is still clean. Disk and MAC profile tools ship with a restore-point checklist, compatibility scan, and post-spoof verification steps.',
-        'Use this path when fresh accounts fail instantly on one machine but work elsewhere—not for account-only bans. After spoofing, load a conservative cheat profile from buytarkovcheats.net before joining a server.',
+        'This R6 HWID spoofer helps players recover when BattlEye flags PC hardware but the R6 account is still clean. Disk and MAC profile tools ship with a restore-point checklist, compatibility scan, and post-spoof verification steps.',
+        'Use this path when fresh accounts fail instantly on one machine but work elsewhere—not for account-only bans. After spoofing, load a conservative cheat profile from buyr6cheats.net before joining a server.',
       ],
     },
   },
@@ -359,9 +359,9 @@ const productContent: Record<
     goodToKnow:
       'Gather order email, platform account details and restriction screenshots before opening a ticket. account recovery structures appeals—it does not bypass platform review.',
     limitations:
-      'account recovery does not guarantee account restoration. Results vary by case type. Permanent BattlEye bans may require a new account path instead of appeal.',
+      'account recovery does not guarantee account restoration. Results vary by case type. Permanent BattlEye and kernel bans may require a new account path instead of appeal.',
     systemRequirements: [
-      { icon: 'reqMailOrder', text: 'Order email used at checkout on buytarkovcheats.net.' },
+      { icon: 'reqMailOrder', text: 'Order email used at checkout on buyr6cheats.net.' },
       { icon: 'reqShieldAccount', text: 'Account details and ban or restriction notification if available.' },
       { icon: 'reqWifiPortal', text: 'Internet access for live support and case dashboard.' },
     ],
@@ -379,7 +379,7 @@ const productContent: Record<
     overview: {
       title: 'Built around account recovery and appeal workflows',
       paragraphs: [
-        'account recovery (Unban & Governance Control) is our Escape from Tarkov account recovery workspace—structured appeal workflows for platform holds, BattlEye actions and server restrictions, not instant unban guarantees.',
+        'account recovery (Unban & Governance Control) is our R6 account recovery workspace—structured appeal workflows for platform holds, BattlEye actions and server restrictions, not instant unban guarantees.',
         'Build custom dispute paths, track case status and rebuild your presence with smart restriction-management tools. Support walks you through each step via Support when you need hands-on help.',
       ],
     },
@@ -390,7 +390,7 @@ const productContent: Record<
       'Unlock All previews skins locally on your client. Other players on the server see your real inventory—not preview skins.',
     limitations:
       'Local preview only—does not modify in-game avatar or store state. Other players cannot see previewed skins, emotes or cosmetic overlays.',
-    systemRequirements: tarkovSystemRequirements,
+    systemRequirements: r6SystemRequirements,
     fullFeatures: [
       'Cosmetic skin swap',
       'Clothing & armor skin preview',
@@ -405,7 +405,7 @@ const productContent: Record<
     overview: {
       title: 'Built around a local cosmetic preview workflow',
       paragraphs: [
-        'This Skin preview / Unlock All utility lets you browse weapon, item variants and weapon skins locally in Escape from Tarkov—searchable catalog, favorites, and loadout export without modifying live Escape from Tarkov inventory.',
+        'This Skin preview / Unlock All utility lets you browse weapon, item variants and weapon skins locally in R6—searchable catalog, favorites, and loadout export without modifying live R6 inventory.',
         'Skins display on your client for testing and content creation. Other players see your actual inventory, not preview skins. Available standalone for cosmetic preview without combat modules.',
       ],
     },
@@ -448,8 +448,8 @@ function buildTierPages(): ProductPage[] {
     const slug = slugFromHref(cheat.href);
     const content = productContent[slug];
     const displayNameByPackage: Record<string, string> = {
-      Lite: 'Escape from Tarkov Lite',
-      Pro: 'Escape from Tarkov Pro',
+      Lite: 'R6 Lite',
+      Pro: 'R6 Pro',
     };
     const displayName = displayNameByPackage[cheat.name] ?? cheat.name;
     return {
@@ -538,5 +538,5 @@ export const productHub = {
   subtitle: t.products.subtitle,
   description:
     'Products hub for PC—compare combat access and utility options plus HWID Spoofer, account recovery and Unlock All utilities with secure checkout.',
-  buyUrl: checkoutPath('tarkov'),
+  buyUrl: checkoutPath('r6'),
 };

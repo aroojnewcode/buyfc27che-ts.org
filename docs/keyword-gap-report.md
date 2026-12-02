@@ -1,127 +1,130 @@
-# Escape from Tarkov hacks / cheats — keyword inventory vs competitor research
+# Rainbow Six Siege cheats — keyword inventory vs competitor research
 
-Generated: 2026-11-30. Updated: 2026-12-01 — removed Valorant terms (agent/spike/shield ESP), added quest/container/exfil ESP, canonical ESP pillar `/blog/tarkov-esp-explained/` only (`/blog/esp/` 301).
+Generated: 2026-12-02. Sources: on-site [`src/config/seoKeywords.ts`](../src/config/seoKeywords.ts), SERP review (Camelot, Nexus, ForgeCheats, Kylo) + legacy shops (ProCheat, buyr6cheat.com, cheatsforr6.com, madchad.net, saturnspoofer.com). Terms only — no copied prose.
 
 ## 1. Your site inventory (grouped)
 
-Source: deduped phrases in [`src/config/seoKeywords.ts`](../src/config/seoKeywords.ts) → `SITE_SEO_KEYWORDS`, plus per-route `ROUTE_KEYWORD_FOCUS` (max 12 terms in `<meta name="keywords">` via `getMetaKeywordsForPath()`).
+### Buy / trust
 
-### Head / buy intent
+- r6 hacks, r6 cheats, buy r6 cheats, buy r6 hacks
+- best r6 cheats 2026, best r6 hacks 2026, private r6 cheat
+- undetected r6 cheats, undetected r6 hacks, compare r6 hacks, compare tiers r6
+- r6 hacks lite vs pro, r6 hack price, r6 cheats price, cheapest r6 hacks
+- how to get r6 hacks, how to get r6 scripts, instant delivery r6 cheat
+- buyr6cheats.net, patch-ready r6 hacks
 
-- tarkov hacks, tarkov cheats
-- buy tarkov hacks, buy tarkov cheats
-- best tarkov hacks 2026, best tarkov cheats 2026
-- private tarkov cheat
-- undetected tarkov hacks, undetected tarkov cheats, tarkov cheats undetected
-- compare tarkov hacks, tarkov hacks lite vs pro, lite vs pro tarkov hacks
-- tarkov hacks price, tarkov hack price, tarkov cheats price, cheap tarkov hacks
-- how to get tarkov hacks, how to get tarkov scripts
-- instant delivery tarkov cheat
-- buytarkovcheats.net
+### ESP / radar / wallhack (Lite)
 
-### ESP / awareness (Lite)
+- r6 esp, r6 wallhack, r6 map hack, player esp r6, r6 player esp
+- r6 skeleton esp, r6 box esp, health bar esp r6, r6 snaplines, r6 chams, r6 glow esp
+- r6 gadget esp, gadget esp r6, operator esp r6, operator ability esp r6
+- r6 weapon esp, objective esp r6, r6 object esp, camera esp r6, drone esp r6
+- r6 radar, 2d radar r6, r6 radar hack, r6 radar overlay, minimap esp r6
+- fog of war wallhack r6
 
-- tarkov esp, tarkov wallhack, tarkov map hack
-- player esp tarkov, tarkov player esp, pmc esp tarkov
-- quest helper tarkov, quest esp tarkov, container esp tarkov, exfil esp tarkov
-- skeleton esp tarkov, tarkov box esp, tarkov health esp, health bar esp tarkov
-- tarkov weapon esp, tarkov ability esp, ability esp tarkov, utility esp tarkov
-- tarkov radar, 2d radar tarkov, tarkov radar hack, tarkov radar overlay
-- tarkov snaplines, tarkov chams, tarkov utility esp
-- fog of war wallhack tarkov (blog + global list)
+### Aim / Pro
 
-### Aim / combat (Pro)
+- r6 aimbot, r6 soft aim, soft aim r6, r6 silent aim, r6 triggerbot
+- visibility check aimbot r6, colorbot r6, r6 no recoil, r6 recoil control
+- multipoint aimbot r6, r6 movement assist, script smoothing r6
 
-- tarkov script, tarkov aimbot, tarkov aimbot cheat
-- tarkov soft aim, soft aim tarkov, tarkov soft aim settings
-- visibility check aimbot tarkov, colorbot tarkov, tarkov glow esp
-- tarkov silent aim, silent aim tarkov, smart aim tarkov, bone aim tarkov
-- tarkov triggerbot, aimbot smoothing tarkov
-- tarkov no recoil, tarkov recoil control, tarkov recoil control macros
-- tarkov movement assist, script smoothing tarkov
+### BattlEye / HWID / status
 
-### Utilities / risk / status
+- battleye r6, r6 anti cheat, r6 ban risk, r6 cheat status, r6 hack status
+- r6 patch day cheats, r6 loader setup, VAN 152 r6, r6 hwid spoofer, r6 hwid ban
+- hwid reset r6, hardware ban r6
 
-- tarkov hwid spoofer, tarkov hwid ban, tarkov hwid ban reset, hwid ban tarkov
-- VAN 152 tarkov
-- tarkov skin changer, tarkov unlock all
-- tarkov dma cheat, tarkov cloud dma, tarkov external cheat, external loader tarkov
-- vanguard tarkov, tarkov anti cheat, tarkov ban risk
-- tarkov cheat status, tarkov hack status, patch-ready tarkov hacks, tarkov patch day cheats
-- tarkov stream proof, streamproof Escape from Tarkov
-- tarkov loader setup, tarkov cheat troubleshooting
+### Stream / DMA / external
+
+- r6 stream proof, stream proof obs r6, streamproof geforce r6, streamproof medal r6
+- r6 external cheat, external loader r6, r6 dma cheat, r6 cloud dma
 
 ### Community
 
-- tarkov hacks reviews, tarkov cheat forum, tarkov cheat discussion
-- tarkov security discussions, tarkov cheat updates
+- r6 hacks reviews, r6 cheat forum, r6 cheat discussion, r6 security discussions
 
-### Removed (off-niche / wrong game)
+### Removed (wrong-game / misleading for R6)
 
-These were pruned so meta and global lists stay Escape from Tarkov-native:
+Pruned 2026-12-02 — do not use in meta or body:
 
-- tarkov cash esp, supply esp tarkov, tarkov ammo crate ESP
-- tarkov hide spot esp, tarkov camera esp (container esp **added** Dec 2026 on Lite + loot blog)
-- tarkov hazard esp, structure esp tarkov (structure)
+- quest helper r6, quest esp r6, extract esp r6, container esp r6
+- r6 cash esp, supply esp r6, flea market esp (per llms.txt policy)
 
 ---
 
-## 2. Competitor research (public SERP pages — terms only)
+## 2. Competitor research (2026 SERP — terms only)
 
-Domains reviewed for wording patterns (not copied): **procheat.pro**, **buytarkovcheat.com**, **cheatsfortarkov.com**, **madchad.net**, **saturnspoofer.com** (Escape from Tarkov ESP / ban / HWID articles).
+| Source | Clusters they stress |
+|--------|----------------------|
+| camelotcheats.com | ESP, aimbot, radar, gadget ESP, DMA, spoofer, live status, compare table, instant key |
+| nexuscheat.cc | gadget ESP, operator ability ESP, skeleton/box/health, external, HWID reset, streamproof OBS |
+| forgecheats.com | drones, claymores, cameras, operator abilities, chams, object ESP, post-patch updates |
+| kylo.gg | wallhack, gadget ESP, out-of-FOV arrows, streamproof |
+| procheat.pro / legacy | colorbot, visibility check, glow ESP, private cheat, undetected |
+| saturnspoofer.com | VAN 152, HWID ban reset, BattlEye articles |
 
-| Cluster | Terms competitors emphasize |
-|--------|-----------------------------|
-| Buy / trust | private tarkov cheat, undetected, instant delivery, best tarkov cheats 2026, compare tiers |
-| ESP | player esp, agent esp, skeleton esp, spike esp, weapon esp, ability esp, shield esp, snaplines, glow |
-| Aim | aimbot, soft aim, silent aim, triggerbot, **colorbot**, visibility check, recoil control |
-| Wallhack education | fog of war limits, wallhack through walls (informational) |
-| HWID | hwid spoofer, hwid ban reset, **VAN 152**, hardware ban |
-| Patch / status | cheat status, patch day, loader setup, BattlEye updates |
+| Cluster | Representative competitor phrases |
+|---------|-------------------------------------|
+| Buy / trust | undetected r6 cheats, private r6 cheat, best r6 cheats 2026, instant delivery, live detection status, automatic key delivery |
+| ESP core | player esp, skeleton esp, box esp, health esp, **gadget esp**, **operator ability esp**, wallhack |
+| Gadget detail | drone esp, claymore esp, camera esp, bulletproof camera, thermite breach icon |
+| Radar | 2d radar, **object esp**, minimap-style overlay |
+| Aim | aimbot, multipoint bone, soft aim, triggerbot, peek duels, recoil (no wallbang unless product lists it) |
+| Stream | streamproof, OBS, GeForce Experience, Medal |
+| Anti-cheat | BattlEye, not ban-proof, patch 24–48h update narrative |
+| HWID | hwid spoofer, **hwid reset included** |
+| DMA | cloud dma, dma card, second PC |
 
 ---
 
-## 3. Gap matrix (after this pass)
+## 3. Gap matrix (2026-12-02)
 
-| Keyword | On buytarkovcheats.net | Competitor strength | Primary route / action |
-|--------|----------------------|---------------------|-------------------------|
-| private tarkov cheat | Y — meta `/`, hub, FAQ | High | `/`, `/products/tarkov-hacks/` |
-| undetected tarkov cheats | Y — meta home, hub, ban-risk blog | High | `/`, `/blog/ban-risk-official/` |
-| quest helper tarkov | Y — meta Lite, product bullets | Medium | `/products/tarkov-hacks/lite/` |
-| container esp tarkov | Y — meta + loot blog | Medium | `/blog/tarkov-loot-esp/` |
-| exfil esp tarkov | Y — meta Lite + ESP guide | Medium | `/blog/tarkov-esp-explained/` |
-| colorbot tarkov | Y — meta Pro | Medium (ProCheat) | `/products/tarkov-hacks/pro/` |
-| visibility check aimbot | Y — meta Pro, feature bullets | Medium | Pro + home combat card |
-| tarkov glow esp | Y — meta Pro, global list | Low–Medium | Pro meta |
-| fog of war wallhack | Y — blog esp routes + new H2 | Medium (Saturn) | `/blog/tarkov-esp-explained/` |
-| VAN 152 tarkov | Y — support, FAQ meta | Medium (Saturn) | `/support/`, `/faq/` |
-| tarkov patch day cheats | Y — status, support | Medium | `/status/`, `/support/` |
-| best tarkov cheats 2026 | Y — home, hub (prioritized in meta order) | High | `/`, hub |
-| instant delivery tarkov cheat | Y — hub meta | Medium | `/products/tarkov-hacks/` |
-| tarkov cash / supply / ammo crate esp | **Removed** | N/A (wrong niche) | — |
+| Keyword / phrase | On buyr6cheats.net | Competitor | Primary route |
+|------------------|-------------------|--------------|---------------|
+| gadget esp r6 | Y | High | `/products/r6-hacks/lite/`, `/blog/r6-loot-esp/` |
+| operator ability esp r6 | Y (added) | High | Lite, `/blog/r6-loot-esp/` |
+| object esp r6 | Y (added) | Medium | Lite, ESP guide |
+| camera esp r6 / drone esp r6 | Y (added) | High | `/blog/r6-loot-esp/` |
+| minimap esp r6 | Y | Medium | `/blog/r6-esp-explained/` |
+| out of fov arrows r6 | Y (added) | Medium | Pro meta / script blog |
+| streamproof obs r6 | Y | High | `/blog/stream-proof/` |
+| streamproof geforce r6 | Y (added) | Medium | `/blog/stream-proof/` |
+| live cheat status / detection status | Y (status page) | High | `/status/` |
+| instant delivery r6 cheat | Y | High | products hub |
+| hwid reset r6 | Y (added) | Medium | spoofer, support |
+| multipoint aimbot r6 | Y (added) | Medium | Pro (honest scope) |
+| private r6 cheat | Y | High | `/`, hub |
+| undetected r6 cheats | Y (ban-risk owns tone) | High | `/blog/ban-risk-official/` |
+| colorbot r6 | Y | Medium | Pro |
+| VAN 152 r6 | Y | Medium | FAQ, support |
+| fog of war wallhack r6 | Y | Medium | `/blog/r6-esp-explained/` |
+| quest / extract / container esp | **Removed** | Wrong niche | — |
 
 ---
 
 ## 4. Per-route meta focus (12-term cap)
 
-After `META_TAIL` merge and slice, priority routes target:
+See `ROUTE_KEYWORD_FOCUS` in [`seoKeywords.ts`](../src/config/seoKeywords.ts). Priority owners:
 
-| Route | Focus terms (first in list) |
-|-------|----------------------------|
-| `/` | hacks, cheats, buy, best 2026, private cheat, undetected, patch-ready, esp, cheat status |
-| `/products/tarkov-hacks/` | buy, private cheat, compare, best 2026, lite vs pro, price, undetected, instant delivery |
-| `/products/tarkov-hacks/lite/` | esp, loot, extract, exfil, container, quest, player esp, wallhack, radar, snaplines, chams |
-| `/products/tarkov-hacks/pro/` | aimbot, visibility check, soft aim, triggerbot, colorbot, silent aim, no recoil, glow esp, script |
-| `/support/` | troubleshooting, loader, VAN 152, hwid ban, patch day |
-| `/blog/tarkov-esp-explained/` | canonical ESP/map hack pillar (`/blog/esp/` → 301 here) |
+| Route | Intent owner |
+|-------|----------------|
+| `/` | buy, best 2026, private cheat, status, BattlEye |
+| `/products/r6-hacks/` | compare, price, lite vs pro, instant delivery |
+| `/products/r6-hacks/lite/` | gadget esp, radar, player esp, objective esp |
+| `/products/r6-hacks/pro/` | aimbot, soft aim, triggerbot, visibility check |
+| `/status/` | live status, patch day, last update |
+| `/blog/r6-esp-explained/` | ESP pillar (canonical; `/blog/esp/` → 301) |
+| `/blog/r6-loot-esp/` | gadget / utility ESP |
+| `/blog/ban-risk-official/` | undetected / ban risk (honest) |
+| `/blog/stream-proof/` | OBS / GeForce / Medal |
 
-Full export: `npm run seo:inventory` → [`docs/seo-inventory.csv`](seo-inventory.csv).
+Full export: `npm run seo:inventory` → [`seo-inventory.csv`](seo-inventory.csv).
 
 ---
 
 ## 5. Maintenance
 
-1. After title/description edits: `npm run seo:meta`
-2. Before deploy: `npm run build:lean`
-3. Re-export inventory when adding routes: `npm run seo:inventory`
-4. When competitors shift SERP: add terms to `GAP_AND_COMPETITOR_KEYWORDS` and matching `ROUTE_KEYWORD_FOCUS` entry; remove weak terms to stay at 12 meta tags per URL.
+1. `npm run seo:meta` after title/description edits
+2. `npm run build:lean` before body-similarity / smoke
+3. Post-deploy: `npm run seo:smoke` on apex
+4. When SERP shifts: update `GAP_AND_COMPETITOR_KEYWORDS` + this doc

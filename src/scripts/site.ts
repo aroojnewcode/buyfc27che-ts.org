@@ -131,12 +131,12 @@ function initThemeMetaColor() {
   observer.observe(document.documentElement, { attributes: true, attributeFilter: ['class'] });
 }
 
-function initTarkovVsLegit() {
-  document.querySelectorAll('[data-tarkov-vs-legit]').forEach((root) => {
-    if (root.getAttribute('data-tarkov-vs-legit-bound') === 'true') return;
-    root.setAttribute('data-tarkov-vs-legit-bound', 'true');
+function initR6VsLegit() {
+  document.querySelectorAll('[data-r6-vs-legit]').forEach((root) => {
+    if (root.getAttribute('data-r6-vs-legit-bound') === 'true') return;
+    root.setAttribute('data-r6-vs-legit-bound', 'true');
 
-    const cells = root.querySelectorAll<HTMLButtonElement>('[data-tarkov-vs-legit-cell]');
+    const cells = root.querySelectorAll<HTMLButtonElement>('[data-r6-vs-legit-cell]');
     if (!cells.length) return;
 
     const select = (target: HTMLButtonElement) => {
@@ -206,7 +206,7 @@ function bootSite() {
   initFonts();
   initFaqFilters();
   initSupportPlaybook();
-  initTarkovVsLegit();
+  initR6VsLegit();
   initNavHighlight();
   initInPageScroll();
   initProductDescToggle();

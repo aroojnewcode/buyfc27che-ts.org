@@ -1,5 +1,5 @@
 {
-  "name": "buytarkovcheats",
+  "name": "buyr6cheats",
   "type": "module",
   "version": "0.0.1",
   "engines": {
@@ -25,6 +25,9 @@
     "seo:smoke:local": "node scripts/smoke-dist.mjs",
     "seo:postdeploy": "node scripts/seo-postdeploy.mjs",
     "seo:ping-sitemap": "node scripts/ping-sitemaps.mjs",
+    "seo:media-check": "node scripts/check-hero-media.mjs",
+    "seo:forum-gsc": "node scripts/export-forum-gsc-tracker.mjs",
+    "seo:deploy-prep": "node scripts/seo-deploy-prep.mjs",
     "seo:jsonld": "node scripts/validate-jsonld-dist.mjs",
     "seo:indexability": "node scripts/verify-indexability.mjs",
     "bing:submit": "node scripts/bing-webmaster-submit.mjs",
@@ -36,8 +39,8 @@
     "start": "node scripts/serve.mjs",
     "astro": "astro",
     "optimize:images": "node scripts/optimize-images.mjs",
-    "media:tarkov": "node scripts/optimize-images.mjs",
-    "brand:icons": "node scripts/make-favicon.mjs",
+    "media:r6": "node scripts/optimize-images.mjs",
+    "brand:icons": "node scripts/remove-checkerboard-bg.mjs && node scripts/make-favicon.mjs && node scripts/prepare-emblem-image.mjs public/brand/r6-favicon-source.png",
     "brand:emblem": "node scripts/prepare-emblem-image.mjs",
     "env:init": "node scripts/ensure-env.mjs",
     "seo:init-env": "node scripts/ensure-seo-local-env.mjs",

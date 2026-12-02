@@ -16,19 +16,19 @@ interface Props {
 }
 
 const defaultLinks: LinkItem[] = [
-  { href: ROUTES.products, label: 'Shop Escape from Tarkov hack products' },
-  { href: '/blog/tarkov-hacks-features/', label: 'Escape from Tarkov cheats list (2026)' },
-  { href: '/blog/tarkov-modes-guide/', label: 'Escape from Tarkov modes glossary' },
-  { href: '/products/tarkov-hacks/pro/', label: 'Buy Pro ESP & script' },
-  { href: '/products/tarkov-hacks/utilities/', label: 'Compare utilities' },
+  { href: ROUTES.products, label: 'Shop Rainbow Six Siege hack products' },
+  { href: '/blog/r6-hacks-features/', label: 'Rainbow Six Siege cheats list (2026)' },
+  { href: '/blog/r6-modes-guide/', label: 'Tom Clancy’s Rainbow Six Siege modes glossary' },
+  { href: '/products/r6-hacks/pro/', label: 'Buy Pro ESP & script' },
+  { href: '/products/r6-hacks/utilities/', label: 'Compare utilities' },
   { href: ROUTES.blog, label: 'Buy guides & setup tips' },
   { href: ROUTES.faq, label: 'Pre-purchase FAQ' },
   { href: ROUTES.reviews, label: 'Buyer reviews' },
 ];
 
-const { title = 'Shop Escape from Tarkov hacks & guides', links = defaultLinks, class: className } =
+const { title = 'Shop Rainbow Six Siege hacks & guides', links = defaultLinks, class: className } =
   Astro.props;
-const checkout = checkoutPath('tarkov');
+const checkout = checkoutPath('r6');
 const checkoutAttrs = externalLinkProps(checkout);
 ---
 

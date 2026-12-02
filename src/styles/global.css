@@ -422,7 +422,7 @@ html.dark a.nav-link[data-nav-link]:hover .icon-app {
   color: var(--primary-foreground);
 }
 
-/* Navbar corner: logo only; Escape from Tarkov Hacks text slides out on hover — no pill frame */
+/* Navbar corner: logo only; Rainbow Six Siege Hacks text slides out on hover — no pill frame */
 .brand-corner {
   position: relative;
   z-index: 60;
@@ -526,7 +526,7 @@ html.dark a.nav-link[data-nav-link]:hover .icon-app {
 .brand-corner:hover .brand-corner__title,
 .brand-corner:focus-visible .brand-corner__title {
   opacity: 1;
-  max-width: min(12.5rem, 52vw);
+  max-width: min(7.5rem, 40vw);
   transform: translateX(0);
   pointer-events: auto;
 }
@@ -540,7 +540,7 @@ html.dark a.nav-link[data-nav-link]:hover .icon-app {
   .brand-corner:active .brand-corner__title,
   .brand-corner.brand-corner--show-title .brand-corner__title {
     opacity: 1;
-    max-width: min(12.5rem, 52vw);
+    max-width: min(7.5rem, 40vw);
     transform: translateX(0);
   }
 }

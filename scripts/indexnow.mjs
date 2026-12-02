@@ -16,7 +16,7 @@ loadDotEnv();
 const root = process.cwd();
 const dist = path.join(root, 'dist');
 const key = resolveIndexNowKey();
-const host = process.env.INDEXNOW_HOST?.trim() || 'buytarkovcheats.net';
+const host = process.env.INDEXNOW_HOST?.trim() || 'buyr6cheats.net';
 const origin = (process.env.SITE_ORIGIN || `https://${host}`).replace(/\/$/, '');
 const strict =
   process.env.INDEXNOW_STRICT === '1' ||

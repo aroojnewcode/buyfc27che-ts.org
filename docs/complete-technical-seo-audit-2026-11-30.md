@@ -1,4 +1,4 @@
-# Complete technical SEO audit — buytarkovcheats.net
+# Complete technical SEO audit — buyr6cheats.net
 
 **Date:** 2026-11-30  
 **Scope:** 110 built HTML routes · 104 indexable URLs in XML sitemaps  
@@ -27,7 +27,7 @@
 
 | Check | |
 |-------|---|
-| Unique HTTPS canonical on all 110 pages (`https://buytarkovcheats.net/…/`) | ✅ |
+| Unique HTTPS canonical on all 110 pages (`https://buyr6cheats.net/…/`) | ✅ |
 | No `http://` canonicals | ✅ |
 | No wrong-host canonicals | ✅ |
 | `index, follow` on 104 commercial/content URLs | ✅ |
@@ -43,7 +43,7 @@
 | Check | |
 |-------|---|
 | HTTP → HTTPS 301 (worker) | ✅ |
-| `www` → apex `buytarkovcheats.net` 301 | ✅ |
+| `www` → apex `buyr6cheats.net` 301 | ✅ |
 | HSTS in `_headers` + worker | ✅ |
 | Cloudflare `run_worker_first` (redirects before assets) | ✅ |
 | 116 legacy path 301s (`PATH_REDIRECTS` / `_redirects`) | ✅ |
@@ -94,7 +94,7 @@
 | Forum↔blog title token overlap (8 pairs) — monitor in GSC | ⚠️ watch |
 | Checkout partner + Discord URLs return HTTP 200 | ✅ |
 
-### Competitor / keyword coverage (vs procheat, buytarkovcheat, cheatsfortarkov, etc.)
+### Competitor / keyword coverage (vs procheat, buyr6cheat, cheatsforr6, etc.)
 
 | Check | |
 |-------|---|
@@ -149,7 +149,7 @@
 1. `npm run build:lean && npm run deploy`
 2. Set Cloudflare Build: `PUBLIC_GOOGLE_SITE_VERIFICATION`, `PUBLIC_BING_SITE_VERIFICATION`, `PUBLIC_GA_MEASUREMENT_ID`
 3. `npm run seo:smoke` + `npm run seo:postdeploy` from your network
-4. Submit `https://buytarkovcheats.net/sitemap-index.xml` in GSC and Bing
+4. Submit `https://buyr6cheats.net/sitemap-index.xml` in GSC and Bing
 5. Use GSC Performance to decide whether to rewrite the 8 forum↔blog overlap pairs
 
 ---

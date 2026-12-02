@@ -1,10 +1,10 @@
-import { CHECKOUT_URLS, TARKOV_CHECKOUT_URL } from './checkout-redirects.mjs';
+import { CHECKOUT_URLS, R6_CHECKOUT_URL } from './checkout-redirects.mjs';
 
 /** Partner checkout destinations (affiliate). */
 export const CHECKOUT = CHECKOUT_URLS;
 
 /** All Get access / Buy CTAs use this URL. */
-export const PRIMARY_CHECKOUT_URL = TARKOV_CHECKOUT_URL;
+export const PRIMARY_CHECKOUT_URL = R6_CHECKOUT_URL;
 
 /** @deprecated Use PRIMARY_CHECKOUT_URL */
 export const ZADEYO_CHECKOUT_URL = PRIMARY_CHECKOUT_URL;
@@ -13,7 +13,7 @@ export type CheckoutProduct = keyof typeof CHECKOUT;
 
 /** URL slug for /go/[slug]/ checkout redirect pages. */
 export const CHECKOUT_SLUGS: Record<CheckoutProduct, string> = {
-  tarkov: 'tarkov',
+  r6: 'r6',
   skinChanger: 'skin-changer',
   hwidSpoofer: 'hwid-spoofer',
   ugc: 'ugc',
@@ -25,22 +25,22 @@ export const CHECKOUT_SLUG_TO_PRODUCT = Object.fromEntries(
 ) as Record<string, CheckoutProduct>;
 
 /** Partner checkout URL for visible “Get access” / buy CTAs (same tab — no target=_blank). */
-export function checkoutPath(product: CheckoutProduct = 'tarkov'): string {
+export function checkoutPath(product: CheckoutProduct = 'r6'): string {
   return CHECKOUT[product];
 }
 
 /** Internal /go/* path (blog links, bookmarks); 302 via public/_redirects. */
-export function checkoutRedirectPath(product: CheckoutProduct = 'tarkov'): string {
+export function checkoutRedirectPath(product: CheckoutProduct = 'r6'): string {
   return `/go/${CHECKOUT_SLUGS[product]}/`;
 }
 
 /** Alias used by /go/[slug] static redirect pages. */
-export function checkoutExternalUrl(product: CheckoutProduct = 'tarkov'): string {
+export function checkoutExternalUrl(product: CheckoutProduct = 'r6'): string {
   return CHECKOUT[product];
 }
 
 /** Default product checkout redirect (replaces legacy Support CTAs). */
-export const PRIMARY_CHECKOUT_PATH = checkoutPath('tarkov');
+export const PRIMARY_CHECKOUT_PATH = checkoutPath('r6');
 
 /** Map internal product slugs to checkout redirect paths. */
 export function checkoutForSlug(slug: string): string {
@@ -57,7 +57,7 @@ export function checkoutForSlug(slug: string): string {
     case 'lite':
     case 'pro':
     default:
-      return checkoutPath('tarkov');
+      return checkoutPath('r6');
   }
 }
 
@@ -94,12 +94,10 @@ export function resolveCheckoutHref(href: string): string {
     return checkoutPath('cloudDma');
   }
   if (
-    href.includes('%2Fproducts%2Fescape-from-tarkov') ||
-    href.includes('/products/escape-from-tarkov') ||
-    href.includes('%2Fproducts%2Ftarkov') ||
-    href.includes('/products/tarkov')
+    href.includes('%2Fproducts%2Frainbow-six-siege') ||
+    href.includes('/products/rainbow-six-siege')
   ) {
-    return checkoutPath('tarkov');
+    return checkoutPath('r6');
   }
 
   return href;

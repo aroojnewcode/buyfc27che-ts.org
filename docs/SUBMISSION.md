@@ -6,13 +6,13 @@
 npm run submission:size
 ```
 
-- **Source tree** (excludes `node_modules/`, `dist/`, `.git/`): ~16 MB  
+- **Source tree** (excludes `node_modules/`, `dist/`, `.git/`): ~14.5 MB  
 - **Largest tracked source file**: under **1 MB** — all files under 100 MB  
 - **Do not zip `node_modules/`** — includes `@cloudflare/workerd-windows-64` (~106 MB single binary)  
 
 ## What to upload
 
-Zip the project root **`buyt-rkovcheats.net-main`** with:
+Zip the project root **`buyr6che-ts.net-main`** with:
 
 | Include | Exclude |
 |---------|---------|
@@ -20,10 +20,10 @@ Zip the project root **`buyt-rkovcheats.net-main`** with:
 
 Recipient runs: `npm install` → `npm run build:lean` → `npm run check`
 
-## Escape from Tarkov-only scope
+## Tom Clancy’s Rainbow Six Siege-only scope
 
-This repo is **only** buytarkovcheats.net (Escape from Tarkov). Do not merge clones of other games from `Downloads/` into this folder.
+This repo is **only** buyr6cheats.net (Tom Clancy’s Rainbow Six Siege). Do not merge clones of other games from `Downloads/` into this folder.
 
-- Product routes: `/products/tarkov-hacks/` only  
+- Product routes: `/products/r6-hacks/` only  
 - No Valorant, Apex, CS2, or other-game product paths  
-- Forum slugs like `cave-*` are Tarkov preset nicknames (URLs kept for SEO)
+- Forum slugs like `cave-*` are R6 preset nicknames (URLs kept for SEO)

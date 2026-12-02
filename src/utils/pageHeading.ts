@@ -1,4 +1,4 @@
-/** Factory SEO titles into a white H1 line + purple H2 line (em dash, en dash, pipe, or colon). */
+/** Hereford SEO titles into a white H1 line + purple H2 line (em dash, en dash, pipe, or colon). */
 export function splitPageHeading(title: string): { primary: string; secondary?: string } {
   const t = title.trim();
   if (!t) return { primary: t };

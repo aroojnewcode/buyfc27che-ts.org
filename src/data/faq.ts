@@ -29,21 +29,21 @@ function link(text: string, href: string): string {
   return `<a href="${normalizeInternalPath(href)}">${text}</a>`;
 }
 
-const lite = link('Escape from Tarkov Lite (ESP & radar)', productPath('lite'));
-const pro = link('Escape from Tarkov Pro (aimbot & recoil modules)', productPath('pro'));
-const productsHub = link('Escape from Tarkov hack products', ROUTES.products);
+const lite = link('R6 Lite (ESP & radar)', productPath('lite'));
+const pro = link('R6 Pro (aimbot & recoil modules)', productPath('pro'));
+const productsHub = link('R6 hack products', ROUTES.products);
 const hwid = link('HWID Spoofer', productPath('hwid-spoofer'));
 const ugc = link('account recovery', productPath('ugc'));
 const skin = link('Skin preview', productPath('unlock-all'));
 const faqPage = link('full FAQ', ROUTES.faq);
 const blog = link('blog guides', ROUTES.blog);
 
-const guideFeatures = link('Escape from Tarkov hacks features guide', blogPostPath('features'));
+const guideFeatures = link('R6 hacks features guide', blogPostPath('features'));
 const guideLiteVsPro = link('feature comparison guide', blogPostPath('lite-vs-pro'));
-const guideEsp = link('ESP and radar setup guide', blogPostPath('tarkov-esp-explained'));
+const guideEsp = link('ESP and radar setup guide', blogPostPath('r6-esp-explained'));
 const guidePatch = link('game patch day checklist', blogPostPath('security-patch'));
 const guideBanRisk = link('ban risk guide', blogPostPath('ban-risk-official'));
-const guideBuy = link('how to buy Escape from Tarkov hacks in 2026', blogPostPath('buy-guide'));
+const guideBuy = link('how to buy R6 hacks in 2026', blogPostPath('buy-guide'));
 const guideExternal = link('external cheat guide', blogPostPath('external'));
 const guideStream = link('stream-proof setup guide', blogPostPath('stream-proof'));
 const guideAdmin = link('in-game console and debug commands guide', blogPostPath('cheat-codes'));
@@ -56,21 +56,21 @@ export const siteFaqs: SiteFaqItem[] = [
     id: 'status',
     topic: 'setup',
     icon: 'faqStatus',
-    q: 'Where do I check if Escape from Tarkov hacks are online?',
-    a: a('Look at the status banner on buytarkovcheats.net (and the status channel if you use Discord). Check it after every Escape from Tarkov or BattlEye patch before you launch the loader.'),
+    q: 'Where do I check if R6 hacks are online?',
+    a: a('Look at the status banner on buyr6cheats.net (and the status channel if you use Discord). Check it after every R6 or BattlEye patch before you launch the loader.'),
   },
   {
     id: 'after-buy',
     topic: 'setup',
     icon: 'faqAfterBuy',
     q: 'What happens after I buy?',
-    a: a('Your portal unlocks the loader, setup guide and config library via our secure checkout. Follow the guide before launching Escape from Tarkov, and start the loader before the game so BattlEye sees a clean launch order.'),
+    a: a('Your portal unlocks the loader, setup guide and config library via our secure checkout. Follow the guide before launching R6, and start the loader before the game so BattlEye sees a clean launch order.'),
   },
   {
     id: 'ban-risk',
     topic: 'safety',
     icon: 'faqBanRisk',
-    q: 'Can I get banned using Escape from Tarkov hacks?',
+    q: 'Can I get banned using R6 hacks?',
     a: a('Yes. BattlEye, server checks, and player reports all play a part, and bans can stick to your account or hardware. Read status, use calm settings, and only proceed if you accept that risk.'),
   },
   {
@@ -78,7 +78,7 @@ export const siteFaqs: SiteFaqItem[] = [
     topic: 'setup',
     icon: 'faqPlatforms',
     q: 'Which platforms are supported?',
-    a: a('Escape from Tarkov on Windows 10 or 11 (64-bit) only. Consoles, macOS, and Linux are not supported.'),
+    a: a('R6 on Windows 10 or 11 (64-bit) only. Consoles, macOS, and Linux are not supported.'),
   },
   {
     id: 'license-move',
@@ -98,8 +98,8 @@ export const siteFaqs: SiteFaqItem[] = [
     id: 'what-is-esp',
     topic: 'esp',
     icon: 'faqWhatIsEsp',
-    q: 'What is Escape from Tarkov ESP and what does it show?',
-    a: `Player ESP draws boxes, names, health, distance, and skeletons through walls. Loot ESP tags containers, extracts, and gear you filter in. ${lite} covers the full awareness overlay. ${pro} adds aim help on top. Setup details are in the ${guideEsp}.`,
+    q: 'What is R6 ESP and what does it show?',
+    a: `Player ESP draws boxes, names, health, distance, and skeletons through walls. Gadget ESP tags containers, extracts, and gear you filter in. ${lite} covers the full awareness overlay. ${pro} adds aim help on top. Setup details are in the ${guideEsp}.`,
     scopes: ['lite', 'pro'],
   },
   {
@@ -113,22 +113,22 @@ export const siteFaqs: SiteFaqItem[] = [
     id: 'aimbot-esp-wallhack',
     topic: 'esp',
     icon: 'faqEspVsScripts',
-    q: 'What is the difference between aimbot, ESP, and wallhack on Escape from Tarkov?',
-    a: `ESP is the extra boxes, health, distance, loot and container timers, and radar stuff on your screen. When people say wallhack, they usually mean that same player ESP through walls. Aimbot and Trigger Bot on ${pro} actually move or click for you based on your sliders. ${lite} is awareness only. More detail in the ${guideLiteVsPro} and ${guideEsp}.`,
+    q: 'What is the difference between aimbot, ESP, and wallhack on R6?',
+    a: `ESP is the extra boxes, health, distance, gadget tags, round timers, and radar on your screen. When people say wallhack, they usually mean that same player ESP through walls. Aimbot and Trigger Bot on ${pro} actually move or click for you based on your sliders. ${lite} is awareness only. More detail in the ${guideLiteVsPro} and ${guideEsp}.`,
   },
   {
     id: 'radar-hack-lite',
     topic: 'esp',
     icon: 'faqEspSafer',
     q: 'Is the 2D radar the same as a radar hack?',
-    a: `On ${lite}, the 2D radar is a top-down overlay of nearby players—many buyers search "radar hack" and mean this, not the in-game minimap alone. It ships with player ESP and loot, container, and quest timer callouts. Tune render distance so live raid queues stay readable.`,
+    a: `On ${lite}, the 2D radar is a top-down overlay of nearby players—many buyers search "radar hack" and mean this, not the in-game minimap alone. It ships with player ESP, gadget ESP, and optional objective tags. Tune render distance so ranked queues stay readable.`,
     scopes: ['lite', 'pro'],
   },
   {
     id: 'triggerbot-pro',
     topic: 'scripts',
     icon: 'faqWhichTierScripts',
-    q: 'What does Trigger Bot do on Escape from Tarkov Pro?',
+    q: 'What does Trigger Bot do on R6 Pro?',
     a: `Trigger Bot fires when your crosshair is on a valid target, with a delay you set. It is a ${pro} module only—not on ${lite}. Most buyers leave it off until aimbot smoothing feels natural, then add a reaction delay so clicks do not look instant. Details in the ${guideCombo}.`,
     scopes: ['pro'],
   },
@@ -136,29 +136,29 @@ export const siteFaqs: SiteFaqItem[] = [
     id: 'patch-wait-cheats',
     topic: 'setup',
     icon: 'faqStatus',
-    q: 'How long should I wait after an Escape from Tarkov patch before using cheats?',
-    a: `Wait until the status banner shows green for your tier. Patches can break loaders for hours or days. Grab the new build in the portal, test in the shooting range, then try a quiet live raid. Steps: ${guidePatch}.`,
+    q: 'How long should I wait after an R6 patch before using cheats?',
+    a: `Wait until the status banner shows green for your tier. Patches can break loaders for hours or days. Grab the new build in the portal, test in the Training Grounds, then try a quiet live match. Steps: ${guidePatch}.`,
   },
   {
     id: 'recoil-not-zero',
     topic: 'scripts',
     icon: 'faqWhichTierScripts',
     q: 'Is recoil control the same as "no recoil" cheats?',
-    a: `No. ${pro} uses recoil macros to tame spray patterns—you still aim. Sellers who promise zero recoil often mean 100% compensation, which looks robotic on AK-74 and M4A1 bursts. Start below max and test per gun in offline or the hideout range.`,
+    a: `No. ${pro} uses recoil macros to tame spray patterns—you still aim. Sellers who promise zero recoil often mean 100% compensation, which looks robotic on R4-C and 556XI bursts. Start below max and test per gun in offline or the Training Grounds.`,
     scopes: ['pro'],
   },
   {
     id: 'undetected-claims',
     topic: 'safety',
     icon: 'faqUndetected',
-    q: 'Are Escape from Tarkov cheats undetected?',
+    q: 'Are R6 cheats undetected?',
     a: `Nobody can promise permanent undetected access. BattlEye, player reports, and patch-day updates always apply. We publish live status instead of undetected badges. Read the ${guidePatch} and ${guideBanRisk} before you queue public.`,
   },
   {
     id: 'hack-price-hub',
     topic: 'products',
     icon: 'faqAfterBuy',
-    q: 'Where do I see Escape from Tarkov hack prices?',
+    q: 'Where do I see R6 hack prices?',
     a: `Lite and Pro pricing is on the ${productsHub} before checkout. Plans can change when modules update—always confirm price on the product card the day you buy. Utilities (HWID, account recovery, skins, DMA) have separate prices on their pages.`,
   },
   {
@@ -166,7 +166,7 @@ export const siteFaqs: SiteFaqItem[] = [
     topic: 'plans',
     icon: 'faqWhichTierEsp',
     q: 'Which feature set do I need for ESP only?',
-    a: `${lite} is awareness only: Player ESP, loot ESP, radar, FOV hack and stream-proof overlay. ${pro} adds Aimbot, soft aim and Recoil control macros.`,
+    a: `${lite} is awareness only: Player ESP, gadget ESP, radar, FOV hack and stream-proof overlay. ${pro} adds Aimbot, soft aim and Recoil control macros.`,
     scopes: ['lite'],
   },
   {
@@ -189,8 +189,8 @@ export const siteFaqs: SiteFaqItem[] = [
     id: 'no-recoil control',
     topic: 'scripts',
     icon: 'faqWhichTierScripts',
-    q: 'How does Recoil control macros work in Escape from Tarkov?',
-    a: `Recoil macros pull sprays down per gun profile. Keep compensation under 100% so your counter-strafes still look normal. Test each main in the shooting range before you enter a raid.`,
+    q: 'How does Recoil control macros work in R6?',
+    a: `Recoil macros pull sprays down per gun profile. Keep compensation under 100% so your counter-strafes still look normal. Test each main in the Training Grounds before you enter a match.`,
     scopes: ['pro'],
   },
   {
@@ -211,7 +211,7 @@ export const siteFaqs: SiteFaqItem[] = [
     id: 'patch-ready',
     topic: 'safety',
     icon: 'faqUndetected',
-    q: 'Are patch-ready Escape from Tarkov hacks guaranteed?',
+    q: 'Are patch-ready R6 hacks guaranteed?',
     a: a('No. Patch-ready is the current status on the product page—not a permanent guarantee. Stop if the build shows updating, testing or detected, and never play on your main account while a status is unclear.'),
   },
   {
@@ -226,7 +226,7 @@ export const siteFaqs: SiteFaqItem[] = [
     topic: 'products',
     icon: 'faqHwidWhen',
     q: 'When do I need the HWID Spoofer?',
-    a: `Use ${hwid} when a fresh Escape from Tarkov account gets blocked instantly on one PC but works on another—a hardware-level restriction. It is not for account-only bans; see ${ugc} for appeal workflows instead.`,
+    a: `Use ${hwid} when a fresh R6 account gets blocked instantly on one PC but works on another—a hardware-level restriction. It is not for account-only bans; see ${ugc} for appeal workflows instead.`,
     scopes: ['hwid-spoofer'],
   },
   {
@@ -234,14 +234,14 @@ export const siteFaqs: SiteFaqItem[] = [
     topic: 'safety',
     icon: 'faqHwidWhen',
     q: 'Do I need a new account and a spoofer after a BattlEye ban?',
-    a: `Usually both: a new Escape from Tarkov account with Escape from Tarkov, plus ${hwid} if the ban is tied to your hardware. Read the ${guideHwid} before buying anything, and never reuse the banned account on your main PC.`,
+    a: `Usually both: a new R6 account with R6, plus ${hwid} if the ban is tied to your hardware. Read the ${guideHwid} before buying anything, and never reuse the banned account on your main PC.`,
   },
   {
     id: 'ugc-what',
     topic: 'products',
     icon: 'faqUgcWhat',
     q: 'What is account recovery?',
-    a: `${ugc} (Unban & Governance Control) is an appeal workspace for Escape from Tarkov / BattlEye and BattlEye bans and Escape from Tarkov account restrictions—custom workflows and case tracking, not a guaranteed unban service.`,
+    a: `${ugc} (Unban & Governance Control) is an appeal workspace for R6 / BattlEye and BattlEye and kernel bans and R6 account restrictions—custom workflows and case tracking, not a guaranteed unban service.`,
     scopes: ['ugc'],
   },
   {
@@ -256,15 +256,15 @@ export const siteFaqs: SiteFaqItem[] = [
     id: 'external-loader',
     topic: 'products',
     icon: 'faqExternalLoader',
-    q: 'Is the loader injected into the Escape from Tarkov folder?',
-    a: `Escape from Tarkov Hacks runs external with cloud config sync—no files are written into the Escape from Tarkov install directory. ban risk still applies. See the ${guideExternal} and ${productsHub}.`,
+    q: 'Is the loader injected into the R6 folder?',
+    a: `R6 Hacks runs external with cloud config sync—no files are written into the R6 install directory. ban risk still applies. See the ${guideExternal} and ${productsHub}.`,
   },
   {
     id: 'blog-vs-cheats',
     topic: 'blog',
     icon: 'faqBlogVsCheats',
-    q: 'Is the shooting range or offline practice the same as Escape from Tarkov hacks?',
-    a: `No. in-game client limitations like dev-only debug toggles only work for admins on servers you own or moderate. Paid Escape from Tarkov hacks are separate products for live sessions—see ${lite} and ${pro}, and the ${guideAdmin}.`,
+    q: 'Is the Training Grounds or offline practice the same as R6 hacks?',
+    a: `No. in-game client limitations like dev-only debug toggles only work for admins on servers you own or moderate. Paid R6 hacks are separate products for live sessions—see ${lite} and ${pro}, and the ${guideAdmin}.`,
   },
   {
     id: 'blog-setup',
@@ -293,59 +293,59 @@ export const siteFaqs: SiteFaqItem[] = [
     topic: 'plans',
     icon: 'faqWhoPro',
     q: 'Who should buy Pro?',
-    a: `live raid players who want aimbot, soft aim, and recoil control macros with ESP and radar already included. Pro is the most popular tier at buytarkovcheats.net.`,
+    a: `live match players who want aimbot, soft aim, and recoil control macros with ESP and radar already included. Pro is the most popular tier at buyr6cheats.net.`,
     scopes: ['pro'],
   },
   {
     id: 'be-update',
     topic: 'safety',
     icon: 'faqBeUpdate',
-    q: 'What should I do after a BattlEye or Escape from Tarkov update?',
-    a: a('Check buytarkovcheats.net status and status channel. Do not launch until the banner shows online. Reload your loader, then use conservative presets and test on a private server or the shooting range first. The game patch day checklist covers the full routine.'),
+    q: 'What should I do after a BattlEye or R6 update?',
+    a: a('Check buyr6cheats.net status and status channel. Do not launch until the banner shows online. Reload your loader, then use conservative presets and test on a private server or the Training Grounds first. The game patch day checklist covers the full routine.'),
   },
   {
     id: 'security-init',
     topic: 'setup',
     icon: 'faqBeUpdate',
     q: 'BattlEye says it failed to initialize—is that a ban?',
-    a: `Usually not. It is most often a broken BattlEye install, a service conflict or a blocked driver. Run the Escape from Tarkov repair tool, reinstall the BattlEye module from the loader folder and restart before assuming a ban. See the ${guideBeInit}; if it is a real ban, check ${ugc}.`,
+    a: `Usually not. It is most often a broken BattlEye install, a service conflict or a blocked driver. Run the R6 repair tool, reinstall the BattlEye module from the loader folder and restart before assuming a ban. See the ${guideBeInit}; if it is a real ban, check ${ugc}.`,
   },
   {
     id: 'discord-help',
     topic: 'setup',
     icon: 'faqDiscordHelp',
     q: 'How do I get install help?',
-    a: a('Open Support after purchase with your order email, Windows version and Escape from Tarkov build number. Staff walk through loader setup live.'),
+    a: a('Open Support after purchase with your order email, Windows version and R6 build number. Staff walk through loader setup live.'),
   },
   {
     id: 'server-types',
     topic: 'plans',
     icon: 'faqServerModes',
     q: 'Do tiers work on the map, online, offline, and PvP matches?',
-    a: `Yes—${lite} and ${pro} include presets for the map, online, offline, and PvP matches in the portal. Tune ESP distance, aim FOV and smoothing before your first live raid session or POI push.`,
+    a: `Yes—${lite} and ${pro} include presets for the map, online, offline, and PvP matches in the portal. Tune ESP distance, aim FOV and smoothing before your first live match session or POI push.`,
   },
   {
     id: 'zoom-hack',
     topic: 'esp',
     icon: 'faqZoomHack',
     q: 'Which feature set includes FOV Hack?',
-    a: `FOV Hack ships on ${lite} and carries through ${pro}. A wider field of view helps in live raid fights and open-field live raid, but keep it near the default range so the server does not flag it.`,
+    a: `FOV Hack ships on ${lite} and carries through ${pro}. A wider field of view helps in live match fights and open-field live match, but keep it near the default range so the server does not flag it.`,
     scopes: ['lite'],
   },
   {
     id: 'loot-esp',
     topic: 'esp',
     icon: 'faqWhatIsEsp',
-    q: 'What does loot and container timer and loot ESP highlight?',
-    a: `Ring countdowns, supply crates, incap markeres, and loot you filter by type or distance. Lite and Pro both include awareness modules; the ${guideEsp} shows how to keep the HUD readable.`,
+    q: 'What does gadget ESP and round timer highlight?',
+    a: `Cameras, drones, traps, defender utility, and round clock callouts you filter by type or distance. Lite and Pro both include awareness modules; the ${guideEsp} shows how to keep the HUD readable.`,
     scopes: ['lite', 'pro'],
   },
   {
     id: 'private-cheats',
     topic: 'safety',
     icon: 'faqPrivateCheats',
-    q: 'What are private Escape from Tarkov hacks?',
-    a: a('Private means per-user keys and maintained builds—not public zip packs. Escape from Tarkov Hacks ships portal delivery for ESP, aim assist and radar tiers.'),
+    q: 'What are private R6 hacks?',
+    a: a('Private means per-user keys and maintained builds—not public zip packs. R6 Hacks ships portal delivery for ESP, aim assist and radar tiers.'),
   },
   {
     id: 'faq-more',
@@ -430,8 +430,8 @@ const blogTopicFaqs: Record<string, SiteFaqItem[]> = {
       id: 'blog-guide-start',
       topic: 'blog',
       icon: 'faqBlogGuideStart',
-      q: 'Should I use the shooting range before live raids?',
-      a: a('No. Offline or local debug tools like dev-only debug toggles only work for admins on servers you own or moderate. Live-server play needs separate Escape from Tarkov hacks from buytarkovcheats.net tiers—and carries ban risk.'),
+      q: 'Should I use the Training Grounds before live matches?',
+      a: a('No. Offline or local debug tools like dev-only debug toggles only work for admins on servers you own or moderate. Live-server play needs separate R6 hacks from buyr6cheats.net tiers—and carries ban risk.'),
     },
     {
       id: 'blog-guide-tier',
@@ -445,7 +445,7 @@ const blogTopicFaqs: Record<string, SiteFaqItem[]> = {
       topic: 'blog',
       icon: 'faqBlogGuideStatus',
       q: 'Is this guide still valid after a patch?',
-      a: a('Check the article date and the live status banner. Patch-day articles note when modules change—status channel has the latest build notes after each Escape from Tarkov update or major patch.'),
+      a: a('Check the article date and the live status banner. Patch-day articles note when modules change—status channel has the latest build notes after each R6 update or major patch.'),
     },
   ],
   Setup: [
@@ -460,8 +460,8 @@ const blogTopicFaqs: Record<string, SiteFaqItem[]> = {
       id: 'blog-setup-lobby',
       topic: 'blog',
       icon: 'faqBlogSetupLobby',
-      q: 'Should I test on a private server or the shooting range first?',
-      a: a('Yes. Load conservative presets in the shooting range or offline practice before busy matchmaking. Tune aim FOV, smoothing, and ESP distance over a few sessions.'),
+      q: 'Should I test on a private server or the Training Grounds first?',
+      a: a('Yes. Load conservative presets in the Training Grounds or offline practice before busy matchmaking. Tune aim FOV, smoothing, and ESP distance over a few sessions.'),
     },
   ],
   Features: [
@@ -488,7 +488,7 @@ const blogTopicFaqs: Record<string, SiteFaqItem[]> = {
       topic: 'blog',
       icon: 'faqBlogSecVac',
       q: 'Is a Security error always a ban?',
-      a: a('No. Start with Escape from Tarkov repair, a BattlEye reinstall and a clean restart. A ban message names the account or hardware; startup errors usually do not.'),
+      a: a('No. Start with R6 repair, a BattlEye reinstall and a clean restart. A ban message names the account or hardware; startup errors usually do not.'),
     },
   ],
   Security: [
@@ -522,7 +522,7 @@ const defaultBlogFaqs: SiteFaqItem[] = [
     topic: 'blog',
     icon: 'faqBlogDefault3',
     q: 'Will settings in this article work next patch?',
-    a: a('Re-check status after every Escape from Tarkov update. Portal presets update with patch notes—reload configs instead of copying old sliders.'),
+    a: a('Re-check status after every R6 update. Portal presets update with patch notes—reload configs instead of copying old sliders.'),
   },
 ];
 
@@ -533,7 +533,7 @@ export function getBlogFaqs(tag: string, slug: string): SiteFaqItem[] {
   const slugHints: SiteFaqItem[] = [];
 
   if (
-    slug === 'tarkov-hacks-features' ||
+    slug === 'r6-hacks-features' ||
     slug.includes('map-hack') ||
     slug.includes('esp') ||
     slug.includes('radar') ||
@@ -544,11 +544,11 @@ export function getBlogFaqs(tag: string, slug: string): SiteFaqItem[] {
       topic: 'esp',
       icon: 'faqBlogSlugEsp',
       q: 'Which feature set covers ESP and radar from this article?',
-      a: `${lite} includes Player ESP, loot and container timer and loot ESP, radar and FOV hack. ${pro} adds aim assist on the same overlay stack.`,
+      a: `${lite} includes Player ESP, gadget ESP, round timer, radar, and FOV hack. ${pro} adds aim assist on the same overlay stack.`,
     });
   }
   if (
-    slug === 'tarkov-hacks-features' ||
+    slug === 'r6-hacks-features' ||
     slug.includes('script') ||
     slug.includes('strafe') ||
     slug.includes('recoil control') ||
@@ -606,6 +606,6 @@ export const compareRows = [
   { feature: 'Target priority (head / chest / body)', icon: 'boneSelect' as const, lite: false, pro: true },
   { feature: 'Aim FOV circle & target selector', icon: 'compareTargetSelector' as const, lite: false, pro: true },
   { feature: 'Recoil control macros / Timing precision', icon: 'noCombo' as const, lite: false, pro: true },
-  { feature: 'Recoil profiles (AK-74, M4A1, PMC)', icon: 'stepCrosshair' as const, lite: false, pro: true },
+  { feature: 'Recoil profiles (R4-C, 556XI, ARX200)', icon: 'stepCrosshair' as const, lite: false, pro: true },
   { feature: 'Trigger Bot', icon: 'triggerBot' as const, lite: false, pro: true },
 ];

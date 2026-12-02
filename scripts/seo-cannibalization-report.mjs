@@ -12,7 +12,7 @@ const csv = path.join(ROOT, 'docs', 'seo-inventory.csv');
 const forumSrc = path.join(ROOT, 'src', 'data', 'forum.ts');
 
 const STOP = new Set([
-  'tarkov',
+  'r6',
   'forum',
   'guide',
   '2026',
@@ -23,8 +23,8 @@ const STOP = new Set([
   'cheat',
   'cheats',
   'online',
-  'raid',
-  'raids',
+  'match',
+  'matches',
   'game',
   'loader',
   'patch',
@@ -60,7 +60,7 @@ const STOP = new Set([
   'time',
   'windows',
   'battleye',
-  'buytarkovcheats',
+  'buyr6cheats',
   'net',
   'status',
   'live',

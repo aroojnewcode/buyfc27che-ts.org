@@ -7,7 +7,7 @@ At line:1 char:1
     + FullyQualifiedErrorId : NativeCommandError
  
 
-> buytarkovcheats@0.0.1 seo:audit
+> buyr6cheats@0.0.1 seo:audit
 > node scripts/seo-audit.mjs && node scripts/seo-schema-prices.mjs && node scripts/validate-jsonld-dist.mjs && node scripts/verify-indexability.mjs
 
 {
@@ -44,7 +44,7 @@ At line:1 char:1
       "/go/cloud-dma/",
       "/go/hwid-spoofer/",
       "/go/skin-changer/",
-      "/go/tarkov/",
+      "/go/r6/",
       "/go/ugc/"
     ]
   },
@@ -101,7 +101,7 @@ At line:1 char:1
     "bingSiteVerification": false,
     "ga4": false,
     "seoLocalEnvFile": false,
-    "sitemapSubmitUrl": "https://buytarkovcheats.net/sitemap-index.xml",
+    "sitemapSubmitUrl": "https://buyr6cheats.net/sitemap-index.xml",
     "indexNowKeyPublic": true,
     "note": "GSC/Bing sitemap submit and IndexNow HTTP 200 require verification tokens in config/seo.local.env (or CF Build vars) plus a live deploy."
   }
