@@ -22,7 +22,7 @@ npm run build
 
 ## Course submission (≤100 MB per file)
 
-Zip **this folder** (`buyr6che-ts.net-main`). Exclude `node_modules/`, `dist/`, and `.git/` (recipients run `npm install` then `npm run build:lean`). Do not merge other game site clones from `Downloads/` into this project.
+Zip **this folder** (`buyr6che-ts.net-main`). Exclude `node_modules/`, `dist/`, `.git/` (recipients run `npm install` then `npm run build:lean`). Do not merge other game site clones from `Downloads/` into this project.
 
 ```bash
 npm run submission:size
