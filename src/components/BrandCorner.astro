@@ -1,17 +1,17 @@
 ---
-import { SITE_WORDMARK } from '../config/site';
+import { SITE_NAVBAR_LOGO } from '../config/site';
 import { t } from '../i18n';
 ---
 
 <a href="/" class="brand-corner" data-brand-corner aria-label={t.ui.homeAria}>
   <span class="brand-corner__shell">
     <img
-      src={SITE_WORDMARK}
+      src={SITE_NAVBAR_LOGO}
       alt=""
       aria-hidden="true"
-      width={960}
-      height={480}
-      class="brand-corner__wordmark h-11 w-auto max-w-[min(72vw,17.5rem)] shrink-0 object-contain object-left sm:h-12 sm:max-w-[21rem] lg:h-[3.25rem] lg:max-w-[24rem]"
+      width={200}
+      height={32}
+      class="brand-corner__wordmark brand-corner__nav-gun shrink-0 object-contain object-left"
       draggable="false"
       loading="eager"
       decoding="async"
@@ -21,7 +21,7 @@ import { t } from '../i18n';
       class="brand-corner__title font-[family-name:var(--font-heading)] text-sm font-bold uppercase tracking-wide sm:text-base"
       aria-hidden="true"
     >
-      <span class="brand-corner__title-lead">R6</span>
+      <span class="brand-corner__title-lead">Warframe</span>
       <span class="brand-corner__title-accent"> Cheats</span>
     </span>
     <span class="sr-only">{t.site.name}</span>

@@ -422,7 +422,7 @@ html.dark a.nav-link[data-nav-link]:hover .icon-app {
   color: var(--primary-foreground);
 }
 
-/* Navbar corner: logo only; Rainbow Six Siege Hacks text slides out on hover — no pill frame */
+/* Navbar corner: logo only; Warframe Hacks text slides out on hover — no pill frame */
 .brand-corner {
   position: relative;
   z-index: 60;
@@ -490,6 +490,30 @@ html.dark a.nav-link[data-nav-link]:hover .icon-app {
   pointer-events: none;
 }
 
+/* Navbar rifle mark — short height, capped width (not full wordmark size) */
+.brand-corner__nav-gun {
+  height: 1.625rem;
+  max-height: 1.625rem;
+  width: auto;
+  max-width: 4.75rem;
+}
+
+@media (min-width: 640px) {
+  .brand-corner__nav-gun {
+    height: 1.75rem;
+    max-height: 1.75rem;
+    max-width: 5.25rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .brand-corner__nav-gun {
+    height: 1.875rem;
+    max-height: 1.875rem;
+    max-width: 5.5rem;
+  }
+}
+
 .brand-wordmark {
   image-rendering: auto;
   filter: drop-shadow(0 1px 2px color-mix(in oklch, black 30%, transparent));
@@ -526,7 +550,7 @@ html.dark a.nav-link[data-nav-link]:hover .icon-app {
 .brand-corner:hover .brand-corner__title,
 .brand-corner:focus-visible .brand-corner__title {
   opacity: 1;
-  max-width: min(7.5rem, 40vw);
+  max-width: 16rem;
   transform: translateX(0);
   pointer-events: auto;
 }
@@ -540,7 +564,7 @@ html.dark a.nav-link[data-nav-link]:hover .icon-app {
   .brand-corner:active .brand-corner__title,
   .brand-corner.brand-corner--show-title .brand-corner__title {
     opacity: 1;
-    max-width: min(7.5rem, 40vw);
+    max-width: 16rem;
     transform: translateX(0);
   }
 }

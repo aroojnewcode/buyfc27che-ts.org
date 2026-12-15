@@ -9,23 +9,6 @@ import { fileURLToPath } from 'node:url';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
 const REPLACEMENTS = [
-  ['Tom Clancy’s Rainbow Six Siege on PC through the Ubisoft Connect Launcher and our external loader only', 'R6 on PC through Ubisoft Connect and our external loader only'],
-  ['Tom Clancy’s Rainbow Six Siege on PC through the Ubisoft Connect', 'R6 on PC through Ubisoft Connect'],
-  ['Tom Clancy’s Rainbow Six Siege on PC', 'R6 on PC'],
-  ['Tom Clancy’s Rainbow Six Siege', 'R6'],
-  ['Rainbow Six Siege', 'R6'],
-  ['Battlestate', 'Ubisoft'],
-  ['online match online match', 'ranked match'],
-  ['online match', 'ranked match'],
-  ['quick match run', 'quick match'],
-  ['quick match runs', 'quick matches'],
-  ['shooting range', 'Training Grounds'],
-  ['hideout range', 'Training Grounds'],
-  ['loot ESP', 'gadget ESP'],
-  ['loot tags', 'gadget tags'],
-  ['Loot ESP', 'Gadget ESP'],
-  ['extract markers', 'objective markers'],
-  ['quest timers', 'round timers'],
   ['It is important to note that', ''],
   ['In conclusion,', ''],
   ['Additionally,', 'Also,'],
@@ -34,8 +17,11 @@ const REPLACEMENTS = [
   ['robust', 'solid'],
   ['leverage', 'use'],
   ['delve into', 'look at'],
-  ['undetected forever', 'ban-proof forever'],
-  ['not for account-only restrictions', 'not for account-only bans'],
+  ['access plan', 'tier'],
+  ['feature set', 'tier'],
+  ['Third-party software', 'Any loader'],
+  ['Pick an access plan at', 'Pick a tier at'],
+  ['through buywarframecheats.net instead', 'through us instead'],
 ];
 
 const FILES = [
@@ -57,8 +43,6 @@ for (const rel of FILES) {
   for (const [from, to] of REPLACEMENTS) {
     text = text.split(from).join(to);
   }
-  text = text.replace(/\bR6 R6\b/g, 'R6');
-  text = text.replace(/R6 on PC via R6\./g, 'R6 on PC via Ubisoft Connect.');
   if (text !== before) {
     fs.writeFileSync(file, text);
     total++;

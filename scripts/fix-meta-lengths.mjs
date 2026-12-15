@@ -16,91 +16,91 @@ const TITLE_MAX = 60;
 const DESC_MAX = 150;
 
 const DESC_OVERRIDES = {
-  '/products/r6-hacks/':
-    'Compare R6 cheat tiers: Lite ESP, Pro aim, HWID spoofer, skins, and Cloud DMA. Check live status and ban risk before you pick a checkout card.',
-  '/products/r6-hacks/lite/':
-    'R6 Lite: player ESP, wallhack boxes, gadget tags, and 2D radar for ranked play. Verify live status on buyr6cheats.net before checkout.',
-  '/products/r6-hacks/pro/':
-    'R6 Pro adds soft aim, triggerbot, and recoil help on top of Lite ESP. Built for live ranked queues. Check status after every patch.',
-  '/products/r6-hacks/hwid-spoofer/':
-    'BattlEye flagged your PC? R6 HWID spoofer with portal steps for Windows 10/11. Hardware bans only, not account-only locks.',
-  '/products/r6-hacks/unlock-all/':
-    'Preview R6 weapon skins and charms on your client only. Teammates still see real loadouts. Cosmetic utility checkout from the hub.',
-  '/products/r6-hacks/cloud-dma/':
-    'R6 Cloud DMA onboarding sits outside Lite and Pro. Run the compatibility scan, then follow portal setup on your Windows PC.',
-  '/products/r6-hacks/utilities/':
-    'HWID spoofer, ban appeals, skin preview, and Cloud DMA on one page. Pick the R6 utility that matches your problem, not combat tiers.',
+  '/products/warframe-hacks/':
+    'Compare Warframe cheat tiers: Lite ESP, Pro aim, HWID spoofer, skins, and Cloud DMA. Check live status and ban risk before you pick a checkout card.',
+  '/products/warframe-hacks/lite/':
+    'Warframe Lite: player ESP, wallhack boxes, gadget tags, and 2D radar for ranked play. Verify live status on buywarframecheats.net before checkout.',
+  '/products/warframe-hacks/pro/':
+    'Warframe Pro adds soft aim, triggerbot, and recoil help on top of Lite ESP. Built for live ranked queues. Check status after every patch.',
+  '/products/warframe-hacks/hwid-spoofer/':
+    'Easy Anti-Cheat (EAC) flagged your PC? Warframe HWID spoofer with portal steps for Windows 10/11. Hardware bans only, not account-only locks.',
+  '/products/warframe-hacks/unlock-all/':
+    'Preview Warframe weapon skins and charms on your client only. Teammates still see real loadouts. Cosmetic utility checkout from the hub.',
+  '/products/warframe-hacks/cloud-dma/':
+    'Warframe Cloud DMA onboarding sits outside Lite and Pro. Run the compatibility scan, then follow portal setup on your Windows PC.',
+  '/products/warframe-hacks/utilities/':
+    'HWID spoofer, ban appeals, skin preview, and Cloud DMA on one page. Pick the Warframe utility that matches your problem, not combat tiers.',
   '/blog/':
-    'R6 loader setup, Lite vs Pro picks, BattlEye patch notes, aim tuning, and ban-risk guides for Windows buyers after checkout.',
+    'Warframe loader setup, Lite vs Pro picks, Easy Anti-Cheat (EAC) patch notes, aim tuning, and ban-risk guides for Windows buyers after checkout.',
   '/reviews/':
-    'Ratings for R6 Lite, Pro, HWID spoofer, appeals, and skin preview. See how buyers handle setup and patch days before you pay.',
+    'Ratings for Warframe Lite, Pro, HWID spoofer, appeals, and skin preview. See how buyers handle setup and patch days before you pay.',
   '/about/':
-    'Who runs buyr6cheats.net, how we publish patch status for R6 loaders, and where buyers get ESP and aim setup help on Windows.',
+    'Who runs buywarframecheats.net, how we publish patch status for Warframe loaders, and where buyers get ESP and aim setup help on Windows.',
   '/support/':
-    'Open a ticket with order ID, Windows build, and BattlEye errors. Loader delivery, HWID help, and checkout questions for R6 buyers.',
+    'Open a ticket with order ID, Windows build, and Easy Anti-Cheat (EAC) errors. Loader delivery, HWID help, and checkout questions for Warframe buyers.',
   '/status/':
-    'Live status for R6 ESP, aimbot, and utilities after game or BattlEye patches. Wait for green before you queue ranked on PC.',
-  '/go/r6/':
-    'Secure checkout for R6 Lite and Pro. Payment unlocks the buyer portal, loader download, and setup walkthrough on Windows.',
+    'Live status for Warframe ESP, aimbot, and utilities after game or Easy Anti-Cheat (EAC) patches. Wait for green before you queue ranked on PC.',
+  '/go/warframe/':
+    'Secure checkout for Warframe Lite and Pro. Payment unlocks the buyer portal, loader download, and setup walkthrough on Windows.',
   '/go/ugc/':
-    'Ban appeal workspace for R6 cases. Templates unlock after payment. Outcomes still depend on BattlEye and Ubisoft review.',
+    'Ban appeal workspace for Warframe cases. Templates unlock after payment. Outcomes still depend on Easy Anti-Cheat (EAC) and Ubisoft review.',
   '/blog/cheat-codes/':
-    'Custom game codes are not ranked wallhacks. What R6 ESP loaders actually run in matchmaking and when Lite is enough on PC.',
+    'Custom game codes are not ranked wallhacks. What Warframe ESP loaders actually run in matchmaking and when Lite is enough on PC.',
   '/blog/client-tips/':
-    'Move from Training Grounds to live R6 with ESP and aim help. What changes on real servers and which tier fits how you play.',
+    'Move from Simulacrum to live Warframe with ESP and aim help. What changes on real servers and which tier fits how you play.',
   '/blog/lite-vs-pro/':
-    'Lite is ESP and radar only. Pro adds soft aim and triggerbot. Side-by-side R6 modules and honest queue fit before checkout.',
+    'Lite is ESP and radar only. Pro adds soft aim and triggerbot. Side-by-side Warframe modules and honest queue fit before checkout.',
   '/blog/script/':
-    'Tune smoothing, FOV, and triggerbot on R6 Pro. Skip rage presets and set aim that still looks natural in ranked play.',
+    'Tune smoothing, FOV, and triggerbot on Warframe Pro. Skip rage presets and set aim that still looks natural in ranked play.',
   '/blog/fov/':
-    'Widen FOV on R6 Lite or Pro without breaking aim feel. Pair with ESP in open fights. Extreme values look obvious on replay.',
+    'Widen FOV on Warframe Lite or Pro without breaking aim feel. Pair with ESP in open fights. Extreme values look obvious on replay.',
   '/blog/security-patch/':
-    'After R6 or BattlEye updates: check status, pull a fresh loader, and skip undetected ads until the build note is green.',
+    'After Warframe or Easy Anti-Cheat (EAC) updates: check status, pull a fresh loader, and skip undetected ads until the build note is green.',
   '/blog/bones/':
-    'Head vs body priority and gun profiles on R6 Pro. Example settings for ranked play without looking robotic on kill replay.',
+    'Head vs body priority and gun profiles on Warframe Pro. Example settings for ranked play without looking robotic on kill replay.',
   '/blog/external/':
-    'Why we use an external R6 loader, how overlays attach, and how portal updates differ from injected internal DLLs.',
-  '/blog/r6-esp-explained/':
-    'R6 ESP plus 2D radar: player boxes, health, distance caps, and gadget tags. Lite tuning tips before your first ranked match.',
+    'Why we use an external Warframe loader, how overlays attach, and how portal updates differ from injected internal DLLs.',
+  '/blog/warframe-esp-explained/':
+    'Warframe ESP plus 2D radar: player boxes, health, distance caps, and gadget tags. Lite tuning tips before your first ranked match.',
   '/blog/script-limits/':
-    'FOV circles, smoothing caps, and hotkeys on R6 Pro. Why rage aim burns accounts and how to test safely in Training Grounds.',
+    'FOV circles, smoothing caps, and hotkeys on Warframe Pro. Why rage aim burns accounts and how to test safely in Simulacrum.',
 };
 
 const TITLE_OVERRIDES = {
-  '/products/r6-hacks/lite/': 'R6 ESP & Wallhack | Lite Radar Hack 2026',
-  '/products/r6-hacks/pro/': 'R6 Aimbot & ESP | Pro Soft Aim Hack',
-  '/products/r6-hacks/hwid-spoofer/': 'R6 HWID Spoofer | Fix BattlEye HWID Ban',
-  '/products/r6-hacks/ugc/': 'R6 Ban Appeal Tool | UGC Case Templates',
-  '/products/r6-hacks/unlock-all/': 'R6 Skin Changer | Local Gun Preview',
-  '/products/r6-hacks/cloud-dma/': 'R6 Cloud DMA Cheats | Hardware Path',
-  '/blog/': 'R6 Cheat Guides | Loader & ESP Setup',
-  '/blog/client-tips/': 'R6 Training Grounds to Ranked | Practice Guide',
-  '/blog/features/': 'R6 Cheat Features | Lite & Pro Module List',
-  '/blog/console-cmds/': 'R6 Debug vs Live Wallhack | PC Guide',
-  '/blog/lite-vs-pro/': 'R6 Lite vs Pro | Which Cheat to Buy',
-  '/blog/script/': 'R6 Soft Aim Settings | Pro Triggerbot Guide',
-  '/blog/skins/': 'R6 Skin Changer Guide | Local Preview',
-  '/blog/security-patch/': 'R6 Patch Day | BattlEye Loader Status',
-  '/blog/hwid/': 'R6 HWID Spoofer | After BattlEye Ban',
-  '/blog/bones/': 'R6 Aimbot Bones | Head vs Body Picks',
-  '/blog/security-error/': 'BattlEye Failed to Init | R6 Fix Guide',
-  '/blog/stream-proof/': 'Stream-Proof R6 ESP | OBS Capture Test',
-  '/blog/r6-loot-esp/': 'R6 Gadget ESP | Utility & Defender Tags',
-  '/blog/r6-modes-guide/': 'R6 Modes Guide | Ranked & Quick Match',
-  '/blog/script-limits/': 'R6 Aimbot Limits | FOV & Smoothing',
-  '/about/': 'About buyr6cheats.net | R6 PC Cheat Store',
-  '/support/': 'R6 Loader Support | Fix Setup Errors',
+  '/products/warframe-hacks/lite/': 'Warframe ESP & Wallhack | Lite Radar Hack 2026',
+  '/products/warframe-hacks/pro/': 'Warframe Aimbot & ESP | Pro Soft Aim Hack',
+  '/products/warframe-hacks/hwid-spoofer/': 'Warframe HWID Spoofer | Fix Easy Anti-Cheat (EAC) HWID Ban',
+  '/products/warframe-hacks/ugc/': 'Warframe Ban Appeal Tool | UGC Case Templates',
+  '/products/warframe-hacks/unlock-all/': 'Warframe Skin Changer | Local Gun Preview',
+  '/products/warframe-hacks/cloud-dma/': 'Warframe Cloud DMA Cheats | Hardware Path',
+  '/blog/': 'Warframe Cheat Guides | Loader & ESP Setup',
+  '/blog/client-tips/': 'Warframe Simulacrum to Ranked | Practice Guide',
+  '/blog/features/': 'Warframe Cheat Features | Lite & Pro Module List',
+  '/blog/console-cmds/': 'Warframe Debug vs Live Wallhack | PC Guide',
+  '/blog/lite-vs-pro/': 'Warframe Lite vs Pro | Which Cheat to Buy',
+  '/blog/script/': 'Warframe Soft Aim Settings | Pro Triggerbot Guide',
+  '/blog/skins/': 'Warframe Skin Changer Guide | Local Preview',
+  '/blog/security-patch/': 'Warframe Patch Day | Easy Anti-Cheat (EAC) Loader Status',
+  '/blog/hwid/': 'Warframe HWID Spoofer | After Easy Anti-Cheat (EAC) Ban',
+  '/blog/bones/': 'Warframe Aimbot Bones | Head vs Body Picks',
+  '/blog/security-error/': 'Easy Anti-Cheat (EAC) Failed to Init | Warframe Fix Guide',
+  '/blog/stream-proof/': 'Stream-Proof Warframe ESP | OBS Capture Test',
+  '/blog/warframe-loot-esp/': 'Warframe Gadget ESP | Utility & Defender Tags',
+  '/blog/warframe-modes-guide/': 'Warframe Modes Guide | Ranked & Quick Match',
+  '/blog/script-limits/': 'Warframe Aimbot Limits | FOV & Smoothing',
+  '/about/': 'About buywarframecheats.net | Warframe PC Cheat Store',
+  '/support/': 'Warframe Loader Support | Fix Setup Errors',
 };
 
 function humanize(text) {
   return text
-    .replace(/Tom Clancy\u2019s Rainbow Six Siege/gi, 'R6')
-    .replace(/Tom Clancy's Rainbow Six Siege/gi, 'R6')
-    .replace(/Rainbow Six Siege/gi, 'R6')
+    .replace(/Tom Clancy\u2019s Warframe/gi, 'Warframe')
+    .replace(/Warframe/gi, 'Warframe')
+    .replace(/Warframe/gi, 'Warframe')
     .replace(/Battlestate/gi, 'Ubisoft')
     .replace(/online match/gi, 'ranked match')
     .replace(/quick match run/gi, 'quick match')
-    .replace(/shooting range/gi, 'Training Grounds')
+    .replace(/shooting range/gi, 'Simulacrum')
     .replace(/loot tags/gi, 'gadget tags')
     .replace(/—/g, ', ')
     .replace(/\s+/g, ' ')

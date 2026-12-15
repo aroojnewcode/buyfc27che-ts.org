@@ -1,0 +1,37 @@
+---
+import Icon from './icons/Icon.astro';
+import { SUPPORT_BUYERS_STAY } from '../data/supportTrustSections';
+
+interface Props {
+  class?: string;
+}
+
+const { class: className } = Astro.props;
+---
+
+<section
+  class:list={['support-buyers', className]}
+  aria-labelledby="support-buyers-title"
+>
+  <header class="support-buyers__header">
+    <span class="support-buyers__shield" aria-hidden="true">
+      <Icon name="whyShield" size={22} />
+    </span>
+    <h2 id="support-buyers-title" class="support-buyers__title">{SUPPORT_BUYERS_STAY.title}</h2>
+  </header>
+
+  <ul class="support-buyers__grid" role="list">
+    {
+      SUPPORT_BUYERS_STAY.cards.map((card) => (
+        <li class="support-buyers__card">
+          <Icon name={card.icon} size={20} class="support-buyers__card-icon" />
+          <p class="support-buyers__eyebrow">{card.eyebrow}</p>
+          <h3 class="support-buyers__card-title">{card.title}</h3>
+          <p class="support-buyers__card-desc">{card.desc}</p>
+        </li>
+      ))
+    }
+  </ul>
+
+  <p class="support-buyers__footnote">{SUPPORT_BUYERS_STAY.footnote}</p>
+</section>

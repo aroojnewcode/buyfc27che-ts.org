@@ -23,7 +23,7 @@ const indexable = allSlugs.filter((s) => !mirrors.has(s));
 const rows = [
   'path,slug,gsc_impressions_90d,gsc_clicks_90d,action_after_review',
   ...indexable.map((slug) => {
-    const p = `https://buyr6cheats.net/forum/${slug}/`;
+    const p = `https://buywarframecheats.net/forum/${slug}/`;
     return `${p},${slug},,,keep_indexable`;
   }),
 ];

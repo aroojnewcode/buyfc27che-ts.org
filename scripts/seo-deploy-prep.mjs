@@ -9,7 +9,7 @@ function run(cmd, args, opts = {}) {
   return r.status ?? 1;
 }
 
-console.log('seo:deploy-prep — buyr6cheats.net\n');
+console.log('seo:deploy-prep — buywarframecheats.net\n');
 
 const media = run('node', ['scripts/check-hero-media.mjs']);
 if (media !== 0) process.exit(media);
@@ -28,4 +28,4 @@ run('npm', ['run', 'seo:meta'], { shell: true });
 
 console.log('\nNext after deploy:');
 console.log('  npm run seo:postdeploy   # smoke + Bing ping + IndexNow');
-console.log('  GSC/Bing UI: submit https://buyr6cheats.net/sitemap-index.xml (once property verified)');
+console.log('  GSC/Bing UI: submit https://buywarframecheats.net/sitemap-index.xml (once property verified)');

@@ -6,28 +6,28 @@ export interface PageSeoEntry {
 
 import { HOME_HERO_H1, PRODUCT_HUB_H1 } from './homeCopy';
 
-/** Strip standalone Hack/Cheat labels after "Tom Clancy’s Rainbow Six Siege" in on-page H1s (titles/meta unchanged). */
+/** Strip standalone Hack/Cheat labels after "Warframe" in on-page H1s (titles/meta unchanged). */
 export function sanitizePageH1(h1: string): string {
   const trimmed = h1.trim();
   if (
     trimmed === HOME_HERO_H1 ||
     trimmed === PRODUCT_HUB_H1 ||
-    trimmed.startsWith('Rainbow Six Siege Cheats PC') ||
-    trimmed.startsWith('Rainbow Six Siege Hacks —') ||
-    trimmed.startsWith('Rainbow Six Siege Cheats —') ||
-    trimmed.startsWith('Tom Clancy’s Rainbow Six Siege — Cheats,') ||
-    trimmed.startsWith('Buy R6 — Compare') ||
-    trimmed.startsWith('Rainbow Six Siege Cheats —')
+    trimmed.startsWith('Warframe Cheats PC') ||
+    trimmed.startsWith('Warframe Hacks —') ||
+    trimmed.startsWith('Warframe Cheats —') ||
+    trimmed.startsWith('Warframe — Cheats,') ||
+    trimmed.startsWith('Buy Warframe — Compare') ||
+    trimmed.startsWith('Warframe Cheats —')
   ) {
     return trimmed.replace(/\s{2,}/g, ' ').trim();
   }
 
   return h1
-    .replace(/^Tom Clancy’s Rainbow Six Siege\s+(?:Hack|Hacks|Cheat|Cheats)\s*(?=—)/i, 'Tom Clancy’s Rainbow Six Siege ')
-    .replace(/\bBuy Tom Clancy’s Rainbow Six Siege\s+(?:Hack|Hacks|Cheat|Cheats)\s+/gi, 'Buy Tom Clancy’s Rainbow Six Siege ')
-    .replace(/\bBack to Tom Clancy’s Rainbow Six Siege\s+(?:Hack|Hacks|Cheat|Cheats)\b/gi, 'Back to Tom Clancy’s Rainbow Six Siege')
-    .replace(/\bTom Clancy’s Rainbow Six Siege\s+(?:Hack|Hacks|Cheat|Cheats)\s+/gi, 'Tom Clancy’s Rainbow Six Siege ')
-    .replace(/—\s*Tom Clancy’s Rainbow Six Siege\s+(?:Hack|Hacks|Cheat|Cheats)\s*(?=&|$)/gi, '— Tom Clancy’s Rainbow Six Siege ')
+    .replace(/^Warframe\s+(?:Hack|Hacks|Cheat|Cheats)\s*(?=—)/i, 'Warframe ')
+    .replace(/\bBuy Warframe\s+(?:Hack|Hacks|Cheat|Cheats)\s+/gi, 'Buy Warframe ')
+    .replace(/\bBack to Warframe\s+(?:Hack|Hacks|Cheat|Cheats)\b/gi, 'Back to Warframe')
+    .replace(/\bWarframe\s+(?:Hack|Hacks|Cheat|Cheats)\s+/gi, 'Warframe ')
+    .replace(/—\s*Warframe\s+(?:Hack|Hacks|Cheat|Cheats)\s*(?=&|$)/gi, '— Warframe ')
     .replace(/\s+(?:Hack|Hacks|Cheat|Cheats)(?=\s+—)/gi, '')
     .replace(/\s{2,}/g, ' ')
     .trim();
@@ -36,10 +36,10 @@ export function sanitizePageH1(h1: string): string {
 /** On-page H1 display — shorten game name everywhere except the homepage hero. */
 export function abbreviateGameNameInH1(h1: string): string {
   return h1
-    .replace(/Tom Clancy\u2019s Rainbow Six Siege/gi, 'R6')
-    .replace(/Tom Clancy's Rainbow Six Siege/gi, 'R6')
-    .replace(/Rainbow Six Siege/gi, 'R6')
-    .replace(/\bR6\s+R6\b/gi, 'R6')
+    .replace(/Tom Clancy\u2019s Warframe/gi, 'Warframe')
+    .replace(/Warframe/gi, 'Warframe')
+    .replace(/Warframe/gi, 'Warframe')
+    .replace(/\bR6\s+Warframe\b/gi, 'Warframe')
     .replace(/\s{2,}/g, ' ')
     .trim();
 }

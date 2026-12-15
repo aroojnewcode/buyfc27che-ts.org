@@ -60,7 +60,7 @@ if (!fs.existsSync(dist)) {
 }
 
 for (const slug of Object.keys(PRODUCT_PRICING_BY_SLUG)) {
-  const file = path.join(dist, 'products', 'r6-hacks', slug, 'index.html');
+  const file = path.join(dist, 'products', 'warframe-hacks', slug, 'index.html');
   if (!fs.existsSync(file)) {
     mismatches.push({ slug, reason: 'missing product HTML' });
     continue;

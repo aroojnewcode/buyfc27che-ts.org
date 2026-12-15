@@ -29,21 +29,21 @@ function link(text: string, href: string): string {
   return `<a href="${normalizeInternalPath(href)}">${text}</a>`;
 }
 
-const lite = link('R6 Lite (ESP & radar)', productPath('lite'));
-const pro = link('R6 Pro (aimbot & recoil modules)', productPath('pro'));
-const productsHub = link('R6 hack products', ROUTES.products);
+const lite = link('Warframe Lite (ESP & radar)', productPath('lite'));
+const pro = link('Warframe Pro (aimbot & recoil modules)', productPath('pro'));
+const productsHub = link('Warframe hack products', ROUTES.products);
 const hwid = link('HWID Spoofer', productPath('hwid-spoofer'));
 const ugc = link('account recovery', productPath('ugc'));
 const skin = link('Skin preview', productPath('unlock-all'));
 const faqPage = link('full FAQ', ROUTES.faq);
 const blog = link('blog guides', ROUTES.blog);
 
-const guideFeatures = link('R6 hacks features guide', blogPostPath('features'));
+const guideFeatures = link('Warframe cheats features guide', blogPostPath('features'));
 const guideLiteVsPro = link('feature comparison guide', blogPostPath('lite-vs-pro'));
-const guideEsp = link('ESP and radar setup guide', blogPostPath('r6-esp-explained'));
+const guideEsp = link('ESP and radar setup guide', blogPostPath('warframe-esp-explained'));
 const guidePatch = link('game patch day checklist', blogPostPath('security-patch'));
 const guideBanRisk = link('ban risk guide', blogPostPath('ban-risk-official'));
-const guideBuy = link('how to buy R6 hacks in 2026', blogPostPath('buy-guide'));
+const guideBuy = link('how to buy Warframe cheats in 2026', blogPostPath('buy-guide'));
 const guideExternal = link('external cheat guide', blogPostPath('external'));
 const guideStream = link('stream-proof setup guide', blogPostPath('stream-proof'));
 const guideAdmin = link('in-game console and debug commands guide', blogPostPath('cheat-codes'));
@@ -56,36 +56,36 @@ export const siteFaqs: SiteFaqItem[] = [
     id: 'status',
     topic: 'setup',
     icon: 'faqStatus',
-    q: 'Where do I check if R6 hacks are online?',
-    a: a('Look at the status banner on buyr6cheats.net (and the status channel if you use Discord). Check it after every R6 or BattlEye patch before you launch the loader.'),
+    q: 'Where do I check if Warframe cheats are online?',
+    a: a('Look at the status banner on buywarframecheats.net (and the status channel if you use Discord). Check it after every Warframe or Easy Anti-Cheat (EAC) patch before you launch the loader.'),
   },
   {
     id: 'after-buy',
     topic: 'setup',
     icon: 'faqAfterBuy',
     q: 'What happens after I buy?',
-    a: a('Your portal unlocks the loader, setup guide and config library via our secure checkout. Follow the guide before launching R6, and start the loader before the game so BattlEye sees a clean launch order.'),
+    a: a('Your portal unlocks the loader, setup guide and config library via our secure checkout. Follow the guide before launching Warframe, and start the loader before the game so Easy Anti-Cheat (EAC) sees a clean launch order.'),
   },
   {
     id: 'ban-risk',
     topic: 'safety',
     icon: 'faqBanRisk',
-    q: 'Can I get banned using R6 hacks?',
-    a: a('Yes. BattlEye, server checks, and player reports all play a part, and bans can stick to your account or hardware. Read status, use calm settings, and only proceed if you accept that risk.'),
+    q: 'Can I get banned using Warframe cheats?',
+    a: a('Yes. Easy Anti-Cheat (EAC), server checks, and player reports all play a part, and bans can stick to your account or hardware. Read status, use calm settings, and only proceed if you accept that risk.'),
   },
   {
     id: 'platforms',
     topic: 'setup',
     icon: 'faqPlatforms',
     q: 'Which platforms are supported?',
-    a: a('R6 on Windows 10 or 11 (64-bit) only. Consoles, macOS, and Linux are not supported.'),
+    a: a('Warframe on Windows 10 or 11 (64-bit) only. Consoles, macOS, and Linux are not supported.'),
   },
   {
     id: 'license-move',
     topic: 'setup',
     icon: 'faqLicenseMove',
     q: 'Can I move my license to a new PC?',
-    a: a('Yes—use the HWID reset in your portal or open a Support ticket. Limits depend on your access plan.'),
+    a: a('Yes—use the HWID reset in your portal or open a Support ticket. Limits depend on your tier.'),
   },
   {
     id: 'products-page',
@@ -98,7 +98,7 @@ export const siteFaqs: SiteFaqItem[] = [
     id: 'what-is-esp',
     topic: 'esp',
     icon: 'faqWhatIsEsp',
-    q: 'What is R6 ESP and what does it show?',
+    q: 'What is Warframe ESP and what does it show?',
     a: `Player ESP draws boxes, names, health, distance, and skeletons through walls. Gadget ESP tags containers, extracts, and gear you filter in. ${lite} covers the full awareness overlay. ${pro} adds aim help on top. Setup details are in the ${guideEsp}.`,
     scopes: ['lite', 'pro'],
   },
@@ -113,7 +113,7 @@ export const siteFaqs: SiteFaqItem[] = [
     id: 'aimbot-esp-wallhack',
     topic: 'esp',
     icon: 'faqEspVsScripts',
-    q: 'What is the difference between aimbot, ESP, and wallhack on R6?',
+    q: 'What is the difference between aimbot, ESP, and wallhack on Warframe?',
     a: `ESP is the extra boxes, health, distance, gadget tags, round timers, and radar on your screen. When people say wallhack, they usually mean that same player ESP through walls. Aimbot and Trigger Bot on ${pro} actually move or click for you based on your sliders. ${lite} is awareness only. More detail in the ${guideLiteVsPro} and ${guideEsp}.`,
   },
   {
@@ -128,7 +128,7 @@ export const siteFaqs: SiteFaqItem[] = [
     id: 'triggerbot-pro',
     topic: 'scripts',
     icon: 'faqWhichTierScripts',
-    q: 'What does Trigger Bot do on R6 Pro?',
+    q: 'What does Trigger Bot do on Warframe Pro?',
     a: `Trigger Bot fires when your crosshair is on a valid target, with a delay you set. It is a ${pro} module only—not on ${lite}. Most buyers leave it off until aimbot smoothing feels natural, then add a reaction delay so clicks do not look instant. Details in the ${guideCombo}.`,
     scopes: ['pro'],
   },
@@ -136,36 +136,36 @@ export const siteFaqs: SiteFaqItem[] = [
     id: 'patch-wait-cheats',
     topic: 'setup',
     icon: 'faqStatus',
-    q: 'How long should I wait after an R6 patch before using cheats?',
-    a: `Wait until the status banner shows green for your tier. Patches can break loaders for hours or days. Grab the new build in the portal, test in the Training Grounds, then try a quiet live match. Steps: ${guidePatch}.`,
+    q: 'How long should I wait after an Warframe update before using cheats?',
+    a: `Wait until the status banner shows green for your tier. Patches can break loaders for hours or days. Grab the new build in the portal, test in the Simulacrum, then try a quiet live match. Steps: ${guidePatch}.`,
   },
   {
     id: 'recoil-not-zero',
     topic: 'scripts',
     icon: 'faqWhichTierScripts',
     q: 'Is recoil control the same as "no recoil" cheats?',
-    a: `No. ${pro} uses recoil macros to tame spray patterns—you still aim. Sellers who promise zero recoil often mean 100% compensation, which looks robotic on R4-C and 556XI bursts. Start below max and test per gun in offline or the Training Grounds.`,
+    a: `No. ${pro} uses recoil macros to tame spray patterns—you still aim. Sellers who promise zero recoil often mean 100% compensation, which looks robotic on R4-C and 556XI bursts. Start below max and test per gun in offline or the Simulacrum.`,
     scopes: ['pro'],
   },
   {
     id: 'undetected-claims',
     topic: 'safety',
     icon: 'faqUndetected',
-    q: 'Are R6 cheats undetected?',
-    a: `Nobody can promise permanent undetected access. BattlEye, player reports, and patch-day updates always apply. We publish live status instead of undetected badges. Read the ${guidePatch} and ${guideBanRisk} before you queue public.`,
+    q: 'Are Warframe cheats undetected?',
+    a: `Nobody can promise permanent undetected access. Easy Anti-Cheat (EAC), player reports, and patch-day updates always apply. We publish live status instead of undetected badges. Read the ${guidePatch} and ${guideBanRisk} before you queue public.`,
   },
   {
     id: 'hack-price-hub',
     topic: 'products',
     icon: 'faqAfterBuy',
-    q: 'Where do I see R6 hack prices?',
+    q: 'Where do I see Warframe hack prices?',
     a: `Lite and Pro pricing is on the ${productsHub} before checkout. Plans can change when modules update—always confirm price on the product card the day you buy. Utilities (HWID, account recovery, skins, DMA) have separate prices on their pages.`,
   },
   {
     id: 'which-tier-esp',
     topic: 'plans',
     icon: 'faqWhichTierEsp',
-    q: 'Which feature set do I need for ESP only?',
+    q: 'Which tier do I need for ESP only?',
     a: `${lite} is awareness only: Player ESP, gadget ESP, radar, FOV hack and stream-proof overlay. ${pro} adds Aimbot, soft aim and Recoil control macros.`,
     scopes: ['lite'],
   },
@@ -173,7 +173,7 @@ export const siteFaqs: SiteFaqItem[] = [
     id: 'which-tier-scripts',
     topic: 'scripts',
     icon: 'faqWhichTierScripts',
-    q: 'Which feature set includes Aimbot and Recoil control macros?',
+    q: 'Which tier includes Aimbot and Recoil control macros?',
     a: `${pro} ships Aimbot, soft aim, Target priority, Trigger Bot and Recoil control macros / Timing precision. ${lite} has no aim assist—it is overlay only.`,
     scopes: ['pro'],
   },
@@ -189,8 +189,8 @@ export const siteFaqs: SiteFaqItem[] = [
     id: 'no-recoil control',
     topic: 'scripts',
     icon: 'faqWhichTierScripts',
-    q: 'How does Recoil control macros work in R6?',
-    a: `Recoil macros pull sprays down per gun profile. Keep compensation under 100% so your counter-strafes still look normal. Test each main in the Training Grounds before you enter a match.`,
+    q: 'How does Recoil control macros work in Warframe?',
+    a: `Recoil macros pull sprays down per gun profile. Keep compensation under 100% so your counter-strafes still look normal. Test each main in the Simulacrum before you enter a match.`,
     scopes: ['pro'],
   },
   {
@@ -211,7 +211,7 @@ export const siteFaqs: SiteFaqItem[] = [
     id: 'patch-ready',
     topic: 'safety',
     icon: 'faqUndetected',
-    q: 'Are patch-ready R6 hacks guaranteed?',
+    q: 'Are patch-ready Warframe cheats guaranteed?',
     a: a('No. Patch-ready is the current status on the product page—not a permanent guarantee. Stop if the build shows updating, testing or detected, and never play on your main account while a status is unclear.'),
   },
   {
@@ -219,29 +219,29 @@ export const siteFaqs: SiteFaqItem[] = [
     topic: 'safety',
     icon: 'faqEspSafer',
     q: 'Is ESP-only safer than aimbot?',
-    a: a('ESP is quieter than an obvious aimbot or maxed no-recoil on a death screen, but it is still a cheat. Reports, clips, and BattlEye do not ignore overlays because aim help is off. Sensible peeks and reaction timing beat chasing every fight.'),
+    a: a('ESP is quieter than an obvious aimbot or maxed no-recoil on a death screen, but it is still a cheat. Reports, clips, and Easy Anti-Cheat (EAC) do not ignore overlays because aim help is off. Sensible peeks and reaction timing beat chasing every fight.'),
   },
   {
     id: 'hwid-when',
     topic: 'products',
     icon: 'faqHwidWhen',
     q: 'When do I need the HWID Spoofer?',
-    a: `Use ${hwid} when a fresh R6 account gets blocked instantly on one PC but works on another—a hardware-level restriction. It is not for account-only bans; see ${ugc} for appeal workflows instead.`,
+    a: `Use ${hwid} when a fresh Warframe account gets blocked instantly on one PC but works on another—a hardware-level restriction. It is not for account-only bans; see ${ugc} for appeal workflows instead.`,
     scopes: ['hwid-spoofer'],
   },
   {
     id: 'hwid-after-ban',
     topic: 'safety',
     icon: 'faqHwidWhen',
-    q: 'Do I need a new account and a spoofer after a BattlEye ban?',
-    a: `Usually both: a new R6 account with R6, plus ${hwid} if the ban is tied to your hardware. Read the ${guideHwid} before buying anything, and never reuse the banned account on your main PC.`,
+    q: 'Do I need a new account and a spoofer after a Easy Anti-Cheat (EAC) ban?',
+    a: `Usually both: a new fresh Warframe account, plus ${hwid} if the ban is tied to your hardware. Read the ${guideHwid} before buying anything, and never reuse the banned account on your main PC.`,
   },
   {
     id: 'ugc-what',
     topic: 'products',
     icon: 'faqUgcWhat',
     q: 'What is account recovery?',
-    a: `${ugc} (Unban & Governance Control) is an appeal workspace for R6 / BattlEye and BattlEye and kernel bans and R6 account restrictions—custom workflows and case tracking, not a guaranteed unban service.`,
+    a: `${ugc} (Unban & Governance Control) is an appeal workspace for Warframe / Easy Anti-Cheat (EAC) and kernel bans and Warframe account restrictions—custom workflows and case tracking, not a guaranteed unban service.`,
     scopes: ['ugc'],
   },
   {
@@ -256,15 +256,15 @@ export const siteFaqs: SiteFaqItem[] = [
     id: 'external-loader',
     topic: 'products',
     icon: 'faqExternalLoader',
-    q: 'Is the loader injected into the R6 folder?',
-    a: `R6 Hacks runs external with cloud config sync—no files are written into the R6 install directory. ban risk still applies. See the ${guideExternal} and ${productsHub}.`,
+    q: 'Is the loader injected into the Warframe folder?',
+    a: `Warframe Cheats runs external with cloud config sync—no files are written into the Warframe install directory. ban risk still applies. See the ${guideExternal} and ${productsHub}.`,
   },
   {
     id: 'blog-vs-cheats',
     topic: 'blog',
     icon: 'faqBlogVsCheats',
-    q: 'Is the Training Grounds or offline practice the same as R6 hacks?',
-    a: `No. in-game client limitations like dev-only debug toggles only work for admins on servers you own or moderate. Paid R6 hacks are separate products for live sessions—see ${lite} and ${pro}, and the ${guideAdmin}.`,
+    q: 'Is the Simulacrum or offline practice the same as Warframe cheats?',
+    a: `No. in-game client limitations like dev-only debug toggles only work for admins on servers you own or moderate. Paid Warframe cheats are separate products for live sessions—see ${lite} and ${pro}, and the ${guideAdmin}.`,
   },
   {
     id: 'blog-setup',
@@ -278,14 +278,14 @@ export const siteFaqs: SiteFaqItem[] = [
     topic: 'plans',
     icon: 'faqComparePlans',
     q: 'Where do I compare plans side by side?',
-    a: `Each combat product page includes a compare table. The ${faqPage} collects product, cheat and blog answers in one place, and the ${guideFeatures} maps every module to an access plan.`,
+    a: `Each combat product page includes a compare table. The ${faqPage} collects product, cheat and blog answers in one place, and the ${guideFeatures} maps every module to an tier.`,
   },
   {
     id: 'who-lite',
     topic: 'plans',
     icon: 'faqWhoLite',
     q: 'Who should stay on Lite?',
-    a: `Players who only want awareness—Player ESP, Loot and extract ESP and radar—and will not touch aim assist. If you keep wanting speed control, buy ${pro} instead.`,
+    a: `Players who only want awareness—Player ESP, Loot and loot radar and radar—and will not touch aim assist. If you keep wanting speed control, buy ${pro} instead.`,
     scopes: ['lite'],
   },
   {
@@ -293,29 +293,29 @@ export const siteFaqs: SiteFaqItem[] = [
     topic: 'plans',
     icon: 'faqWhoPro',
     q: 'Who should buy Pro?',
-    a: `live match players who want aimbot, soft aim, and recoil control macros with ESP and radar already included. Pro is the most popular tier at buyr6cheats.net.`,
+    a: `live match players who want aimbot, soft aim, and recoil control macros with ESP and radar already included. Pro is the most popular tier at buywarframecheats.net.`,
     scopes: ['pro'],
   },
   {
     id: 'be-update',
     topic: 'safety',
     icon: 'faqBeUpdate',
-    q: 'What should I do after a BattlEye or R6 update?',
-    a: a('Check buyr6cheats.net status and status channel. Do not launch until the banner shows online. Reload your loader, then use conservative presets and test on a private server or the Training Grounds first. The game patch day checklist covers the full routine.'),
+    q: 'What should I do after a Easy Anti-Cheat (EAC) or Warframe update?',
+    a: a('Check buywarframecheats.net status and status channel. Do not launch until the banner shows online. Reload your loader, then use conservative presets and test on a private server or the Simulacrum first. The game patch day checklist covers the full routine.'),
   },
   {
     id: 'security-init',
     topic: 'setup',
     icon: 'faqBeUpdate',
-    q: 'BattlEye says it failed to initialize—is that a ban?',
-    a: `Usually not. It is most often a broken BattlEye install, a service conflict or a blocked driver. Run the R6 repair tool, reinstall the BattlEye module from the loader folder and restart before assuming a ban. See the ${guideBeInit}; if it is a real ban, check ${ugc}.`,
+    q: 'Easy Anti-Cheat (EAC) says it failed to initialize—is that a ban?',
+    a: `Usually not. It is most often a broken Easy Anti-Cheat (EAC) install, a service conflict or a blocked driver. Run the Warframe repair tool, reinstall the Easy Anti-Cheat (EAC) module from the loader folder and restart before assuming a ban. See the ${guideBeInit}; if it is a real ban, check ${ugc}.`,
   },
   {
     id: 'discord-help',
     topic: 'setup',
     icon: 'faqDiscordHelp',
     q: 'How do I get install help?',
-    a: a('Open Support after purchase with your order email, Windows version and R6 build number. Staff walk through loader setup live.'),
+    a: a('Open Support after purchase with your order email, Windows version and Warframe build number. Staff walk through loader setup live.'),
   },
   {
     id: 'server-types',
@@ -328,7 +328,7 @@ export const siteFaqs: SiteFaqItem[] = [
     id: 'zoom-hack',
     topic: 'esp',
     icon: 'faqZoomHack',
-    q: 'Which feature set includes FOV Hack?',
+    q: 'Which tier includes FOV Hack?',
     a: `FOV Hack ships on ${lite} and carries through ${pro}. A wider field of view helps in live match fights and open-field live match, but keep it near the default range so the server does not flag it.`,
     scopes: ['lite'],
   },
@@ -337,15 +337,15 @@ export const siteFaqs: SiteFaqItem[] = [
     topic: 'esp',
     icon: 'faqWhatIsEsp',
     q: 'What does gadget ESP and round timer highlight?',
-    a: `Cameras, drones, traps, defender utility, and round clock callouts you filter by type or distance. Lite and Pro both include awareness modules; the ${guideEsp} shows how to keep the HUD readable.`,
+    a: `Cameras, drones, traps, mission objective markers, and round clock callouts you filter by type or distance. Lite and Pro both include awareness modules; the ${guideEsp} shows how to keep the HUD readable.`,
     scopes: ['lite', 'pro'],
   },
   {
     id: 'private-cheats',
     topic: 'safety',
     icon: 'faqPrivateCheats',
-    q: 'What are private R6 hacks?',
-    a: a('Private means per-user keys and maintained builds—not public zip packs. R6 Hacks ships portal delivery for ESP, aim assist and radar tiers.'),
+    q: 'What are private Warframe cheats?',
+    a: a('Private means per-user keys and maintained builds—not public zip packs. Warframe cheats ships portal delivery for ESP, aim assist and radar tiers.'),
   },
   {
     id: 'faq-more',
@@ -430,14 +430,14 @@ const blogTopicFaqs: Record<string, SiteFaqItem[]> = {
       id: 'blog-guide-start',
       topic: 'blog',
       icon: 'faqBlogGuideStart',
-      q: 'Should I use the Training Grounds before live matches?',
-      a: a('No. Offline or local debug tools like dev-only debug toggles only work for admins on servers you own or moderate. Live-server play needs separate R6 hacks from buyr6cheats.net tiers—and carries ban risk.'),
+      q: 'Should I use the Simulacrum before live missions?',
+      a: a('No. Offline or local debug tools like dev-only debug toggles only work for admins on servers you own or moderate. Live-server play needs separate Warframe cheats from buywarframecheats.net tiers—and carries ban risk.'),
     },
     {
       id: 'blog-guide-tier',
       topic: 'blog',
       icon: 'faqBlogGuideTier',
-      q: 'Which feature set matches this guide?',
+      q: 'Which tier matches this guide?',
       a: `ESP and radar guides → ${lite}. Aimbot and recoil control guides → ${pro}. Farm helpers and Skin preview topics → ${skin}.`,
     },
     {
@@ -445,7 +445,7 @@ const blogTopicFaqs: Record<string, SiteFaqItem[]> = {
       topic: 'blog',
       icon: 'faqBlogGuideStatus',
       q: 'Is this guide still valid after a patch?',
-      a: a('Check the article date and the live status banner. Patch-day articles note when modules change—status channel has the latest build notes after each R6 update or major patch.'),
+      a: a('Check the article date and the live status banner. Patch-day articles note when modules change—status channel has the latest build notes after each Warframe update or major patch.'),
     },
   ],
   Setup: [
@@ -460,8 +460,8 @@ const blogTopicFaqs: Record<string, SiteFaqItem[]> = {
       id: 'blog-setup-lobby',
       topic: 'blog',
       icon: 'faqBlogSetupLobby',
-      q: 'Should I test on a private server or the Training Grounds first?',
-      a: a('Yes. Load conservative presets in the Training Grounds or offline practice before busy matchmaking. Tune aim FOV, smoothing, and ESP distance over a few sessions.'),
+      q: 'Should I test on a private server or the Simulacrum first?',
+      a: a('Yes. Load conservative presets in the Simulacrum or offline practice before busy matchmaking. Tune aim FOV, smoothing, and ESP distance over a few sessions.'),
     },
   ],
   Features: [
@@ -488,7 +488,7 @@ const blogTopicFaqs: Record<string, SiteFaqItem[]> = {
       topic: 'blog',
       icon: 'faqBlogSecVac',
       q: 'Is a Security error always a ban?',
-      a: a('No. Start with R6 repair, a BattlEye reinstall and a clean restart. A ban message names the account or hardware; startup errors usually do not.'),
+      a: a('No. Start with Warframe repair, a Easy Anti-Cheat (EAC) reinstall and a clean restart. A ban message names the account or hardware; startup errors usually do not.'),
     },
   ],
   Security: [
@@ -522,7 +522,7 @@ const defaultBlogFaqs: SiteFaqItem[] = [
     topic: 'blog',
     icon: 'faqBlogDefault3',
     q: 'Will settings in this article work next patch?',
-    a: a('Re-check status after every R6 update. Portal presets update with patch notes—reload configs instead of copying old sliders.'),
+    a: a('Re-check status after every Warframe update. Portal presets update with patch notes—reload configs instead of copying old sliders.'),
   },
 ];
 
@@ -533,7 +533,7 @@ export function getBlogFaqs(tag: string, slug: string): SiteFaqItem[] {
   const slugHints: SiteFaqItem[] = [];
 
   if (
-    slug === 'r6-hacks-features' ||
+    slug === 'warframe-hacks-features' ||
     slug.includes('map-hack') ||
     slug.includes('esp') ||
     slug.includes('radar') ||
@@ -543,12 +543,12 @@ export function getBlogFaqs(tag: string, slug: string): SiteFaqItem[] {
       id: 'blog-slug-esp',
       topic: 'esp',
       icon: 'faqBlogSlugEsp',
-      q: 'Which feature set covers ESP and radar from this article?',
+      q: 'Which tier covers ESP and radar from this article?',
       a: `${lite} includes Player ESP, gadget ESP, round timer, radar, and FOV hack. ${pro} adds aim assist on the same overlay stack.`,
     });
   }
   if (
-    slug === 'r6-hacks-features' ||
+    slug === 'warframe-hacks-features' ||
     slug.includes('script') ||
     slug.includes('strafe') ||
     slug.includes('recoil control') ||
@@ -558,7 +558,7 @@ export function getBlogFaqs(tag: string, slug: string): SiteFaqItem[] {
       id: 'blog-slug-scripts',
       topic: 'scripts',
       icon: 'faqBlogSlugScripts',
-      q: 'Which feature set includes the aimbot and recoil control modules in this article?',
+      q: 'Which tier includes the aimbot and recoil control modules in this article?',
       a: `${pro} ships Aimbot, soft aim, Target priority and Recoil control macros. ${lite} is ESP and radar only.`,
     });
   }
@@ -568,7 +568,7 @@ export function getBlogFaqs(tag: string, slug: string): SiteFaqItem[] {
       topic: 'products',
       icon: 'faqBlogSlugHwid',
       q: 'Does this article replace HWID or account recovery products?',
-      a: `Recovery and BattlEye guides complement ${hwid} and ${ugc}—read product pages for workflow scope and realistic outcomes.`,
+      a: `Recovery and Easy Anti-Cheat (EAC) guides complement ${hwid} and ${ugc}—read product pages for workflow scope and realistic outcomes.`,
     });
   }
   if (slug.includes('stream')) {

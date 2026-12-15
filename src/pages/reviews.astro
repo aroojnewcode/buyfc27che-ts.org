@@ -20,7 +20,7 @@ import {
   reviewProductChip,
 } from '../data/reviews';
 
-const checkout = checkoutPath('r6');
+const checkout = checkoutPath('warframe');
 const checkoutAttrs = externalLinkProps(checkout);
 
 const seo = resolvePageSeo('/reviews/');
@@ -44,7 +44,7 @@ const initials = (name: string) =>
 const reviewListSchema = {
   '@context': 'https://schema.org',
   '@type': 'ItemList',
-  name: 'Rainbow Six Siege Hacks customer reviews',
+  name: 'Warframe Hacks customer reviews',
   numberOfItems: reviews.length,
   itemListElement: reviews.map((r, index) => ({
     '@type': 'ListItem',
@@ -81,7 +81,7 @@ const reviewListSchema = {
   description={seo.description}
   jsonLd={[
     collectionPageSchema({
-      name: seoEntry?.h1 ?? 'Rainbow Six Siege Hacks Reviews — Lite, Pro & Utility Ratings',
+      name: seoEntry?.h1 ?? 'Warframe Hacks Reviews — Lite, Pro & Utility Ratings',
       description: seo.description,
       url: '/reviews/',
     }),
@@ -97,7 +97,7 @@ const reviewListSchema = {
           <div class="reviews-hero__copy">
             <p class="section-header__eyebrow">Verified buyer signal</p>
             <PageHeading
-              title={seoEntry?.h1 ?? 'Rainbow Six Siege reviews — Lite, Pro & utility ratings'}
+              title={seoEntry?.h1 ?? 'Warframe reviews — Lite, Pro & utility ratings'}
               id="reviews-page-title"
               variant="page"
             />

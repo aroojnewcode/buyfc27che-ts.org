@@ -1,0 +1,81 @@
+---
+import { IN_RAID_GALLERY_CARDS } from '../data/inRaidGallery';
+import { SITE_DOMAIN } from '../config/site';
+import ResponsiveImage from './ResponsiveImage.astro';
+
+interface Props {
+  class?: string;
+}
+
+const { class: className } = Astro.props;
+const cardSizes = '(min-width: 1024px) 360px, (min-width: 640px) 45vw, 92vw';
+---
+
+<section
+  class:list={['in-raid-gallery', className]}
+  aria-labelledby="in-raid-gallery-title"
+>
+  <header class="in-raid-gallery__header max-w-3xl">
+    <p class="in-raid-gallery__eyebrow">Gallery</p>
+    <h2 id="in-raid-gallery-title" class="in-raid-gallery__title">In-raid look</h2>
+    <p class="in-raid-gallery__desc">
+      Hover a card to flip it—front shows the capture, back lists what that module does in mission.
+    </p>
+  </header>
+
+  <ul class="in-raid-gallery__grid" role="list">
+    {
+      IN_RAID_GALLERY_CARDS.map((card) => (
+        <li class="in-raid-flip" data-in-raid-flip tabindex={0}>
+          <div class="in-raid-flip__inner">
+            <div class="in-raid-flip__face in-raid-flip__face--front">
+              <div class="in-raid-flip__media">
+                <span class="in-raid-flip__badge">{card.badge}</span>
+                <ResponsiveImage
+                  src={card.src}
+                  sizes={cardSizes}
+                  alt={card.alt}
+                  width={640}
+                  height={360}
+                  class="in-raid-flip__img"
+                  loading="lazy"
+                />
+              </div>
+              <div class="in-raid-flip__foot">
+                <p class="in-raid-flip__foot-title">{card.frontTitle}</p>
+                <div class="in-raid-flip__foot-row">
+                  <span class="in-raid-flip__domain">{SITE_DOMAIN}</span>
+                  <span class="in-raid-flip__hint">Flip for details →</span>
+                </div>
+              </div>
+            </div>
+            <div class="in-raid-flip__face in-raid-flip__face--back">
+              <h3 class="in-raid-flip__back-title">{card.backTitle}</h3>
+              <ul class="in-raid-flip__bullets">
+                {card.backBullets.map((line) => (
+                  <li>{line}</li>
+                ))}
+              </ul>
+            </div>
+          </div>
+        </li>
+      ))
+    }
+  </ul>
+</section>
+
+<script>
+  document.querySelectorAll('[data-in-raid-flip]').forEach((el) => {
+    if (el.getAttribute('data-in-raid-bound') === 'true') return;
+    el.setAttribute('data-in-raid-bound', 'true');
+    el.addEventListener('click', () => {
+      el.classList.toggle('in-raid-flip--flipped');
+    });
+    el.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        el.classList.toggle('in-raid-flip--flipped');
+      }
+    });
+  });
+</script>

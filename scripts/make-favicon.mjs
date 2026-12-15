@@ -1,5 +1,5 @@
 /**
- * Generate favicon + logo assets from public/brand/r6-favicon-source.png
+ * Generate favicon + logo assets from public/brand/warframe-favicon-source.png
  * Run: npm run brand:icons
  */
 import sharp from 'sharp';
@@ -8,14 +8,16 @@ import path from 'node:path';
 
 const root = process.cwd();
 const candidates = [
-  path.join(root, 'public/brand/r6-favicon-source.png'),
-  path.join(root, 'public/brand/r6-favicon-source.jpg'),
-  path.join(root, 'public/brand/r6-favicon-source.jpeg'),
+  path.join(root, 'public/brand/warframe-favicon-source.png'),
+  path.join(root, 'public/brand/warframe-favicon-source.jpg'),
 ];
 const fromEnv = process.env.BRAND_ICON_SOURCE?.trim();
+const warframePreferred = path.join(root, 'public/brand/warframe-favicon-source.png');
 const existing = candidates.filter((p) => existsSync(p));
 existing.sort((a, b) => statSync(b).mtimeMs - statSync(a).mtimeMs);
-const src = fromEnv || existing[0];
+const src =
+  fromEnv ||
+  (existsSync(warframePreferred) ? warframePreferred : existing[0]);
 
 /** True only for near-pure black (JPEG export backdrop), not dark gear or letter shadows. */
 function isPureBlack(r, g, b) {
@@ -54,6 +56,39 @@ async function loadBrandRaster(inputPath) {
   return sharp(px, { raw: { width: w, height: h, channels: 4 } }).png();
 }
 
+/** Lotus favicon — remove white/gray and fake checkerboard transparency. */
+async function loadLotusRaster(inputPath) {
+  const { data, info } = await sharp(inputPath).ensureAlpha().raw().toBuffer({ resolveWithObject: true });
+  const px = data;
+  const w = info.width;
+  const h = info.height;
+
+  const isNeutralBg = (r, g, b) => {
+    const avg = (r + g + b) / 3;
+    const max = Math.max(r, g, b);
+    const min = Math.min(r, g, b);
+    const sat = max === 0 ? 0 : (max - min) / max;
+    return sat < 0.1 && avg > 135;
+  };
+
+  for (let y = 0; y < h; y++) {
+    for (let x = 0; x < w; x++) {
+      const i = (y * w + x) * 4;
+      if (isNeutralBg(px[i], px[i + 1], px[i + 2])) px[i + 3] = 0;
+    }
+  }
+
+  return sharp(px, { raw: { width: w, height: h, channels: 4 } }).trim({ threshold: 1 }).png();
+}
+
+async function loadBrandRasterFromFile(inputPath) {
+  const base = path.basename(inputPath).toLowerCase();
+  if (base.includes('warframe-favicon')) {
+    return loadLotusRaster(inputPath);
+  }
+  return loadBrandRaster(inputPath);
+}
+
 function resizeLogo(pipeline, size, { sharpen = false } = {}) {
   let out = pipeline
     .clone()
@@ -65,19 +100,19 @@ function resizeLogo(pipeline, size, { sharpen = false } = {}) {
 }
 
 if (!src || !existsSync(src)) {
-  console.error('Missing brand source. Add public/brand/r6-favicon-source.png (or .jpg).');
+  console.error('Missing brand source. Add public/brand/warframe-favicon-source.png (or .jpg).');
   process.exit(1);
 }
 
 const publicDir = path.join(root, 'public');
 mkdirSync(path.join(publicDir, 'brand'), { recursive: true });
 
-const normalizedPng = path.join(publicDir, 'brand/r6-favicon-source.png');
+const normalizedPng = path.join(publicDir, 'brand/warframe-favicon-source.png');
 if (path.resolve(src) !== path.resolve(normalizedPng)) {
   await sharp(src).png({ compressionLevel: 9 }).toFile(normalizedPng);
 }
 
-const brand = await loadBrandRaster(normalizedPng);
+const brand = await loadBrandRasterFromFile(normalizedPng);
 
 const sizes = [
   ['favicon-16.png', 16],
@@ -136,9 +171,9 @@ async function writeWordmark(relPath, ww, hh) {
 }
 
 const wordmarks = [
-  ['brand/r6-wordmark.png', wordmarkW, wordmarkH],
-  ['brand/r6-wordmark-sm.png', Math.round(wordmarkW * 0.5), Math.round(wordmarkH * 0.5)],
-  ['brand/r6-nav-wordmark.png', Math.round(wordmarkW * 0.675), Math.round(wordmarkH * 0.675)],
+  ['brand/warframe-wordmark.png', wordmarkW, wordmarkH],
+  ['brand/warframe-wordmark-sm.png', Math.round(wordmarkW * 0.5), Math.round(wordmarkH * 0.5)],
+  ['brand/warframe-nav-wordmark.png', Math.round(wordmarkW * 0.675), Math.round(wordmarkH * 0.675)],
 ];
 
 for (const [rel, ww, hh] of wordmarks) {
@@ -146,7 +181,7 @@ for (const [rel, ww, hh] of wordmarks) {
 }
 
 const png256 = (await resizeLogo(brand, 256).toBuffer()).toString('base64');
-const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="buyr6cheats.net logo">
+const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="buywarframecheats.net logo">
   <image href="data:image/png;base64,${png256}" width="256" height="256" preserveAspectRatio="xMidYMid meet"/>
 </svg>
 `;

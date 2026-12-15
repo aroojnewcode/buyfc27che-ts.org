@@ -1,29 +1,40 @@
-# Search Console workflow (buyr6cheats.net)
+# Search Console workflow (buywarframecheats.net)
 
-First-time setup (env, HTML tag verify, sitemap): [`SITEMAP-AND-VERIFICATION.md`](SITEMAP-AND-VERIFICATION.md).
+## Prerequisites
 
-Use this checklist after each content or SEO deploy.
+Set in `config/seo.local.env` or Cloudflare Build variables:
 
-## Property & sitemap
+- `PUBLIC_GOOGLE_SITE_VERIFICATION` — GSC HTML tag content value
+- `PUBLIC_BING_SITE_VERIFICATION` — Bing `msvalidate.01` content value
+- `PUBLIC_GA_MEASUREMENT_ID` — optional GA4 `G-XXXXXXXXXX`
 
-1. Open [Google Search Console](https://search.google.com/search-console) and add the **domain** property for `buyr6cheats.net` if it is not already there.
-2. Under **Sitemaps**, submit: `https://buyr6cheats.net/sitemap-index.xml`
-3. Confirm the sitemap reports success (no “couldn’t fetch” errors).
+Redeploy after setting verification tags so they appear in `<head>`.
 
-## After deploy
+## Google Search Console
 
-1. Use **URL Inspection** on the homepage and any changed product or blog URLs.
-2. Request indexing for pages whose title or meta description changed in `src/config/pageSeo.ts`.
-3. Recheck **Coverage** / **Pages** for soft 404s after route renames.
+1. Add the **domain** property `buywarframecheats.net` in [Google Search Console](https://search.google.com/search-console).
+2. Under **Sitemaps**, submit: `https://buywarframecheats.net/sitemap-index.xml`
+3. Inspect key URLs: home, `/products/warframe-hacks/`, `/products/warframe-hacks/lite/`, `/status/`.
 
-## Query → page cheat sheet
+## Bing Webmaster Tools
 
-| Intent | Primary URL |
-|--------|-------------|
-| Rainbow Six Siege hacks, Rainbow Six Siege hacks | `/` |
-| Pro aimbot tier | `/products/r6-hacks/pro/` |
-| hwid, skin changer | `/products/r6-hacks/utilities/` |
-| setup / patch day | `/blog/` |
-| FAQ | `/faq/` |
+1. Add site, verify via meta tag (same env var as above).
+2. Submit the same sitemap URL.
 
-Edit titles and descriptions in `src/config/pageSeo.ts` once Search Console shows real impressions.
+## Priority URLs for monitoring
+
+| Intent | URL |
+|--------|-----|
+| Brand + head terms | `https://buywarframecheats.net/` |
+| Product hub | `https://buywarframecheats.net/products/warframe-hacks/` |
+| Lite ESP | `https://buywarframecheats.net/products/warframe-hacks/lite/` |
+| Pro aimbot | `https://buywarframecheats.net/products/warframe-hacks/pro/` |
+| Live status | `https://buywarframecheats.net/status/` |
+| Buying guide | `https://buywarframecheats.net/blog/buy-guide/` |
+
+## Post-deploy
+
+```bash
+npm run seo:smoke:apex
+npm run seo:postdeploy
+```

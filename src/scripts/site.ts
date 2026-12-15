@@ -131,32 +131,6 @@ function initThemeMetaColor() {
   observer.observe(document.documentElement, { attributes: true, attributeFilter: ['class'] });
 }
 
-function initR6VsLegit() {
-  document.querySelectorAll('[data-r6-vs-legit]').forEach((root) => {
-    if (root.getAttribute('data-r6-vs-legit-bound') === 'true') return;
-    root.setAttribute('data-r6-vs-legit-bound', 'true');
-
-    const cells = root.querySelectorAll<HTMLButtonElement>('[data-r6-vs-legit-cell]');
-    if (!cells.length) return;
-
-    const select = (target: HTMLButtonElement) => {
-      const alreadyActive = target.classList.contains('is-active');
-      cells.forEach((cell) => {
-        cell.classList.remove('is-active');
-        cell.setAttribute('aria-pressed', 'false');
-      });
-      if (!alreadyActive) {
-        target.classList.add('is-active');
-        target.setAttribute('aria-pressed', 'true');
-      }
-    };
-
-    cells.forEach((cell) => {
-      cell.addEventListener('click', () => select(cell));
-    });
-  });
-}
-
 function initSupportPlaybook() {
   document.querySelectorAll('[data-support-playbook]').forEach((root) => {
     if (root.getAttribute('data-support-playbook-bound') === 'true') return;
@@ -206,7 +180,6 @@ function bootSite() {
   initFonts();
   initFaqFilters();
   initSupportPlaybook();
-  initR6VsLegit();
   initNavHighlight();
   initInPageScroll();
   initProductDescToggle();

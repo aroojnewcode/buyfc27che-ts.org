@@ -386,3 +386,184 @@ html.dark .support-buying-guide__step-icon {
     margin-top: 2.25rem;
   }
 }
+
+/* Support — platform support + buyer retention (reference layout) */
+.support-trust-wrap {
+  border-top: 1px solid var(--border);
+}
+
+.support-platform__header {
+  max-width: 40rem;
+  margin-inline: auto;
+  text-align: center;
+}
+
+.support-platform__eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--primary);
+}
+
+.support-platform__eyebrow::before {
+  content: '';
+  width: 2.5rem;
+  height: 1px;
+  background: color-mix(in oklch, var(--primary) 70%, transparent);
+}
+
+.support-platform__title {
+  margin: 0.85rem 0 0;
+  font-family: var(--font-heading);
+  font-size: clamp(1.85rem, 4vw, 2.35rem);
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: var(--foreground);
+}
+
+.support-platform__desc {
+  margin: 0.85rem auto 0;
+  font-size: 0.92rem;
+  line-height: 1.6;
+  color: var(--muted-foreground);
+}
+
+.support-platform__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.65rem;
+  margin: 2rem auto 0;
+  padding: 0;
+  list-style: none;
+  max-width: 52rem;
+}
+
+@media (min-width: 640px) {
+  .support-platform__grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+.support-platform__pill {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  min-height: 4.75rem;
+  padding: 0.75rem 0.5rem;
+  border-radius: 0.65rem;
+  border: 1px solid color-mix(in oklch, var(--border) 85%, var(--primary));
+  background: color-mix(in oklch, var(--card) 90%, var(--background));
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-align: center;
+  text-transform: uppercase;
+  color: color-mix(in oklch, var(--foreground) 88%, var(--muted-foreground));
+}
+
+.support-platform__icon {
+  color: var(--primary);
+}
+
+.support-buyers__header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.65rem;
+  margin-top: 0.5rem;
+}
+
+.support-buyers__shield {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 0.75rem;
+  border: 1px solid color-mix(in oklch, var(--primary) 40%, transparent);
+  background: color-mix(in oklch, var(--primary) 12%, transparent);
+  color: var(--primary);
+}
+
+.support-buyers__title {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-size: clamp(1.35rem, 3vw, 1.65rem);
+  font-weight: 700;
+  color: var(--foreground);
+}
+
+.support-buyers__grid {
+  display: grid;
+  gap: 1rem;
+  margin: 2rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+@media (min-width: 768px) {
+  .support-buyers__grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.15rem;
+  }
+}
+
+.support-buyers__card {
+  padding: 1.25rem 1.15rem 1.35rem;
+  border-radius: 0.85rem;
+  border: 1px solid color-mix(in oklch, var(--border) 80%, var(--primary));
+  background: color-mix(in oklch, var(--card) 92%, #0a0812);
+}
+
+.support-buyers__card:first-child {
+  border-color: color-mix(in oklch, var(--primary) 45%, var(--border));
+  box-shadow: 0 -2px 0 color-mix(in oklch, var(--primary) 55%, transparent);
+}
+
+.support-buyers__card-icon {
+  color: var(--foreground);
+  opacity: 0.9;
+}
+
+.support-buyers__eyebrow {
+  margin: 0.65rem 0 0.35rem;
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--primary);
+}
+
+.support-buyers__card-title {
+  margin: 0 0 0.45rem;
+  font-family: var(--font-heading);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--foreground);
+}
+
+.support-buyers__card-desc {
+  margin: 0;
+  font-size: 0.82rem;
+  line-height: 1.55;
+  color: var(--muted-foreground);
+}
+
+.support-buyers__footnote {
+  margin: 1.35rem 0 0;
+  padding: 1rem 1.15rem;
+  border-radius: 0.75rem;
+  border: 1px solid var(--border);
+  background: color-mix(in oklch, var(--muted) 25%, var(--card));
+  font-size: 0.78rem;
+  line-height: 1.55;
+  color: var(--muted-foreground);
+  text-align: center;
+}

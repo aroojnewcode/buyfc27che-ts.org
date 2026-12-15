@@ -1,0 +1,32 @@
+---
+import Icon from './icons/Icon.astro';
+import { SUPPORT_PLATFORM } from '../data/supportTrustSections';
+
+interface Props {
+  class?: string;
+}
+
+const { class: className } = Astro.props;
+---
+
+<section
+  class:list={['support-platform', className]}
+  aria-labelledby="support-platform-title"
+>
+  <header class="support-platform__header">
+    <p class="support-platform__eyebrow">{SUPPORT_PLATFORM.eyebrow}</p>
+    <h2 id="support-platform-title" class="support-platform__title">{SUPPORT_PLATFORM.title}</h2>
+    <p class="support-platform__desc">{SUPPORT_PLATFORM.desc}</p>
+  </header>
+
+  <ul class="support-platform__grid" role="list">
+    {
+      SUPPORT_PLATFORM.items.map((item) => (
+        <li class="support-platform__pill">
+          <Icon name={item.icon} size={18} class="support-platform__icon" />
+          <span>{item.label}</span>
+        </li>
+      ))
+    }
+  </ul>
+</section>

@@ -1,5 +1,5 @@
 {
-  "name": "buyr6cheats",
+  "name": "buywarframecheats",
   "type": "module",
   "version": "0.0.1",
   "engines": {
@@ -14,6 +14,7 @@
     "seo:audit": "node scripts/seo-audit.mjs && node scripts/seo-schema-prices.mjs && node scripts/validate-jsonld-dist.mjs && node scripts/verify-indexability.mjs",
     "seo:meta": "node scripts/validate-page-seo.mjs && node scripts/seo-meta-uniqueness.mjs && node scripts/seo-meta-length.mjs",
     "seo:inventory": "node scripts/export-seo-inventory.mjs",
+    "seo:warframe-copy": "node scripts/warframe-seo-copy-pass.mjs",
     "seo:cannibalization": "node scripts/seo-cannibalization-report.mjs",
     "seo:body-similarity": "node scripts/seo-body-similarity.mjs",
     "seo:env": "node scripts/seo-env-report.mjs",
@@ -39,8 +40,7 @@
     "start": "node scripts/serve.mjs",
     "astro": "astro",
     "optimize:images": "node scripts/optimize-images.mjs",
-    "media:r6": "node scripts/optimize-images.mjs",
-    "brand:icons": "node scripts/remove-checkerboard-bg.mjs && node scripts/make-favicon.mjs && node scripts/prepare-emblem-image.mjs public/brand/r6-favicon-source.png",
+    "brand:icons": "node scripts/make-favicon.mjs && node scripts/make-navbar-logo.mjs && node scripts/prepare-emblem-image.mjs public/brand/warframe-favicon-source.png",
     "brand:emblem": "node scripts/prepare-emblem-image.mjs",
     "env:init": "node scripts/ensure-env.mjs",
     "seo:init-env": "node scripts/ensure-seo-local-env.mjs",

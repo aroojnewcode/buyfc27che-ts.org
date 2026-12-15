@@ -83,7 +83,7 @@
   filter: drop-shadow(0 0 28px color-mix(in oklch, var(--primary) 35%, transparent));
 }
 
-/* Homepage — pill eyebrow (reference: BUY RAINBOW SIX SIEGE CHEATS) */
+/* Homepage — pill eyebrow */
 .hero-layout__copy {
   overflow: visible;
 }

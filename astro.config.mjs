@@ -6,7 +6,7 @@ import { loadDotEnv } from './scripts/load-dotenv.mjs';
 
 loadDotEnv();
 
-const siteOrigin = (process.env.SITE_ORIGIN || 'https://buyr6cheats.net').replace(/\/$/, '');
+const siteOrigin = (process.env.SITE_ORIGIN || 'https://buywarframecheats.net').replace(/\/$/, '');
 
 export default defineConfig({
   site: siteOrigin,

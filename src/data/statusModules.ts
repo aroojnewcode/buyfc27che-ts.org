@@ -31,7 +31,7 @@ export const STATUS_MODULES: StatusModule[] = [
     name: 'HWID Spoofer utility',
     tiers: 'Standalone',
     status: 'online',
-    note: 'Hardware ID reset workflow after BattlEye flags',
+    note: 'Hardware ID reset workflow after Easy Anti-Cheat (EAC) flags',
   },
   {
     id: 'loader',

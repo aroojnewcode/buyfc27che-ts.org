@@ -3,8 +3,8 @@ import { loadDotEnv } from './load-dotenv.mjs';
 
 loadDotEnv();
 
-/** Cloudflare Builds: bake canonical URLs for buyr6cheats.net (override with SITE_ORIGIN / SITEMAP_ORIGIN in CI if needed). */
-const productionOrigin = 'https://buyr6cheats.net';
+/** Cloudflare Builds: bake canonical URLs for buywarframecheats.net (override with SITE_ORIGIN / SITEMAP_ORIGIN in CI if needed). */
+const productionOrigin = 'https://buywarframecheats.net';
 process.env.SITE_ORIGIN ||= productionOrigin;
 process.env.SITEMAP_ORIGIN ||= productionOrigin;
 

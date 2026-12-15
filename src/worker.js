@@ -6,17 +6,20 @@ export default {
     try {
       const url = new URL(request.url);
 
-      if (url.protocol === 'http:' && (url.hostname === 'buyr6cheats.net' || url.hostname === 'www.buyr6cheats.net')) {
+      if (
+        url.protocol === 'http:' &&
+        (url.hostname === 'buywarframecheats.net' || url.hostname === 'www.buywarframecheats.net')
+      ) {
         const target = new URL(request.url);
         target.protocol = 'https:';
-        target.hostname = 'buyr6cheats.net';
+        target.hostname = 'buywarframecheats.net';
         return Response.redirect(target.toString(), 301);
       }
 
-      if (url.hostname === 'www.buyr6cheats.net') {
+      if (url.hostname === 'www.buywarframecheats.net') {
         const target = new URL(request.url);
         target.protocol = 'https:';
-        target.hostname = 'buyr6cheats.net';
+        target.hostname = 'buywarframecheats.net';
         return Response.redirect(target.toString(), 301);
       }
 

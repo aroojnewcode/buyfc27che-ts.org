@@ -7,8 +7,8 @@ import { getPageSeoEntry } from '../../../config/pageSeo';
 import { breadcrumbSchema, itemListSchema, webPageSchema } from '../../../utils/schema';
 import Breadcrumbs from '../../../components/Breadcrumbs.astro';
 import CatalogCard from '../../../components/CatalogCard.astro';
-import ProductHubCompare from '../../../components/ProductHubCompare.astro';
-import R6CheatVsLegit from '../../../components/R6CheatVsLegit.astro';
+import InRaidFlipGallery from '../../../components/InRaidFlipGallery.astro';
+import EveryEdgeEngineered from '../../../components/EveryEdgeEngineered.astro';
 import SeoRelatedLinks from '../../../components/SeoRelatedLinks.astro';
 import { productPath } from '../../../utils/path';
 import { cheatTierIcons, productCategoryIcons } from '../../../data/sectionIcons';
@@ -17,8 +17,8 @@ import { PRODUCT_HUB_H1 } from '../../../config/homeCopy';
 import type { ProductPage } from '../../../data/products';
 import type { IconName } from '../../../components/icons/types';
 
-const seo = resolvePageSeo('/products/r6-hacks/');
-const seoEntry = getPageSeoEntry('/products/r6-hacks/');
+const seo = resolvePageSeo('/products/warframe-hacks/');
+const seoEntry = getPageSeoEntry('/products/warframe-hacks/');
 const hubH1 = seoEntry?.h1 ?? PRODUCT_HUB_H1;
 
 const breadcrumbs = [
@@ -75,7 +75,7 @@ const hubBuyLabels: Record<string, string> = {
     webPageSchema({
       name: hubH1,
       description: seo.description,
-      url: '/products/r6-hacks/',
+      url: '/products/warframe-hacks/',
     }),
     breadcrumbSchema(breadcrumbs),
     itemListSchema(
@@ -93,9 +93,9 @@ const hubBuyLabels: Record<string, string> = {
       <header class="products-hub__hero products-hub__hero--ref mt-6 max-w-3xl">
         <PageHeading title={hubH1} variant="page" class="page-heading--products-hub" />
         <p class="products-hub__hero-lede mt-4 text-base leading-relaxed text-muted-foreground md:text-lg">
-          Explore Rainbow Six Siege cheats with Lite ESP and radar, Pro aim modules, HWID spoofer, UGC, skin preview, and Cloud
-          DMA. Compare features, check live status and ban risks, and choose the tier that suits your needs. Combat tiers use an
-          external loader and buyer portal, with separate checkout for each option.
+          Compare undetected Warframe cheats for 2026: Lite wallhack and loot-hack style ESP, web radar on a second screen,
+          custom map markers, and Pro aim with recoil and spread control. HWID spoofer, UGC, skin preview, and Cloud DMA checkout
+          separately. Check live status before you pick a tier in the external loader portal.
         </p>
       </header>
 
@@ -124,9 +124,9 @@ const hubBuyLabels: Record<string, string> = {
           }
       </div>
 
-      <R6CheatVsLegit class="mt-14 md:mt-16" />
+      <InRaidFlipGallery class="mt-14 md:mt-16" />
 
-      <ProductHubCompare class="mt-14 md:mt-16" />
+      <EveryEdgeEngineered class="mt-14 md:mt-16" />
 
       <div class="mt-14">
         <SeoRelatedLinks />

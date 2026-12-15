@@ -15,7 +15,7 @@ import Icon from './icons/Icon.astro';
 import SlideRevealButton from './SlideRevealButton.astro';
 import BurgerMorphIcon from './BurgerMorphIcon.astro';
 import BrandCorner from './BrandCorner.astro';
-import { SITE_WORDMARK } from '../config/site';
+import { SITE_NAVBAR_LOGO } from '../config/site';
 
 import type { IconName } from './icons/types';
 
@@ -28,14 +28,14 @@ const navIcons: Record<string, IconName> = {
   Support: 'navSupport',
 };
 
-const purchaseUrl = checkoutPath('r6');
+const purchaseUrl = checkoutPath('warframe');
 const purchaseLink = externalLinkProps(purchaseUrl);
 ---
 
 <header class="pointer-events-none fixed inset-x-0 top-0 z-50">
   <div class="flex justify-center px-3 pt-3 sm:px-4 sm:pt-4" data-floating-nav>
     <div
-      class="pointer-events-auto relative flex h-14 w-full max-w-6xl items-center justify-between gap-3 rounded-2xl border border-border/40 bg-background/35 px-4 text-foreground shadow-md shadow-black/5 backdrop-blur-2xl supports-[backdrop-filter]:bg-background/25 dark:border-white/10 dark:bg-background/20 dark:shadow-black/25 sm:px-5 lg:h-[3.75rem]"
+      class="pointer-events-auto relative flex h-14 w-full max-w-6xl items-center justify-between gap-3 overflow-visible rounded-2xl border border-border/40 bg-background/35 px-4 text-foreground shadow-md shadow-black/5 backdrop-blur-2xl supports-[backdrop-filter]:bg-background/25 dark:border-white/10 dark:bg-background/20 dark:shadow-black/25 sm:px-5 lg:h-[3.75rem]"
     >
     <BrandCorner />
 
@@ -75,11 +75,11 @@ const purchaseLink = externalLinkProps(purchaseUrl);
           <SheetHeader>
             <p class:list={[sheetTitle(), 'flex items-center gap-2']}>
               <img
-                src={SITE_WORDMARK}
+                src={SITE_NAVBAR_LOGO}
                 alt=""
-                width={960}
-                height={480}
-                class="brand-wordmark h-11 w-auto max-w-[min(85vw,22rem)] shrink-0 object-contain object-left"
+                width={200}
+                height={32}
+                class="brand-wordmark brand-corner__nav-gun shrink-0 object-contain object-left"
                 aria-hidden="true"
               />
               <span class="sr-only">{t.site.name}</span>

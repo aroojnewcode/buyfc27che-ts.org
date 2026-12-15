@@ -16,19 +16,19 @@ interface Props {
 }
 
 const defaultLinks: LinkItem[] = [
-  { href: ROUTES.products, label: 'Shop Rainbow Six Siege hack products' },
-  { href: '/blog/r6-hacks-features/', label: 'Rainbow Six Siege cheats list (2026)' },
-  { href: '/blog/r6-modes-guide/', label: 'Tom Clancy’s Rainbow Six Siege modes glossary' },
-  { href: '/products/r6-hacks/pro/', label: 'Buy Pro ESP & script' },
-  { href: '/products/r6-hacks/utilities/', label: 'Compare utilities' },
+  { href: ROUTES.products, label: 'Shop Warframe hack products' },
+  { href: '/blog/warframe-hacks-features/', label: 'Warframe cheats list (2026)' },
+  { href: '/blog/warframe-modes-guide/', label: 'Warframe modes glossary' },
+  { href: '/products/warframe-hacks/pro/', label: 'Buy Pro ESP & script' },
+  { href: '/products/warframe-hacks/utilities/', label: 'Compare utilities' },
   { href: ROUTES.blog, label: 'Buy guides & setup tips' },
   { href: ROUTES.faq, label: 'Pre-purchase FAQ' },
   { href: ROUTES.reviews, label: 'Buyer reviews' },
 ];
 
-const { title = 'Shop Rainbow Six Siege hacks & guides', links = defaultLinks, class: className } =
+const { title = 'Shop Warframe hacks & guides', links = defaultLinks, class: className } =
   Astro.props;
-const checkout = checkoutPath('r6');
+const checkout = checkoutPath('warframe');
 const checkoutAttrs = externalLinkProps(checkout);
 ---
 

@@ -9,10 +9,10 @@ import PageHeading from '../components/PageHeading.astro';
 import { getPageH1 } from '../config/pageSeo';
 import { resolvePageSeo } from '../config/seo';
 
-const checkout = checkoutPath('r6');
+const checkout = checkoutPath('warframe');
 const checkoutAttrs = externalLinkProps(checkout);
 const seo = resolvePageSeo('/404/');
-const pageH1 = getPageH1('/404/', 'Page Not Found — Back to Rainbow Six Siege Hacks');
+const pageH1 = getPageH1('/404/', 'Page Not Found — Back to Warframe Hacks');
 ---
 
 <BaseLayout
@@ -29,7 +29,7 @@ const pageH1 = getPageH1('/404/', 'Page Not Found — Back to Rainbow Six Siege 
         class="mt-3"
       />
       <p class="mt-4 text-muted-foreground">
-        That Rainbow Six Siege Hacks URL does not exist or may have moved. Return home or shop ESP, script and utility products.
+        That Warframe Hacks URL does not exist or may have moved. Return home or shop ESP, script and utility products.
       </p>
       <div class="mt-8 flex flex-col gap-3 sm:flex-row sm:justify-center">
         <Button as="a" href={ROUTES.home} variant="primary">

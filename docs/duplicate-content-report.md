@@ -1,6 +1,6 @@
 # Duplicate content report (body similarity)
 
-Generated: 2026-12-02
+Generated: 2026-12-15
 
 Scanned **84** blog/forum URLs in `dist/`.
 

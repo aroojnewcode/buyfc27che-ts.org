@@ -61,7 +61,7 @@ for (const file of files) {
   const can = html.match(/<link rel="canonical" href="([^"]+)"/);
   if (!can) report.canonical.missing.push(page);
   else if (can[1].startsWith('http://')) report.canonical.http.push({ page, href: can[1] });
-  else if (!can[1].startsWith('https://buyr6cheats.net')) report.canonical.wrongHost.push({ page, href: can[1] });
+  else if (!can[1].startsWith('https://buywarframecheats.net')) report.canonical.wrongHost.push({ page, href: can[1] });
   else report.canonical.ok += 1;
 
   if (/name="robots" content="noindex/i.test(html)) report.robots.noindex.push(page);
@@ -151,7 +151,7 @@ report.integrations = {
   bingSiteVerification: Boolean(process.env.PUBLIC_BING_SITE_VERIFICATION?.trim()),
   ga4: Boolean(gaId && /^G-[A-Z0-9]+$/i.test(gaId)),
   seoLocalEnvFile: fs.existsSync(path.join(root, 'config', 'seo.local.env')),
-  sitemapSubmitUrl: 'https://buyr6cheats.net/sitemap-index.xml',
+  sitemapSubmitUrl: 'https://buywarframecheats.net/sitemap-index.xml',
   indexNowKeyPublic: fs.existsSync(path.join(root, 'public', 'c4e9f21a8b3d5670fedcba9876543210.txt')),
   note: 'GSC/Bing sitemap submit and IndexNow HTTP 200 require verification tokens in config/seo.local.env (or CF Build vars) plus a live deploy.',
 };
