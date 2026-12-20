@@ -35,7 +35,9 @@ function urlPathFromFile(file) {
 function resolveInternal(href) {
   let p = href.split('#')[0].split('?')[0];
   if (!p.startsWith('/')) return null;
-  if (p !== '/' && !p.endsWith('/') && !/\.\w{2,5}$/i.test(p)) p = `${p}/`;
+  const relDisk = p.replace(/^\//, '');
+  if (relDisk && fs.existsSync(path.join(dist, relDisk)) && !relDisk.endsWith('/')) return true;
+  if (p !== '/' && !p.endsWith('/') && !/\.\w{2,12}$/i.test(p)) p = `${p}/`;
   const disk = path.join(dist, p.replace(/^\//, ''), 'index.html');
   const disk404 = path.join(dist, p.replace(/^\//, ''));
   if (fs.existsSync(disk) || fs.existsSync(disk404)) return true;

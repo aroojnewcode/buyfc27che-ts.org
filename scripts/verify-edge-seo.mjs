@@ -20,7 +20,9 @@ const wrangler = read('wrangler.toml');
 const workerHttpToHttps =
   /url\.protocol === 'http:'/.test(worker) && /target\.protocol = 'https:'/.test(worker);
 const workerWwwToApex =
-  /www\.buyfc27cheats\.net/.test(worker) && /buyfc27cheats\.net/.test(worker) && /301/.test(worker);
+  /www\.buyfc27che-ts\.org/.test(worker) &&
+  /buyfc27che-ts\.org/.test(worker) &&
+  /301/.test(worker);
 const workerRunFirst = /run_worker_first\s*=\s*true/.test(wrangler);
 const hstsInHeaders = /Strict-Transport-Security:\s*max-age=31536000/i.test(headers);
 const hstsInWorker = /max-age=31536000/.test(worker);

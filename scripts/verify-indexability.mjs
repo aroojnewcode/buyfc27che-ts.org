@@ -4,8 +4,13 @@
  */
 import fs from 'node:fs';
 import path from 'node:path';
+import { loadDotEnv } from './load-dotenv.mjs';
+
+loadDotEnv();
 
 const root = process.cwd();
+const canonicalOrigin = (process.env.SITE_ORIGIN || 'https://buyfc27che-ts.org').replace(/\/$/, '');
+const canonicalPrefix = `${canonicalOrigin}/`;
 const dist = path.join(root, 'dist');
 const robotsPath = path.join(dist, 'robots.txt');
 const sitemapIndex = path.join(dist, 'sitemap-index.xml');
@@ -80,7 +85,8 @@ for (const file of htmlFiles) {
     failures.push(`missing index,follow robots meta: ${rel}`);
     continue;
   }
-  if (!/<link rel="canonical" href="https:\/\/buyfc27cheats\.net\//i.test(html)) {
+  const canon = html.match(/<link rel="canonical" href="([^"]+)"/i)?.[1];
+  if (!canon?.startsWith(canonicalPrefix)) {
     failures.push(`canonical not https apex: ${rel}`);
   }
   indexable += 1;
