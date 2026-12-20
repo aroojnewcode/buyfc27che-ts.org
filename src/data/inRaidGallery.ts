@@ -1,4 +1,6 @@
-/** “In-raid look” flip cards on the products hub — images from Supabase warframe library. */
+/** “In-match look” flip cards on the products hub — FC 27 Supabase shots. */
+
+import { FC27_SUPABASE_IMAGES } from '../config/fc27MediaUrls';
 
 export interface InRaidGalleryCard {
   id: string;
@@ -12,45 +14,45 @@ export interface InRaidGalleryCard {
 
 export const IN_RAID_GALLERY_CARDS: InRaidGalleryCard[] = [
   {
-    id: 'wallhack-tile',
-    badge: 'WALLHACK',
-    src: 'https://ooszazcwzmwhitdxwtom.supabase.co/storage/v1/object/public/seo-media-library/warframe/225f6a30-6122-4c29-9cf0-e9e2b7459c9b/1797068433986-n5jp7d-warframe4.webp',
-    alt: 'Warframe mission tile with enemy ESP boxes through walls on PC',
-    frontTitle: 'Corridor tile wallhack',
-    backTitle: 'Enemy ESP through walls',
+    id: 'pitch-read',
+    badge: 'OVERLAY',
+    src: FC27_SUPABASE_IMAGES[1]!,
+    alt: 'FC 27 match with purple ESP overlay on PC',
+    frontTitle: 'Pitch read overlay',
+    backTitle: 'See shape before you press',
     backBullets: [
-      'Boxes on grineer and corpus before they round the corner.',
-      'Distance tags so you know when to slide or bullet jump.',
-      'Team filters — ignore allies in public squads.',
-      'Tune range in the portal so the HUD stays clean.',
+      'Purple markers on attackers and mids before the lane closes.',
+      'Stamina and distance cues so you know when to sprint.',
+      'Team filters — hide your own side in Clubs.',
+      'Trim range in the portal so the HUD stays readable.',
     ],
   },
   {
-    id: 'loot-esp',
-    badge: 'ESP',
-    src: 'https://ooszazcwzmwhitdxwtom.supabase.co/storage/v1/object/public/seo-media-library/warframe/225f6a30-6122-4c29-9cf0-e9e2b7459c9b/1797068417175-6bw8et-warframe-2.webp',
-    alt: 'Warframe farming run with loot and resource ESP overlay',
-    frontTitle: 'Open-world pickup ESP',
-    backTitle: 'Loot & resource radar',
+    id: 'neon-showcase',
+    badge: 'MODULES',
+    src: FC27_SUPABASE_IMAGES[2]!,
+    alt: 'FC 27 neon cheats showcase screenshot',
+    frontTitle: 'Neon module stack',
+    backTitle: 'What Lite and Pro look like',
     backBullets: [
-      'Highlights mods, credits, and resources on the floor.',
-      'See lockers and caches without hugging every wall.',
-      'Filter to what you are farming — endo, arcanes, rares.',
-      'Great for Plains, Deimos, and long survival tiles.',
+      'Preview ESP, radar, and Pro finishing tools in one frame.',
+      'Toggle modules per mode — Rivals vs friendlies.',
+      'Stream-safe hide when you record or clip.',
+      'Portal presets back up to the cloud after title updates.',
     ],
   },
   {
-    id: 'aimbot-combat',
-    badge: 'AIMBOT',
-    src: 'https://ooszazcwzmwhitdxwtom.supabase.co/storage/v1/object/public/seo-media-library/warframe/225f6a30-6122-4c29-9cf0-e9e2b7459c9b/1797068413062-k0uije-warframe1.webp',
-    alt: 'Warframe Pro soft aim overlay during a heavy mission fight',
-    frontTitle: 'Close-quarters soft aim',
-    backTitle: 'Pro combat assist',
+    id: 'finishing-assist',
+    badge: 'PRO',
+    src: FC27_SUPABASE_IMAGES[3]!,
+    alt: 'FC 27 purple match overlay during online play',
+    frontTitle: 'Purple match overlay',
+    backTitle: 'Pro finishing reads',
     backBullets: [
-      'Soft aim pulls the crosshair — not instant snaps.',
-      'FOV circle and smoothing you set per weapon.',
-      'Head or torso priority for crit-focused builds.',
-      'Pair with recoil macros for beam weapons and rifles.',
+      'Soft aim nudges toward the frame — not hard locks.',
+      'FOV circle and smoothing per camera setup.',
+      'Near-post or far-post priority for your playstyle.',
+      'Test in Squad Battles before you queue Rivals.',
     ],
   },
 ];

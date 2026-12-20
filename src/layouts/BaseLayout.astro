@@ -21,6 +21,7 @@ import SeoShareLinks from '../components/SeoShareLinks.astro';
 import responsiveDocumentCss from '../styles/responsive-document.css?raw';
 import { isRemoteAssetSrc } from '../utils/responsiveImage';
 import { getMetaKeywordsForPath } from '../config/seoKeywords';
+import { SITE_ICON_VERSION } from '../config/site';
 
 interface Props {
   title?: string;
@@ -59,6 +60,7 @@ const showOgImageDimensions = !ogImageIsRemote || ogImageUrl === absoluteAssetUr
 const robotsContent = noindex
   ? 'noindex, nofollow'
   : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1';
+const iconQuery = `?v=${SITE_ICON_VERSION}`;
 ---
 
 <!doctype html>
@@ -105,13 +107,12 @@ const robotsContent = noindex
     />
     <link rel="sitemap" type="application/xml" title="Sitemap" href={absoluteAssetUrl('/sitemap-index.xml')} />
     <link rel="author" href={absoluteAssetUrl('/humans.txt')} />
-    <link rel="manifest" href="/site.webmanifest" />
-    <link rel="icon" href="/favicon.ico" sizes="any" />
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
-    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="manifest" href={`/site.webmanifest${iconQuery}`} />
+    <link rel="icon" type="image/png" sizes="32x32" href={`/favicon-32.png${iconQuery}`} />
+    <link rel="icon" type="image/png" sizes="16x16" href={`/favicon-16.png${iconQuery}`} />
+    <link rel="icon" href={`/favicon.ico${iconQuery}`} sizes="any" />
+    <link rel="apple-touch-icon" sizes="180x180" href={`/apple-touch-icon.png${iconQuery}`} />
+    <link rel="shortcut icon" href={`/favicon.ico${iconQuery}`} />
 
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />

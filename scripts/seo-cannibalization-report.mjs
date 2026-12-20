@@ -60,7 +60,7 @@ const STOP = new Set([
   'time',
   'windows',
   'EAC',
-  'buywarframecheats',
+  'buyfc27cheats',
   'net',
   'status',
   'live',

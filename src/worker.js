@@ -8,18 +8,18 @@ export default {
 
       if (
         url.protocol === 'http:' &&
-        (url.hostname === 'buywarframecheats.net' || url.hostname === 'www.buywarframecheats.net')
+        (url.hostname === 'buyfc27che-ts.org' || url.hostname === 'www.buyfc27che-ts.org')
       ) {
         const target = new URL(request.url);
         target.protocol = 'https:';
-        target.hostname = 'buywarframecheats.net';
+        target.hostname = 'buyfc27che-ts.org';
         return Response.redirect(target.toString(), 301);
       }
 
-      if (url.hostname === 'www.buywarframecheats.net') {
+      if (url.hostname === 'www.buyfc27che-ts.org') {
         const target = new URL(request.url);
         target.protocol = 'https:';
-        target.hostname = 'buywarframecheats.net';
+        target.hostname = 'buyfc27che-ts.org';
         return Response.redirect(target.toString(), 301);
       }
 

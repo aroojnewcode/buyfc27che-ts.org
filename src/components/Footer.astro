@@ -1,14 +1,14 @@
 ---
 import { t } from '../i18n';
-import { SITE_WORDMARK } from '../config/site';
+import { SITE_ICON_VERSION, SITE_LOGO } from '../config/site';
 import { Separator } from '@/components/starwind/separator';
 
 const resourceLinks = [
   { href: '/brand/', label: 'Brand kit for partners', ariaLabel: 'Brand kit and citation guide' },
   { href: '/blog/', label: 'Blog archive', ariaLabel: 'Blog' },
   { href: '/reviews/', label: 'Buyer reviews', ariaLabel: 'Reviews' },
-  { href: '/products/warframe-hacks/pro/', label: 'Warframe Pro', ariaLabel: 'Warframe Pro tier' },
-  { href: '/products/warframe-hacks/', label: 'Products & utilities', ariaLabel: 'Products' },
+  { href: '/products/fc27-cheats/pro/', label: 'FC 27 Pro', ariaLabel: 'FC 27 Pro tier' },
+  { href: '/products/fc27-cheats/', label: 'Products & utilities', ariaLabel: 'Products' },
   { href: '/support/', label: 'Loader support & tickets', ariaLabel: 'Support' },
 ];
 
@@ -19,24 +19,26 @@ const legalLinks = [
   { href: '/sitemap-index.xml', label: 'Sitemap' },
   { href: '/llms.txt', label: 'LLMs' },
 ];
+
+const footerMark = `${SITE_LOGO}?v=${SITE_ICON_VERSION}`;
 ---
 
 <footer class="border-t border-border bg-muted/30 py-16">
   <div class="mx-auto max-w-6xl px-5">
     <div class="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
       <div class="space-y-4">
-        <a href="/" class="inline-flex items-center gap-2.5 font-[family-name:var(--font-heading)] text-lg font-bold" aria-label={t.ui.homeAria}>
+        <a href="/" class="inline-flex flex-col gap-3 font-[family-name:var(--font-heading)]" aria-label={t.ui.homeAria}>
           <img
-            src={SITE_WORDMARK}
+            src={footerMark}
             alt=""
-            width={960}
-            height={480}
-            class="brand-wordmark h-12 w-auto max-w-[min(92vw,24rem)] shrink-0 object-contain object-left sm:h-[3.75rem] sm:max-w-[28rem]"
+            width={80}
+            height={80}
+            class="site-mark--inverted footer-brand-mark h-16 w-16 shrink-0 object-contain sm:h-20 sm:w-20"
             loading="lazy"
             decoding="async"
             aria-hidden="true"
           />
-          <span class="sr-only">Warframe Hacks</span>
+          <span class="sr-only">EA Sports FC 27 Hacks</span>
         </a>
         <p class="text-sm text-muted-foreground">{t.footer.tagline}</p>
       </div>

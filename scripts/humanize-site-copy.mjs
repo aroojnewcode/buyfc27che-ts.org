@@ -21,7 +21,7 @@ const REPLACEMENTS = [
   ['feature set', 'tier'],
   ['Third-party software', 'Any loader'],
   ['Pick an access plan at', 'Pick a tier at'],
-  ['through buywarframecheats.net instead', 'through us instead'],
+  ['through buyfc27che-ts.org instead', 'through us instead'],
 ];
 
 const FILES = [

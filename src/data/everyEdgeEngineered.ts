@@ -1,64 +1,150 @@
 /** Products hub — “Every edge, engineered” feature showcase (reference-style cards). */
 
+import type { IconName } from '../components/icons/types';
+
 export const EVERY_EDGE_HEADER = {
   eyebrow: 'Features',
   titleBefore: 'Every edge,',
   titleHighlight: 'engineered.',
   subtitle:
-    'Grineer, Corpus, and Infested ESP, aimbot, web radar, and protection in one loader — each module toggles on its own for Steel Path farms or quieter public squads.',
+    'Finishing assist, pitch reads, stream-safe overlays, and protection in one loader — toggle modules for Ultimate Team, Division Rivals, or quieter squad nights.',
 };
 
-export interface EdgeModuleCard {
-  num: string;
-  label: string;
+export interface EdgeFeatureBullet {
   title: string;
   desc: string;
-  pills: string[];
 }
 
-export const EVERY_EDGE_MODULES: EdgeModuleCard[] = [
+export type EdgeCardViz = 'combat' | 'vision' | 'intel' | 'stealth' | 'hwid' | 'qol';
+
+export interface EdgeFeatureCard {
+  num: string;
+  label: string;
+  icon: IconName;
+  viz: EdgeCardViz;
+  bullets: EdgeFeatureBullet[];
+}
+
+/** Six uniform cards — no standalone radar module. */
+export const EVERY_EDGE_CARDS: EdgeFeatureCard[] = [
+  {
+    num: '01',
+    label: 'Combat & aim',
+    icon: 'featureScript',
+    viz: 'combat',
+    bullets: [
+      {
+        title: 'Soft aim pull',
+        desc: 'Smoothing and FOV caps so timed finishes look like your own inputs in Rivals and FUT Champions.',
+      },
+      {
+        title: 'Trigger discipline',
+        desc: 'Hold-to-engage and shot-timing gates — dial aggression back when WL gets sweaty.',
+      },
+      {
+        title: 'Recoil control',
+        desc: 'Per-weapon timing presets in the portal so driven shots stay on frame without snapping.',
+      },
+    ],
+  },
+  {
+    num: '02',
+    label: 'Vision & clarity',
+    icon: 'featureEsp',
+    viz: 'vision',
+    bullets: [
+      {
+        title: 'See the full half',
+        desc: 'Player markers with spacing boxes and stamina hints before the pass lane closes.',
+      },
+      {
+        title: 'Objective hints',
+        desc: 'Weekly goals, rival rewards, and duplicate pings without tabbing out mid-match.',
+      },
+      {
+        title: 'Distance caps',
+        desc: 'Team filters and draw distance so crowded halves stay readable on Lite.',
+      },
+    ],
+  },
   {
     num: '03',
-    label: 'Radar',
-    title: '2D radar & second-screen web radar',
-    desc: 'Enemy dots on a simple 2D map, plus custom map markers for routes you farm. Open web radar on a phone or second monitor so your HUD stays clean.',
-    pills: ['In-game 2D', 'Web radar', 'Map markers'],
+    label: 'Match intel & ESP',
+    icon: 'layers',
+    viz: 'intel',
+    bullets: [
+      {
+        title: 'Pitch outlines',
+        desc: 'Line-of-sight checks, run paths, and facing cues for press traps and counter routes.',
+      },
+      {
+        title: 'Set-piece reads',
+        desc: 'Corner and free-kick markers when Pro advanced reads are enabled.',
+      },
+      {
+        title: 'Custom markers',
+        desc: 'Save routes you farm and replay them on overlays across sessions.',
+      },
+    ],
   },
   {
     num: '04',
-    label: 'Stealth',
-    title: 'Stream-proof by design',
-    desc: 'The overlay stays on your screen only — not in OBS, Discord share, or screenshots. Clip missions like you normally would.',
-    pills: ['OBS', 'Discord', 'Screenshots'],
+    label: 'Stealth & loader',
+    icon: 'shieldCheck',
+    viz: 'stealth',
+    bullets: [
+      {
+        title: 'Stream-proof view',
+        desc: 'Overlays stay on your monitor — clean feed in OBS, Discord, and Game Bar.',
+      },
+      {
+        title: 'Skin previews',
+        desc: 'Local kit preview utility renders on your client; opponents still see real squads.',
+      },
+      {
+        title: 'Fast updates',
+        desc: 'Portal pushes fresh builds after EA FC title patches — check status before you queue.',
+      },
+    ],
   },
   {
     num: '05',
-    label: 'HWID',
-    title: 'HWID Guard',
-    desc: 'Built-in spoofer refreshes disk, NIC, and board serials in one click, then clears leftover traces before you relaunch Warframe.',
-    pills: ['Spoofer included', 'Trace cleaner'],
+    label: 'HWID spoofer',
+    icon: 'shield',
+    viz: 'hwid',
+    bullets: [
+      {
+        title: 'ID refresh',
+        desc: 'Rotate disk, NIC, and board serials when EA anti-cheat flagged the machine.',
+      },
+      {
+        title: 'Trace cleanup',
+        desc: 'Clear leftover traces before relaunch — hardware bans, not account-only flags.',
+      },
+      {
+        title: 'Clean reset',
+        desc: 'Step-by-step portal guide on Windows 10 and 11 after checkout.',
+      },
+    ],
+  },
+  {
+    num: '06',
+    label: 'Quality of life',
+    icon: 'navFeatures',
+    viz: 'qol',
+    bullets: [
+      {
+        title: 'Cloud presets',
+        desc: 'Ultimate Team, Rivals, and Clubs configs synced — same sliders on every PC.',
+      },
+      {
+        title: 'Warmup drills',
+        desc: 'Squad Battles test layouts before you copy profiles to live servers.',
+      },
+      {
+        title: 'Smooth alt-tab',
+        desc: 'Loader options that play nicer with dual monitors and long sessions.',
+      },
+    ],
   },
 ];
-
-export const EVERY_EDGE_CLOUD = {
-  title: 'Cloud configs & a self-updating loader',
-  desc: 'Steel Path, fissure farm, and open-world presets stay synced in the cloud. One loader grabs fresh builds after Digital Extremes patches — no reinstall circus.',
-  pills: ['One loader', 'Cloud sync', 'Patched in hours'],
-};
-
-export const EVERY_EDGE_LOADER = {
-  title: 'Warframe cheat loader',
-  statusLabel: 'Online',
-  progress: 100,
-  timeline: [
-    { label: 'DE hotfix', value: 'T+2h' },
-    { label: 'Build ready', value: 'T+4h' },
-    { label: 'Auto-pushed', value: 'T+6h' },
-  ],
-  configs: [
-    { name: 'steel-path.cfg', state: 'Synced' },
-    { name: 'fissure-farm.cfg', state: 'Synced' },
-    { name: 'open-world.cfg', state: 'Synced' },
-    { name: 'simulacrum.cfg', state: 'Synced' },
-  ],
-};

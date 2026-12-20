@@ -1,8 +1,8 @@
 /**
- * Product & hero screenshots — Warframe gallery (Supabase seo-media-library / warframe).
+ * Product & hero screenshots — FC 27 gallery (Supabase seo-media-library / fc-27).
  */
 
-import { WARFRAME_SUPABASE_IMAGES } from './media';
+import { FC27_HERO_IMAGES } from './media';
 
 export interface GallerySlideConfig {
   id: string;
@@ -12,56 +12,56 @@ export interface GallerySlideConfig {
   captionDesc: string;
 }
 
-/** Unique Warframe shots — never duplicate src in one gallery. */
+/** Unique FC 27 shots — never duplicate src in one gallery. */
 export const PRODUCT_GALLERY_SLIDES: GallerySlideConfig[] = [
   {
     id: 'awareness',
-    src: WARFRAME_SUPABASE_IMAGES[4]!,
-    alt: 'Warframe player ESP and visuals overlay on PC',
+    src: FC27_HERO_IMAGES[1]!,
+    alt: 'FC 27 player ESP and purple overlay on PC',
     caption: 'Player ESP',
-    captionDesc: 'Boxes, bones, and pickup tags before you commit to a fight.',
+    captionDesc: 'Markers, spacing, and stamina hints before you commit.',
   },
   {
     id: 'combat',
-    src: WARFRAME_SUPABASE_IMAGES[6]!,
-    alt: 'Warframe Pro combat overlay during a Steel Path mission',
+    src: FC27_HERO_IMAGES[3]!,
+    alt: 'FC 27 Pro purple overlay during a Division Rivals match',
     caption: 'Combat overlay',
-    captionDesc: 'Pro smoothing, target priority, and recoil macros for trades.',
+    captionDesc: 'Pro smoothing, target priority, and shot-timing presets.',
   },
   {
     id: 'world',
-    src: WARFRAME_SUPABASE_IMAGES[3]!,
-    alt: 'Warframe map control with ESP callouts on PC',
-    caption: 'Map reads',
-    captionDesc: 'Hold corridors and intersections with radar plus on-screen tags.',
+    src: FC27_HERO_IMAGES[4]!,
+    alt: 'FC 27 cup match gameplay with overlay on PC',
+    caption: 'Match footage',
+    captionDesc: 'Read the half-space with radar plus on-screen tags.',
   },
   {
     id: 'utility-hwid',
-    src: WARFRAME_SUPABASE_IMAGES[5]!,
-    alt: 'Warframe external loader and overlay during live play',
+    src: FC27_HERO_IMAGES[0]!,
+    alt: 'FC 27 loader and module preview on desktop',
     caption: 'Loader UI',
-    captionDesc: 'Portal download and module toggles—check status before you queue.',
+    captionDesc: 'Portal download and toggles — check status before you queue.',
   },
   {
     id: 'marketing-a',
-    src: WARFRAME_SUPABASE_IMAGES[0]!,
-    alt: 'Warframe ranked gameplay with cheat overlay on PC',
-    caption: 'Live queues',
-    captionDesc: 'Built for fissures, Sorties, and Steel Path on Windows 10/11.',
+    src: FC27_HERO_IMAGES[2]!,
+    alt: 'FC 27 neon cheats showcase on pitch',
+    caption: 'Module showcase',
+    captionDesc: 'Ultimate Team, Rivals, and Clubs on Windows 10/11.',
   },
   {
     id: 'marketing-b',
-    src: WARFRAME_SUPABASE_IMAGES[1]!,
-    alt: 'Warframe ESP during an excavation mission on PC',
+    src: FC27_HERO_IMAGES[1]!,
+    alt: 'FC 27 purple ESP during an online match on PC',
     caption: 'Awareness presets',
     captionDesc: 'Conservative defaults you can tune in the buyer portal.',
   },
   {
     id: 'marketing-c',
-    src: WARFRAME_SUPABASE_IMAGES[2]!,
-    alt: 'Warframe overlay during close-range combat',
+    src: FC27_HERO_IMAGES[3]!,
+    alt: 'FC 27 overlay during a close online match',
     caption: 'Close-range stack',
-    captionDesc: 'Lite ESP plus optional Pro aim help when fights collapse.',
+    captionDesc: 'Lite reads plus optional Pro finishing help.',
   },
 ];
 
@@ -97,8 +97,8 @@ export const HERO_GALLERY_IDS: ProductGalleryId[] = ['marketing-a', 'awareness',
 
 /** Assist-focused slide for combat tools / Pro product marketing (optional fourth slot). */
 export const PRODUCT_SCRIPT_PREVIEW = {
-  src: WARFRAME_SUPABASE_IMAGES[4]!,
-  alt: 'Warframe Pro loader visuals with readable HUD',
+  src: FC27_HERO_IMAGES[2]!,
+  alt: 'FC 27 Pro loader visuals with readable HUD',
   caption: 'Loader in action',
   captionDesc: 'Toggle ESP, radar, and aim options from one desktop loader after checkout.',
 };

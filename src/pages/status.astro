@@ -10,12 +10,9 @@ import { resolvePageSeo } from '../config/seo';
 import { getPageSeoEntry } from '../config/pageSeo';
 import { breadcrumbSchema, organizationSchema, webPageSchema } from '../utils/schema';
 import { STATUS_MODULES, type StatusLevel } from '../data/statusModules';
-import { DISCORD_URL } from '../config/site';
-import { externalLinkProps } from '../utils/externalLink';
-
 const seo = resolvePageSeo('/status/');
 const seoEntry = getPageSeoEntry('/status/');
-const h1 = seoEntry?.h1 ?? 'Warframe Cheat Status — ESP & Aimbot Online Today?';
+const h1 = seoEntry?.h1 ?? 'FC 27 Cheat Status — Lite, Pro & Utilities Online';
 
 const statusLabel: Record<StatusLevel, string> = {
   online: 'Online',
@@ -51,12 +48,12 @@ const statusClass: Record<StatusLevel, string> = {
 
     <p class="mt-4 text-sm text-muted-foreground">
       Colors reflect our latest tested portal build—not live telemetry. Nothing stays patch-ready forever.
-      After a Warframe or Easy Anti-Cheat (EAC) update, confirm green status in Support <strong>#status</strong> before you queue Steel Path, Sorties, or fissures.
+      After an EA Sports FC 27 or EA anti-cheat update, confirm green status in Support <strong>#status</strong> before you queue Ultimate Team, Rivals, or friendlies.
     </p>
 
     <div class="status-table-wrap mt-8 overflow-x-auto rounded-2xl border border-border">
       <table class="status-table w-full min-w-[36rem] text-left text-sm">
-        <caption class="sr-only">Warframe cheat module status by product</caption>
+        <caption class="sr-only">FC 27 cheat module status by product</caption>
         <thead>
           <tr class="border-b border-border bg-muted/40">
             <th scope="col" class="px-4 py-3 font-semibold">Module</th>
@@ -92,8 +89,8 @@ const statusClass: Record<StatusLevel, string> = {
         conservative preset, and run one offline practice session before matching online.
       </p>
       <p>
-        Step-by-step: <a href="/blog/security-patch/">game patch day checklist</a>.
-        Easy Anti-Cheat (EAC) won't start? See <a href="/blog/security-error/">failed to initialize</a>.
+        Step-by-step: <a href="/blog/security-patch/">title update day checklist</a>.
+        EA anti-cheat won't start? See <a href="/blog/security-error/">failed to initialize</a>.
         First purchase: <a href="/blog/use-codes/">post-checkout setup</a>.
       </p>
     </Prose>
@@ -105,8 +102,8 @@ const statusClass: Record<StatusLevel, string> = {
       <Button as="a" href="/support/" variant="outline" class="rounded-xl">
         Loader support
       </Button>
-      <Button as="a" href={DISCORD_URL} {...externalLinkProps(DISCORD_URL)} variant="outline" class="rounded-xl">
-        status channel
+      <Button as="a" href="/faq/" variant="outline" class="rounded-xl">
+        Ban risk FAQ
       </Button>
     </div>
 

@@ -1,5 +1,5 @@
 export const blogCheckoutLabelBySlug: Record<string, string> = {
-  script: 'Checkout Warframe Pro',
+  script: 'Checkout FC 27 Pro',
   features: 'Checkout after comparing features',
   'buy-guide': 'Open checkout from buy guide',
   bones: 'Checkout with player profiles',

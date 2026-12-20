@@ -33,3 +33,6 @@ config/seo.local.env
 
 # Duplicate clone (use repo root only)
 source-site/
+
+# Favicon pipeline temp
+public/brand/.fc27-favicon-*.png

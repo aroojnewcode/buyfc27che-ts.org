@@ -33,7 +33,7 @@ if (fs.existsSync(robotsPath)) {
 const sitemapPath = mustExist('sitemap-index.xml');
 if (fs.existsSync(sitemapPath)) {
   const xml = fs.readFileSync(sitemapPath, 'utf8');
-  if (!xml.includes('https://buywarframecheats.net/sitemap-')) {
+  if (!xml.includes('https://buyfc27che-ts.org/sitemap-')) {
     failures.push('sitemap-index.xml missing HTTPS child sitemaps');
   }
 }
@@ -49,8 +49,8 @@ if (fs.existsSync(llmsPath)) {
 const home = path.join(dist, 'index.html');
 if (fs.existsSync(home)) {
   const html = fs.readFileSync(home, 'utf8');
-  if (!html.includes('rel="canonical" href="https://buywarframecheats.net/"')) {
-    failures.push('home canonical missing https://buywarframecheats.net/');
+  if (!html.includes('rel="canonical" href="https://buyfc27che-ts.org/"')) {
+    failures.push('home canonical missing https://buyfc27che-ts.org/');
   }
   if (!html.includes('name="robots" content="index, follow')) {
     failures.push('home missing index,follow robots');

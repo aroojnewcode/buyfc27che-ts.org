@@ -3,7 +3,7 @@ import { blogPosts as rawBlogPosts } from './blog/posts';
 import { injectHumanSeoSections } from './blog/humanSeoSections';
 import { resolveBlogPostImage } from '../config/media';
 
-/** Blog cards and articles use Warframe screenshots from the Supabase media library. */
+/** Blog cards and articles use EA Sports FC 27 screenshots from the Supabase media library. */
 export const blogPosts = rawBlogPosts.map((post) => ({
   ...post,
   image: resolveBlogPostImage(post.slug),

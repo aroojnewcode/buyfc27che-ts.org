@@ -1,8 +1,8 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
-const PRODUCTION_ORIGIN = 'https://buywarframecheats.net';
-const PRODUCTION_HOST = 'buywarframecheats.net';
+const PRODUCTION_ORIGIN = 'https://buyfc27che-ts.org';
+const PRODUCTION_HOST = 'buyfc27che-ts.org';
 
 /** Ensure builds default to production canonicals when `.env` is empty (local preview included). */
 export function applyCanonicalDefaults() {

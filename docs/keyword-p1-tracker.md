@@ -1,16 +1,16 @@
-# Warframe keyword tracker (P1)
+# EA Sports FC 27 keyword tracker (P1)
 
-Use after `buywarframecheats.net` is verified in Google Search Console and Bing Webmaster.
+Use after `buyfc27che-ts.org` is verified in Google Search Console and Bing Webmaster.
 
 | Keyword | Target URL | On-page |
 |---------|------------|---------|
-| warframe radar hack | `/products/warframe-hacks/lite/` | 2D + web radar |
-| warframe loot hack | `/products/warframe-hacks/lite/` | Loot ESP copy |
-| warframe wallhack | `/products/warframe-hacks/lite/` | ESP boxes |
-| undetected warframe cheats 2026 | `/` | Home meta + hero |
-| sentient esp warframe | `/blog/warframe-esp-explained/` | Pillar |
-| warframe dma cheats | `/products/warframe-hacks/cloud-dma/` | Product page |
-| hwid reset warframe | `/products/warframe-hacks/hwid-spoofer/` | Utility |
-| streamproof obs warframe | `/blog/stream-proof/` | Guide |
+| EA Sports FC 27 radar hack | `/products/fc27-cheats/lite/` | 2D + web radar |
+| rewards overlay | `/products/fc27-cheats/lite/` | Loot ESP copy |
+| pitch read overlay | `/products/fc27-cheats/lite/` | ESP boxes |
+| undetected EA Sports FC 27 cheats 2026 | `/` | Home meta + hero |
+| sentient esp EA Sports FC 27 | `/blog/fc27-match-reads/` | Pillar |
+| EA Sports FC 27 dma cheats | `/products/fc27-cheats/cloud-dma/` | Product page |
+| hwid reset EA Sports FC 27 | `/products/fc27-cheats/hwid-spoofer/` | Utility |
+| streamproof obs EA Sports FC 27 | `/blog/stream-proof/` | Guide |
 
 Regenerate inventory: `npm run seo:inventory`

@@ -1,5 +1,5 @@
 /**
- * Unique titles/descriptions per route (Warframe–focused, no duplicate SERP copy).
+ * Unique titles/descriptions per route (EA Sports FC 27–focused, no duplicate SERP copy).
  * Titles ~50–60 chars; descriptions ≤150 chars.
  */
 
@@ -13,154 +13,154 @@ export type { PageSeoEntry } from './pageSeoTypes';
 
 export const CORE_PAGE_SEO: Record<string, PageSeoEntry> = {
   '/': {
-    title: 'Undetected Warframe Cheats 2026 | ESP, Loot Hack & Aimbot',
+    title: 'Buy FC 27 Cheats 2026 | Ultimate Team & Rivals PC',
     description:
-      'Undetected Warframe cheats 2026: Steel Path ESP, loot-hack radar, wallhack boxes, soft aim. Check live status before Lite or Pro checkout.',
+      'Lite and Pro FC 27 tools for UT and Rivals on PC. EA anti-cheat changes with patches—check /status before checkout. Ban risk always applies.',
     h1: HOME_HERO_H1,
   },
-  '/products/warframe-hacks/': {
-    title: 'Buy Warframe Cheats 2026 | Lite ESP vs Pro Aim',
+  '/products/fc27-cheats/': {
+    title: 'Buy FC 27 Cheats 2026 | Lite vs Pro Prices',
     description:
-      'Shop Warframe cheats: compare Lite wallhack ESP, web radar, and Pro aim. Utilities checkout separate—verify live status before you pay.',
+      'Compare FC 27 Lite and Pro modules, utilities, and live status. Pick a tier and checkout when the build is green—portal access in minutes.',
     h1: PRODUCT_HUB_H1,
   },
-  '/products/warframe-hacks/lite/': {
-    title: 'Warframe ESP & Wallhack 2026 | Lite Loot Hack',
+  '/products/fc27-cheats/lite/': {
+    title: 'FC 27 Lite Cheats 2026 | Ultimate Team ESP PC',
     description:
-      'Warframe Lite: Grineer ESP, skeletons, loot hack filters, 2D radar, and stream-proof overlay. Confirm online status before checkout.',
-    h1: 'Warframe ESP & Wallhack — Lite Player Boxes & 2D Radar',
+      'Buy FC 27 Lite: pitch reads, player markers, UT objective hints, and stream-safe overlay. Confirm status online before you checkout.',
+    h1: 'Buy FC 27 Lite — Ultimate Team ESP & Pitch Overlays',
   },
-  '/products/warframe-hacks/pro/': {
-    title: 'Warframe Aimbot 2026 | Pro Soft Aim & Bone ESP',
+  '/products/fc27-cheats/pro/': {
+    title: 'FC 27 Pro Cheats 2026 | Finishing Assist PC',
     description:
-      'Warframe Pro: soft aim, no-recoil style profiles, weak-point tuning, and full Lite ESP. Check patch status before ranked-style queues.',
-    h1: 'Warframe Aimbot — Pro Soft Aim, ESP & Triggerbot',
+      'Buy FC 27 Pro: everything in Lite plus soft finishing, shot timing, and match overlays tuned for Rivals and FUT Champions.',
+    h1: 'Buy FC 27 Pro — Finishing Assist & Full Lite Stack',
   },
-  '/products/warframe-hacks/hwid-spoofer/': {
-    title: 'Warframe HWID Spoofer | EAC Hardware Ban Fix',
+  '/products/fc27-cheats/hwid-spoofer/': {
+    title: 'FC 27 HWID Spoofer | EA Anti-Cheat PC Fix',
     description:
-      'EAC flagged your PC? Warframe HWID spoofer with portal walkthrough for Windows 10/11—hardware bans only, not account-only locks.',
-    h1: 'Warframe HWID Spoofer — Fix Easy Anti-Cheat (EAC) Hardware Ban',
+      'Hardware ban on FC 27? Buy the HWID spoofer utility with portal steps for Windows 10/11—machine locks only, not account-only flags.',
+    h1: 'Buy FC 27 HWID Spoofer — Fix EA Anti-Cheat Hardware Bans',
   },
-  '/products/warframe-hacks/ugc/': {
-    title: 'Warframe Ban Appeal Tool | UGC Case Workspace',
+  '/products/fc27-cheats/ugc/': {
+    title: 'FC 27 Ban Appeal Tool | Case Templates',
     description:
-      'Organize Warframe ban appeals with templates, notes, and exports. Faster filing—outcomes still depend on DE and Easy Anti-Cheat review.',
-    h1: 'Warframe Ban Appeal Tool — UGC Templates & Case Tracking',
+      'Buy the ban appeal workspace for FC 27 cases—templates, exports, and notes. EA still decides outcomes; this speeds your filing.',
+    h1: 'Buy FC 27 Ban Appeal Tool — UGC Templates & Tracking',
   },
-  '/products/warframe-hacks/unlock-all/': {
-    title: 'Warframe Skin Changer | Local Weapon Preview',
+  '/products/fc27-cheats/unlock-all/': {
+    title: 'Buy FC 27 Kit Preview | Unlock All Utility',
     description:
-      'Preview Warframe skins and charms locally on your client. Squadmates still see real loadouts—cosmetic utility checkout from the hub.',
-    h1: 'Warframe Skin Changer — Camouflage & Unlock All Preview',
+      'Preview kits and stadium cosmetics on your client only. Opponents see real squads—checkout this utility separate from Lite and Pro.',
+    h1: 'Buy FC 27 Kit Preview — Local Unlock All Cosmetics',
   },
-  '/products/warframe-hacks/cloud-dma/': {
-    title: 'Warframe Cloud DMA | Off-PC ESP Path',
+  '/products/fc27-cheats/cloud-dma/': {
+    title: 'EA Sports FC 27 Cloud DMA | Off-PC ESP Path',
     description:
-      'Cloud DMA for Warframe sits outside Lite and Pro. Run the compatibility scan, then finish onboarding in the buyer portal on Windows.',
-    h1: 'Warframe DMA Cheats — Cloud ESP & Radar Setup',
+      'Cloud DMA for EA Sports FC 27 sits outside Lite and Pro. Run the compatibility scan, then finish onboarding in the buyer portal on Windows.',
+    h1: 'Buy FC 27 Cloud DMA — Remote Hardware Onboarding',
   },
-  '/products/warframe-hacks/utilities/': {
-    title: 'Warframe Utilities | HWID, Skins & DMA Hub',
+  '/products/fc27-cheats/utilities/': {
+    title: 'FC 27 Utilities | HWID, Appeals & Kits',
     description:
-      'HWID spoofer, ban appeals, skin preview, and Cloud DMA in one view. Pick the Warframe utility you need—not combat tiers.',
-    h1: 'Warframe Cheat Utilities — HWID Spoofer, Appeals & Skins',
+      'Shop FC 27 utilities—HWID spoofer, ban appeals, kit preview, Cloud DMA. Combat tiers checkout separately; compare needs here.',
+    h1: 'Buy FC 27 Utilities — HWID, Appeals, Kits & DMA',
   },
   '/blog/': {
-    title: 'Warframe Cheat Guides | Loader & ESP Help',
+    title: 'FC 27 Cheat Guides 2026 | Setup & Tier Picks',
     description:
-      'Loader setup, Lite vs Pro, EAC patch notes, aim tuning, and ban-risk guides for Warframe buyers—readable steps after checkout.',
-    h1: 'Warframe Cheat Guides — ESP, Aimbot & Loader Setup',
+      'FC 27 buyer guides: loader setup, Lite vs Pro, patch-day status, ban risk, and Rivals tuning—short reads before you checkout.',
+    h1: 'FC 27 Cheat Guides — Setup, Tiers & Ultimate Team Tips',
   },
   '/forum/': {
-    title: 'Warframe Cheats Forum | ESP & Aim Talk',
+    title: 'FC 27 Cheats Forum | Ultimate Team Talk',
     description:
-      'Community threads on Warframe ESP ranges, aim smoothing, tier picks, and loader errors after patches—not official DE support.',
-    h1: 'Warframe Cheats Forum — ESP, Aimbot & Tier Talk',
+      'Player threads on FC 27 overlays, finishing settings, tier picks, and loader fixes after EA title updates—not official EA support.',
+    h1: 'FC 27 Cheats Forum — Ultimate Team & Rivals Discussion',
   },
   '/reviews/': {
-    title: 'Warframe Cheat Reviews | Lite & Pro Ratings',
+    title: 'FC 27 Cheat Reviews | Buyer Ratings 2026',
     description:
-      'Buyer ratings for Warframe Lite, Pro, spoofer, appeals, and skins. See how others handle setup and patch days before you buy.',
-    h1: 'Warframe Hacks Reviews — Lite, Pro & Utility Ratings',
+      'Real ratings for FC 27 Lite, Pro, and utilities. See how buyers handle WL, Rivals, and patch days before you pay.',
+    h1: 'FC 27 Cheat Reviews — Lite, Pro & Utility Ratings',
   },
   '/faq/': {
-    title: 'Warframe Cheats FAQ | EAC, Loader & Lite vs Pro',
+    title: 'FC 27 Cheats FAQ | Buy Safe on PC',
     description:
-      'Ban risk, EAC, Lite vs Pro, HWID tools, and portal access—straight answers before you buy Warframe cheats on buywarframecheats.net.',
-    h1: 'Warframe Cheats FAQ — Easy Anti-Cheat (EAC), Loader & Lite vs Pro',
+      'Ban risk, EA anti-cheat, Lite vs Pro, HWID tools, and portal access—answers before you buy FC 27 cheats here.',
+    h1: 'FC 27 Cheats FAQ — Buying, Loader & EA Anti-Cheat',
   },
   '/terms/': {
-    title: 'Warframe Cheat Terms | License & Refunds',
+    title: 'EA Sports FC 27 Cheat Terms | License & Refunds',
     description:
-      'License, refunds, personal use, and ban-risk rules for Warframe purchases on buywarframecheats.net. Read before partner checkout.',
-    h1: 'Terms of Sale — Warframe Cheat Licenses',
+      'License, refunds, personal use, and ban-risk rules for EA Sports FC 27 purchases on buyfc27che-ts.org. Read before partner checkout.',
+    h1: 'Terms of Sale — EA Sports FC 27 Cheat Licenses',
   },
   '/about/': {
-    title: 'About buywarframecheats.net | Warframe Cheat Store',
+    title: 'About buyfc27che-ts.org | FC 27 Cheat Store',
     description:
-      'Who runs buywarframecheats.net, how we publish loader status after DE patches, and where buyers get ESP and aim setup help.',
-    h1: 'About buywarframecheats.net — Warframe Hacks & Live ESP Status',
+      'Who runs buyfc27che-ts.org, how we post FC 27 loader status after EA patches, and where buyers get setup help.',
+    h1: 'About buyfc27che-ts.org — FC 27 Store & Live Status',
   },
   '/brand/': {
-    title: 'Brand Kit | buywarframecheats.net Links & Logos',
+    title: 'Brand Kit | buyfc27che-ts.org Links & Logos',
     description:
-      'Logos, canonical URLs, and anchor-text rules for partners citing buywarframecheats.net Warframe cheats and status pages.',
-    h1: 'Brand Kit — Link to buywarframecheats.net',
+      'Logos, canonical URLs, and anchor-text rules for partners citing buyfc27che-ts.org FC 27 cheats and status pages.',
+    h1: 'Brand Kit — Link to buyfc27che-ts.org',
   },
   '/support/': {
-    title: 'Warframe Support | Loader & EAC Setup Help',
+    title: 'FC 27 Support | Loader & Checkout Help',
     description:
-      'Loader delivery, HWID help, and checkout tickets for Warframe buyers—include order ID, Windows build, and EAC error screenshots.',
-    h1: 'Warframe Hack Support — Loader & Easy Anti-Cheat (EAC) Help',
+      'Open a ticket with order ID and Windows build. Loader, HWID, and checkout help for FC 27 buyers after you pay.',
+    h1: 'FC 27 Support — Loader, Portal & Checkout Help',
   },
   '/status/': {
-    title: 'Warframe Cheat Status | Is ESP Online?',
+    title: 'FC 27 Cheat Status | Online Before You Buy',
     description:
-      'Is Warframe Lite, Pro, or utilities online after EAC or game patches? Check green status before Steel Path, Sorties, or checkout.',
-    h1: 'Warframe Cheat Status — Check ESP & Aimbot Online',
+      'Is FC 27 Lite, Pro, or utilities green after a title update? Check here before Ultimate Team, Rivals, or checkout.',
+    h1: 'FC 27 Cheat Status — Lite, Pro & Utilities Online',
   },
   '/privacy/': {
-    title: 'Privacy Policy | buywarframecheats.net',
+    title: 'Privacy Policy | buyfc27che-ts.org',
     description:
-      'How buywarframecheats.net uses cookies, analytics, support tickets, and checkout partner data—and what we never store here.',
-    h1: 'Privacy Policy — Data on buywarframecheats.net',
+      'How buyfc27che-ts.org uses cookies, analytics, support tickets, and checkout partner data—and what we never store here.',
+    h1: 'Privacy Policy — Data on buyfc27che-ts.org',
   },
   '/404/': {
-    title: 'Page Not Found | buywarframecheats.net',
+    title: 'Page Not Found | buyfc27che-ts.org',
     description:
-      'This URL moved or never existed. Return home for Warframe cheats, live ESP status, setup guides, or open a support ticket.',
-    h1: 'Page Not Found — Back to Warframe Hacks',
+      'This URL moved or never existed. Return home for FC 27 cheats, live ESP status, setup guides, or open a support ticket.',
+    h1: 'Page Not Found — Back to EA Sports FC 27 Hacks',
   },
-  '/go/warframe/': {
-    title: 'Checkout Warframe Cheats | Lite or Pro',
+  '/go/fc27/': {
+    title: 'Checkout FC 27 Cheats | Lite or Pro',
     description:
-      'Secure checkout for Warframe Lite and Pro. Payment unlocks the buyer portal, loader download, and setup guide on Windows.',
-    h1: 'Checkout — Warframe Lite & Pro Access',
+      'Secure checkout for FC 27 Lite and Pro. Payment unlocks the buyer portal, loader download, and setup guide on Windows.',
+    h1: 'Checkout — FC 27 Lite & Pro Access',
   },
   '/go/skin-changer/': {
-    title: 'Checkout Warframe Skin Preview Utility',
+    title: 'Checkout EA Sports FC 27 Skin Preview Utility',
     description:
-      'Pay for local Warframe skin preview tools. Cosmetics render on your client only—portal access opens after payment clears.',
-    h1: 'Checkout — Warframe Skin Changer & Local Preview',
+      'Pay for local EA Sports FC 27 skin preview tools. Cosmetics render on your client only—portal access opens after payment clears.',
+    h1: 'Checkout — EA Sports FC 27 Skin Changer & Local Preview',
   },
   '/go/hwid-spoofer/': {
-    title: 'Checkout Warframe HWID Spoofer',
+    title: 'Checkout EA Sports FC 27 HWID Spoofer',
     description:
-      'Buy the Warframe HWID spoofer when EAC flagged your machine. Portal steps after checkout—for hardware-level bans only.',
-    h1: 'Checkout — Warframe HWID Spoofer',
+      'Buy the EA Sports FC 27 HWID spoofer when EAC flagged your machine. Portal steps after checkout—for hardware-level bans only.',
+    h1: 'Checkout — EA Sports FC 27 HWID Spoofer',
   },
   '/go/ugc/': {
-    title: 'Checkout Warframe Ban Appeal Workspace',
+    title: 'Checkout EA Sports FC 27 Ban Appeal Workspace',
     description:
-      'Unlock ban appeal templates for Warframe cases. Payment opens the workspace—DE and EAC still decide the final outcome.',
-    h1: 'Checkout — Warframe Ban Appeal & Case Templates',
+      'Unlock ban appeal templates for EA Sports FC 27 cases. Payment opens the workspace—DE and EAC still decide the final outcome.',
+    h1: 'Checkout — EA Sports FC 27 Ban Appeal & Case Templates',
   },
   '/go/cloud-dma/': {
-    title: 'Checkout Warframe Cloud DMA Onboarding',
+    title: 'Checkout EA Sports FC 27 Cloud DMA Onboarding',
     description:
       'Cloud DMA checkout is separate from combat tiers. Complete partner payment, then start the scan in your buyer portal.',
-    h1: 'Checkout — Warframe Cloud DMA',
+    h1: 'Checkout — EA Sports FC 27 Cloud DMA',
   },
 };
 

@@ -1,12 +1,6 @@
 ---
 import Icon from './icons/Icon.astro';
-import {
-  EVERY_EDGE_CLOUD,
-  EVERY_EDGE_HEADER,
-  EVERY_EDGE_LOADER,
-  EVERY_EDGE_MODULES,
-} from '../data/everyEdgeEngineered';
-
+import { EVERY_EDGE_CARDS, EVERY_EDGE_HEADER } from '../data/everyEdgeEngineered';
 interface Props {
   class?: string;
 }
@@ -24,105 +18,90 @@ const { class: className } = Astro.props;
     <p class="every-edge__subtitle">{EVERY_EDGE_HEADER.subtitle}</p>
   </header>
 
-  <div class="every-edge__grid">
-    <article class="edge-card edge-card--hero">
-      <div class="edge-card__stage edge-card__stage--esp" aria-hidden="true">
-        <div class="edge-stage__top">
-          <span class="edge-stage__pill edge-stage__pill--dim"><span class="edge-dot" /> ESP on</span>
-          <span class="edge-stage__pill edge-stage__pill--accent">3 targets</span>
-        </div>
-        <div class="edge-esp-scene">
-          <div class="edge-esp-vanish" aria-hidden="true" />
-          <svg class="edge-esp-svg" viewBox="0 0 320 150" aria-hidden="true">
-            <g class="edge-esp-wire" opacity="0.35">
-              <line x1="0" y1="120" x2="320" y2="120" />
-              <line x1="40" y1="150" x2="160" y2="45" />
-              <line x1="120" y1="150" x2="200" y2="45" />
-              <line x1="200" y1="150" x2="240" y2="45" />
-              <line x1="280" y1="150" x2="260" y2="45" />
-            </g>
-            <g class="edge-esp-loot" transform="translate(42,72)">
-              <polygon points="0,12 12,0 24,12 12,24" fill="none" stroke="#facc15" stroke-width="1.5" />
-              <text x="12" y="-6" text-anchor="middle" class="edge-esp-svg-label edge-esp-svg-label--loot">Health orb</text>
-              <text x="12" y="38" text-anchor="middle" class="edge-esp-svg-label">20m</text>
-            </g>
-            <g class="edge-esp-enemy edge-esp-enemy--far" transform="translate(198,38)">
-              <rect x="0" y="0" width="34" height="52" fill="none" stroke="currentColor" stroke-width="1" rx="2" />
-            </g>
-            <g class="edge-esp-enemy edge-esp-enemy--main" transform="translate(132,28)">
-              <text x="22" y="-8" text-anchor="middle" class="edge-esp-svg-label edge-esp-svg-label--enemy">Grineer — 275 HP</text>
-              <rect x="0" y="0" width="44" height="68" fill="none" stroke="currentColor" stroke-width="1.5" rx="3" />
-              <g class="edge-esp-skeleton" stroke="currentColor" stroke-width="1.2" fill="none">
-                <circle cx="22" cy="12" r="5" />
-                <line x1="22" y1="17" x2="22" y2="38" />
-                <line x1="22" y1="24" x2="10" y2="34" />
-                <line x1="22" y1="24" x2="34" y2="34" />
-                <line x1="22" y1="38" x2="12" y2="58" />
-                <line x1="22" y1="38" x2="32" y2="58" />
-              </g>
-            </g>
-          </svg>
-        </div>
-      </div>
-      <div class="edge-card__body">
-        <h3 class="edge-card__title">
-          <Icon name="featureEsp" size={20} class="edge-card__title-icon" />
-          ESP that reads the whole map
-        </h3>
-        <p class="edge-card__desc">
-          Grineer, Corpus, and Infested overlays with boxes, bone ESP skeletons, line-of-sight checks, snaplines, and
-          facing indicators — tune distance so mods and resources do not drown the screen.
-        </p>
-      </div>
-    </article>
-
-    <article class="edge-card edge-card--hero">
-      <div class="edge-card__stage edge-card__stage--aim" aria-hidden="true">
-        <div class="edge-stage__top">
-          <span class="edge-stage__pill edge-stage__pill--dim">Aim — humanized</span>
-          <span class="edge-stage__pill edge-stage__pill--accent">Smooth 8.5</span>
-        </div>
-        <div class="edge-aim-scene">
-          <div class="edge-aim-radar" aria-hidden="true">
-            <span class="edge-aim-oval" />
-            <span class="edge-aim-sweep-ring" />
-            <span class="edge-aim-cross" />
-            <span class="edge-aim-blip" />
-          </div>
-          <div class="edge-aim-rcs" aria-hidden="true">
-            <span class="edge-aim-rcs-label">RCS</span>
-            <span class="edge-aim-rcs-track"><span class="edge-aim-rcs-thumb" /></span>
-            <span class="edge-aim-rcs-on">On</span>
-          </div>
-        </div>
-      </div>
-      <div class="edge-card__body">
-        <h3 class="edge-card__title">
-          <Icon name="featureScript" size={20} class="edge-card__title-icon" />
-          Aimbot that moves like a human
-        </h3>
-        <p class="edge-card__desc">
-          Smoothing that still looks like you playing, plus FOV, bone pick, no-recoil and no-spread style control, and
-          weak-point focus for bosses, liches, and Sentient units on Pro.
-        </p>
-      </div>
-    </article>
-
+  <div class="every-edge__grid every-edge__grid--ref">
     {
-      EVERY_EDGE_MODULES.map((mod) => (
-        <article class="edge-card edge-card--module">
-          <div class="edge-card__stage edge-card__stage--module" aria-hidden="true">
-            {mod.label === 'Radar' ? (
-              <div class="edge-radar-viz">
-                <div class="edge-radar-rings" />
-                <span class="edge-radar-sweep" />
-                <span class="edge-radar-dot edge-radar-dot--1" />
-                <span class="edge-radar-dot edge-radar-dot--2" />
-                <span class="edge-radar-dot edge-radar-dot--3" />
-                <span class="edge-radar-center" />
+      EVERY_EDGE_CARDS.map((card) => (
+        <article class="edge-card edge-card--ref">
+          <div class="edge-card__head">
+            <span class="edge-card__head-icon" aria-hidden="true">
+              <Icon name={card.icon} size={18} />
+            </span>
+            <p class="edge-module-meta">
+              <span>{card.num}</span> · {card.label}
+            </p>
+          </div>
+
+          <div class="edge-card__stage edge-card__stage--ref" aria-hidden="true">
+            {card.viz === 'combat' && (
+              <div class="edge-combat-viz">
+                <div class="edge-stage__top edge-stage__top--compact">
+                  <span class="edge-stage__pill edge-stage__pill--dim">Aim — humanized</span>
+                  <span class="edge-stage__pill edge-stage__pill--accent">Smooth 8.5</span>
+                </div>
+                <div class="edge-combat-scene">
+                  <svg class="edge-combat-curve" viewBox="0 0 200 56" aria-hidden="true">
+                    <path
+                      d="M8 44 C48 44, 72 12, 112 28 S168 40, 192 18"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                    />
+                    <circle cx="192" cy="18" r="4" fill="currentColor" />
+                  </svg>
+                  <span class="edge-combat-cross" />
+                  <div class="edge-aim-rcs">
+                    <span class="edge-aim-rcs-label">Timing</span>
+                    <span class="edge-aim-rcs-track"><span class="edge-aim-rcs-thumb" /></span>
+                    <span class="edge-aim-rcs-on">On</span>
+                  </div>
+                </div>
               </div>
-            ) : mod.label === 'Stealth' ? (
-              <div class="edge-stealth-viz">
+            )}
+
+            {card.viz === 'vision' && (
+              <div class="edge-esp-scene edge-esp-scene--ref">
+                <div class="edge-stage__top edge-stage__top--compact">
+                  <span class="edge-stage__pill edge-stage__pill--dim">
+                    <span class="edge-dot" /> ESP on
+                  </span>
+                  <span class="edge-stage__pill edge-stage__pill--accent">3 targets</span>
+                </div>
+                <svg class="edge-esp-svg" viewBox="0 0 320 150" aria-hidden="true">
+                  <g class="edge-esp-wire" opacity="0.35">
+                    <line x1="0" y1="120" x2="320" y2="120" />
+                    <line x1="40" y1="150" x2="160" y2="45" />
+                    <line x1="200" y1="150" x2="240" y2="45" />
+                  </g>
+                  <g class="edge-esp-enemy edge-esp-enemy--main" transform="translate(132,28)">
+                    <text x="22" y="-8" text-anchor="middle" class="edge-esp-svg-label edge-esp-svg-label--enemy">
+                      ST — 82 pace
+                    </text>
+                    <rect x="0" y="0" width="44" height="68" fill="none" stroke="currentColor" stroke-width="1.5" rx="3" />
+                    <g class="edge-esp-skeleton" stroke="currentColor" stroke-width="1.2" fill="none">
+                      <circle cx="22" cy="12" r="5" />
+                      <line x1="22" y1="17" x2="22" y2="38" />
+                      <line x1="22" y1="24" x2="10" y2="34" />
+                      <line x1="22" y1="24" x2="34" y2="34" />
+                      <line x1="22" y1="38" x2="12" y2="58" />
+                      <line x1="22" y1="38" x2="32" y2="58" />
+                    </g>
+                  </g>
+                </svg>
+              </div>
+            )}
+
+            {card.viz === 'intel' && (
+              <div class="edge-intel-viz">
+                <div class="edge-intel-floor" />
+                <span class="edge-intel-route">Flank route</span>
+                <span class="edge-intel-arrow" />
+                <span class="edge-intel-node edge-intel-node--a" />
+                <span class="edge-intel-node edge-intel-node--b" />
+              </div>
+            )}
+
+            {card.viz === 'stealth' && (
+              <div class="edge-stealth-viz edge-stealth-viz--ref">
                 <div class="edge-stealth-panel">
                   <p class="edge-stealth-cap">Your screen</p>
                   <div class="edge-stealth-feed edge-stealth-feed--you">
@@ -130,81 +109,76 @@ const { class: className } = Astro.props;
                   </div>
                 </div>
                 <div class="edge-stealth-panel">
-                  <p class="edge-stealth-cap">What viewers see</p>
+                  <p class="edge-stealth-cap">Stream capture</p>
                   <div class="edge-stealth-feed edge-stealth-feed--clean" />
                 </div>
               </div>
-            ) : (
+            )}
+
+            {card.viz === 'hwid' && (
               <div class="edge-hwid-viz">
                 <span class="edge-hwid-check">
                   <Icon name="check" size={28} />
                 </span>
                 <ul class="edge-hwid-list">
-                  <li><span>Disk</span><span class="edge-hwid-ok">Protected</span></li>
-                  <li><span>NIC</span><span class="edge-hwid-ok">Protected</span></li>
-                  <li><span>Board</span><span class="edge-hwid-ok">Protected</span></li>
+                  <li>
+                    <span>Disk</span>
+                    <span class="edge-hwid-ok">Protected</span>
+                  </li>
+                  <li>
+                    <span>NIC</span>
+                    <span class="edge-hwid-ok">Protected</span>
+                  </li>
+                  <li>
+                    <span>Board</span>
+                    <span class="edge-hwid-ok">Protected</span>
+                  </li>
+                </ul>
+              </div>
+            )}
+
+            {card.viz === 'qol' && (
+              <div class="edge-qol-viz">
+                <div class="edge-qol-sync">
+                  <span class="edge-qol-label">Cloud sync</span>
+                  <span class="edge-qol-badge">Synced</span>
+                </div>
+                <ul class="edge-qol-bars">
+                  <li>
+                    <span>rivals-farm.cfg</span>
+                    <span class="edge-qol-bar">
+                      <span style="width: 100%" />
+                    </span>
+                  </li>
+                  <li>
+                    <span>squad-battles.cfg</span>
+                    <span class="edge-qol-bar">
+                      <span style="width: 78%" />
+                    </span>
+                  </li>
+                  <li>
+                    <span>wl-conservative.cfg</span>
+                    <span class="edge-qol-bar">
+                      <span style="width: 92%" />
+                    </span>
+                  </li>
                 </ul>
               </div>
             )}
           </div>
-          <div class="edge-card__body edge-card__body--module">
-            <p class="edge-module-meta">
-              <span>{mod.num}</span> · {mod.label}
-            </p>
-            <h3 class="edge-card__title edge-card__title--sm">{mod.title}</h3>
-            <p class="edge-card__desc">{mod.desc}</p>
-            <div class="edge-card__pills">
-              {mod.pills.map((pill) => (
-                <span class="edge-pill">{pill}</span>
+
+          <div class="edge-card__body edge-card__body--ref">
+            <ul class="edge-feature-bullets">
+              {card.bullets.map((b) => (
+                <li>
+                  <p class="edge-feature-bullets__title">{b.title}</p>
+                  <p class="edge-feature-bullets__desc">{b.desc}</p>
+                </li>
               ))}
-            </div>
+            </ul>
           </div>
         </article>
       ))
     }
-
-    <article class="edge-card edge-card--wide edge-card--cloud">
-      <div class="edge-card__body edge-card__body--wide">
-        <h3 class="edge-card__title edge-card__title--sm">{EVERY_EDGE_CLOUD.title}</h3>
-        <p class="edge-card__desc">{EVERY_EDGE_CLOUD.desc}</p>
-        <div class="edge-card__pills">
-          {EVERY_EDGE_CLOUD.pills.map((pill) => (
-            <span class="edge-pill">{pill}</span>
-          ))}
-        </div>
-      </div>
-      <div class="edge-cloud-viz" aria-hidden="true">
-        <div class="edge-cloud-node edge-cloud-node--active" />
-        <div class="edge-cloud-line" />
-        <div class="edge-cloud-node" />
-        <div class="edge-cloud-node" />
-      </div>
-    </article>
-
-    <article class="edge-card edge-card--wide edge-card--loader">
-      <div class="edge-loader-head">
-        <span class="edge-loader-name">{EVERY_EDGE_LOADER.title}</span>
-        <span class="edge-loader-status">{EVERY_EDGE_LOADER.statusLabel}</span>
-      </div>
-      <div class="edge-loader-bar" aria-hidden="true">
-        <span class="edge-loader-bar-fill" style={`width: ${EVERY_EDGE_LOADER.progress}%`} />
-      </div>
-      <ul class="edge-loader-timeline" aria-hidden="true">
-        {EVERY_EDGE_LOADER.timeline.map((row) => (
-          <li>
-            <span>{row.label}</span>
-            <span>{row.value}</span>
-          </li>
-        ))}
-      </ul>
-      <ul class="edge-loader-configs">
-        {EVERY_EDGE_LOADER.configs.map((cfg) => (
-          <li>
-            <span class="edge-loader-cfg-name">{cfg.name}</span>
-            <span class="edge-loader-cfg-state">{cfg.state}</span>
-          </li>
-        ))}
-      </ul>
-    </article>
   </div>
 </section>

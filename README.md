@@ -1,10 +1,10 @@
-# buywarframecheats.net (Warframe PC tools)
+# buyfc27che-ts.org (EA Sports FC 27 PC tools)
 
-Static marketing site for **Warframe** on PC — built with [Astro](https://astro.build).
+Static marketing site for **EA Sports FC 27** on PC — built with [Astro](https://astro.build).
 
-**Canonical domain:** `https://buywarframecheats.net`
+**Canonical domain:** `https://buyfc27che-ts.org`
 
-Warframe-focused copy only on product pages and guides.
+EA Sports FC 27-focused copy only on product pages and guides.
 
 ## Develop
 

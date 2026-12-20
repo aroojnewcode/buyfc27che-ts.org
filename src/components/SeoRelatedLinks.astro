@@ -16,19 +16,19 @@ interface Props {
 }
 
 const defaultLinks: LinkItem[] = [
-  { href: ROUTES.products, label: 'Shop Warframe hack products' },
-  { href: '/blog/warframe-hacks-features/', label: 'Warframe cheats list (2026)' },
-  { href: '/blog/warframe-modes-guide/', label: 'Warframe modes glossary' },
-  { href: '/products/warframe-hacks/pro/', label: 'Buy Pro ESP & script' },
-  { href: '/products/warframe-hacks/utilities/', label: 'Compare utilities' },
+  { href: ROUTES.products, label: 'Shop FC 27 tool products' },
+  { href: '/blog/fc27-cheats-features/', label: 'FC 27 cheats list (2026)' },
+  { href: '/blog/fc27-modes-guide/', label: 'EA Sports FC 27 modes glossary' },
+  { href: '/products/fc27-cheats/pro/', label: 'Buy Pro ESP & script' },
+  { href: '/products/fc27-cheats/utilities/', label: 'Compare utilities' },
   { href: ROUTES.blog, label: 'Buy guides & setup tips' },
   { href: ROUTES.faq, label: 'Pre-purchase FAQ' },
   { href: ROUTES.reviews, label: 'Buyer reviews' },
 ];
 
-const { title = 'Shop Warframe hacks & guides', links = defaultLinks, class: className } =
+const { title = 'Shop FC 27 tools & guides', links = defaultLinks, class: className } =
   Astro.props;
-const checkout = checkoutPath('warframe');
+const checkout = checkoutPath('fc27');
 const checkoutAttrs = externalLinkProps(checkout);
 ---
 

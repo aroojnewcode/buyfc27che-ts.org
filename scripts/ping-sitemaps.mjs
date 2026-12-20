@@ -6,7 +6,7 @@ import { loadDotEnv } from './load-dotenv.mjs';
 
 loadDotEnv();
 
-const origin = (process.env.SITE_ORIGIN || 'https://buywarframecheats.net').replace(/\/$/, '');
+const origin = (process.env.SITE_ORIGIN || 'https://buyfc27che-ts.org').replace(/\/$/, '');
 const sitemap = `${origin}/sitemap-index.xml`;
 const encoded = encodeURIComponent(sitemap);
 

@@ -32,6 +32,20 @@
 }
 .forum-brand-logo--hero { width:auto; height:48px; max-width:min(200px, 70vw); object-fit:contain; border-radius:0; }
 .forum-brand-logo--sidebar { width:2.5rem; height:2.5rem; max-width:2.5rem; object-fit:contain; object-position:center; border-radius:0; }
+.forum-brand-logo--mark {
+  display:block;
+  width:4.5rem;
+  height:4.5rem;
+  max-width:4.5rem;
+  object-fit:contain;
+  object-position:center;
+}
+.forum-about__title--mark-only {
+  flex-direction:column;
+  align-items:flex-start;
+  gap:.5rem;
+  margin-top:0;
+}
 .forum-community-avatar--brand { overflow:hidden; padding:0; background:var(--card); }
 .forum-intro { margin:.85rem 0 0; max-width:46rem; }
 .forum-intro p { margin:0 0 .7rem; color:var(--muted-foreground); font-size:.86rem; line-height:1.65; }

@@ -11,13 +11,26 @@ export interface StatusModule {
 
 export const STATUS_LAST_REVIEWED = '2026-11-21';
 
+/** Worst module state drives the homepage hero pill (marketing table, not live telemetry). */
+export function aggregateStatusLevel(modules: StatusModule[] = STATUS_MODULES): StatusLevel {
+  if (modules.some((m) => m.status === 'maintenance')) return 'maintenance';
+  if (modules.some((m) => m.status === 'updating')) return 'updating';
+  return 'online';
+}
+
+export const HERO_STATUS_PILL: Record<StatusLevel, { label: string; detail: string }> = {
+  online: { label: 'Live status', detail: 'Build notes on /status' },
+  updating: { label: 'Patch day', detail: 'Some modules updating — see /status' },
+  maintenance: { label: 'Maintenance', detail: 'Loader paused — see /status' },
+};
+
 export const STATUS_MODULES: StatusModule[] = [
   {
     id: 'lite-esp',
-    name: 'Player ESP & radar',
+    name: 'Lite pitch reads & ESP',
     tiers: 'combat and utility listings',
     status: 'online',
-    note: 'Boxes, spawn timers, 2D radar, FOV helper',
+    note: 'Player markers, objective hints, pitch overlays',
   },
   {
     id: 'pro-script',
@@ -31,7 +44,7 @@ export const STATUS_MODULES: StatusModule[] = [
     name: 'HWID Spoofer utility',
     tiers: 'Standalone',
     status: 'online',
-    note: 'Hardware ID reset workflow after Easy Anti-Cheat (EAC) flags',
+    note: 'Hardware ID reset workflow after EA anti-cheat hardware flags',
   },
   {
     id: 'loader',

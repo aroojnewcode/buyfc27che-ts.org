@@ -5,12 +5,12 @@ loadDotEnv();
 const checks = [
   {
     id: 'canonical',
-    ok: process.env.SITE_ORIGIN === 'https://buywarframecheats.net',
+    ok: process.env.SITE_ORIGIN === 'https://buyfc27che-ts.org',
     detail: `SITE_ORIGIN=${process.env.SITE_ORIGIN ?? '(unset)'}`,
   },
   {
     id: 'sitemap-origin',
-    ok: process.env.SITEMAP_ORIGIN === 'https://buywarframecheats.net',
+    ok: process.env.SITEMAP_ORIGIN === 'https://buyfc27che-ts.org',
     detail: `SITEMAP_ORIGIN=${process.env.SITEMAP_ORIGIN ?? '(unset)'}`,
   },
   {
@@ -49,7 +49,7 @@ if (failed.length === 0) {
   for (const item of failed) {
     console.log(`  - ${item.detail}`);
   }
-  console.log('  Sitemap URL to submit after verification: https://buywarframecheats.net/sitemap-index.xml');
+  console.log('  Sitemap URL to submit after verification: https://buyfc27che-ts.org/sitemap-index.xml');
   if (strict) {
     console.error('SEO_STRICT=1: failing because integrations are not configured.');
     process.exit(1);

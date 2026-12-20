@@ -3,8 +3,8 @@ import { loadDotEnv } from './load-dotenv.mjs';
 
 loadDotEnv();
 
-/** Cloudflare Builds: bake canonical URLs for buywarframecheats.net (override with SITE_ORIGIN / SITEMAP_ORIGIN in CI if needed). */
-const productionOrigin = 'https://buywarframecheats.net';
+/** Cloudflare Builds: bake canonical URLs for buyfc27che-ts.org (override with SITE_ORIGIN / SITEMAP_ORIGIN in CI if needed). */
+const productionOrigin = 'https://buyfc27che-ts.org';
 process.env.SITE_ORIGIN ||= productionOrigin;
 process.env.SITEMAP_ORIGIN ||= productionOrigin;
 

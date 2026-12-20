@@ -1,4 +1,4 @@
-# Search Console workflow (buywarframecheats.net)
+# Search Console workflow (buyfc27che-ts.org)
 
 ## Prerequisites
 
@@ -12,9 +12,9 @@ Redeploy after setting verification tags so they appear in `<head>`.
 
 ## Google Search Console
 
-1. Add the **domain** property `buywarframecheats.net` in [Google Search Console](https://search.google.com/search-console).
-2. Under **Sitemaps**, submit: `https://buywarframecheats.net/sitemap-index.xml`
-3. Inspect key URLs: home, `/products/warframe-hacks/`, `/products/warframe-hacks/lite/`, `/status/`.
+1. Add the **domain** property `buyfc27che-ts.org` in [Google Search Console](https://search.google.com/search-console).
+2. Under **Sitemaps**, submit: `https://buyfc27che-ts.org/sitemap-index.xml`
+3. Inspect key URLs: home, `/products/fc27-cheats/`, `/products/fc27-cheats/lite/`, `/status/`.
 
 ## Bing Webmaster Tools
 
@@ -25,12 +25,12 @@ Redeploy after setting verification tags so they appear in `<head>`.
 
 | Intent | URL |
 |--------|-----|
-| Brand + head terms | `https://buywarframecheats.net/` |
-| Product hub | `https://buywarframecheats.net/products/warframe-hacks/` |
-| Lite ESP | `https://buywarframecheats.net/products/warframe-hacks/lite/` |
-| Pro aimbot | `https://buywarframecheats.net/products/warframe-hacks/pro/` |
-| Live status | `https://buywarframecheats.net/status/` |
-| Buying guide | `https://buywarframecheats.net/blog/buy-guide/` |
+| Brand + head terms | `https://buyfc27che-ts.org/` |
+| Product hub | `https://buyfc27che-ts.org/products/fc27-cheats/` |
+| Lite ESP | `https://buyfc27che-ts.org/products/fc27-cheats/lite/` |
+| Pro aimbot | `https://buyfc27che-ts.org/products/fc27-cheats/pro/` |
+| Live status | `https://buyfc27che-ts.org/status/` |
+| Buying guide | `https://buyfc27che-ts.org/blog/buy-guide/` |
 
 ## Post-deploy
 

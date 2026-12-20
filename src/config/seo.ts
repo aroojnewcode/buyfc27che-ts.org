@@ -27,7 +27,7 @@ export const GA_MEASUREMENT_ID =
   normalizeGaId(SITE_GA_MEASUREMENT_ID) ??
   undefined;
 
-/** @example @buywarframecheats */
+/** @example @buyfc27cheats */
 export const TWITTER_SITE = import.meta.env.PUBLIC_TWITTER_SITE as string | undefined;
 
 export const TWITTER_CREATOR = import.meta.env.PUBLIC_TWITTER_CREATOR as string | undefined;

@@ -8,21 +8,21 @@ export const humanSeoSectionsBySlug: Record<string, BlogBlock[]> = {
     { type: 'h2', text: 'What people actually mean by “cheat codes”' },
     {
       type: 'p',
-      text: 'Search mixes up Simulacrum tricks, expired promos, and paid PC loaders. Nothing from a local debug session carries into live matchmaking. For real matches you need the portal loader and a tier with ESP. Check [products](/products/warframe-hacks/) and [status](/status/) first.',
+      text: 'Search mixes up Squad Battles tricks, expired promos, and paid PC loaders. Nothing from a local debug session carries into live matchmaking. For real matches you need the portal loader and a tier with ESP. Check [products](/products/fc27-cheats/) and [status](/status/) first.',
     },
   ],
   'client-tips': [
     { type: 'h2', text: 'Practice vs live servers' },
     {
       type: 'p',
-      text: 'The Simulacrum only checks whether your crosshair moves. It does not teach sound cues or extract timing. If you die to players you never saw, Lite is the usual fix. If you lose fair fights, look at Pro. Test one quiet live match before you grind dailies.',
+      text: 'The Squad Battles only checks whether your crosshair moves. It does not teach sound cues or extract timing. If you die to players you never saw, Lite is the usual fix. If you lose fair fights, look at Pro. Test one quiet live match before you grind dailies.',
     },
   ],
   'use-codes': [
     { type: 'h2', text: 'After checkout, do this once' },
     {
       type: 'p',
-      text: 'Log into the portal, grab the newest loader, load a conservative preset, test offline or in the range, then check the green [status banner](/status/). Turn off RGB apps and extra capture tools on the first launch. Add one module back at a time if Easy Anti-Cheat (EAC) acts up.',
+      text: 'Log into the portal, grab the newest loader, load a conservative preset, test offline or in the range, then check the green [status banner](/status/). Turn off RGB apps and extra capture tools on the first launch. Add one module back at a time if EA anti-cheat acts up.',
     },
   ],
   features: [
@@ -77,7 +77,7 @@ export const humanSeoSectionsBySlug: Record<string, BlogBlock[]> = {
     },
   ],
   'security-patch': [
-    { type: 'h2', text: 'Easy Anti-Cheat (EAC) updates and “undetected” ads' },
+    { type: 'h2', text: 'EA anti-cheat updates and “undetected” ads' },
     {
       type: 'p',
       text: 'Patch week sends everyone hunting anticheat news and “undetected” claims. We only post status. If a build is yellow, wait. Undetected is marketing, not a warranty.',
@@ -85,21 +85,21 @@ export const humanSeoSectionsBySlug: Record<string, BlogBlock[]> = {
     { type: 'h2', text: 'Patch day routine' },
     {
       type: 'p',
-      text: 'Warframe or Easy Anti-Cheat (EAC) update? Assume yesterday’s build is dead. Hit [status](/status/), wait for green, download fresh, test offline, then enter a match. Skipping that is how support tickets start.',
+      text: 'EA Sports FC 27 or EA anti-cheat update? Assume yesterday’s build is dead. Hit [status](/status/), wait for green, download fresh, test offline, then enter a match. Skipping that is how support tickets start.',
     },
   ],
   hwid: [
     { type: 'h2', text: 'Hardware ban vs account ban' },
     {
       type: 'p',
-      text: 'New account works on laptop but not desktop? That smells like a hardware flag. Follow the spoofer checklist step by step. Pair with [ban appeals](/products/warframe-hacks/ugc/) if you are filing evidence too.',
+      text: 'New account works on laptop but not desktop? That smells like a hardware flag. Follow the spoofer checklist step by step. Pair with [ban appeals](/products/fc27-cheats/ugc/) if you are filing evidence too.',
     },
   ],
   'buy-guide': [
     { type: 'h2', text: 'Buy without sketchy links' },
     {
       type: 'p',
-      text: 'One site, [reviews](/reviews/) if you want, Lite vs Pro on the [hub](/products/warframe-hacks/), pay through checkout, download only from the portal. Real shops post status when patches drop.',
+      text: 'One site, [reviews](/reviews/) if you want, Lite vs Pro on the [hub](/products/fc27-cheats/), pay through checkout, download only from the portal. Real shops post status when patches drop.',
     },
   ],
   bones: [
@@ -110,10 +110,10 @@ export const humanSeoSectionsBySlug: Record<string, BlogBlock[]> = {
     },
   ],
   'security-error': [
-    { type: 'h2', text: 'Easy Anti-Cheat (EAC) errors are not always bans' },
+    { type: 'h2', text: 'EA anti-cheat errors are not always bans' },
     {
       type: 'p',
-      text: '“Failed to initialize” is often a busted install or antivirus blocking stuff. Fix Easy Anti-Cheat (EAC) and Warframe first. Save HWID tools for when every login fails on the same PC.',
+      text: '“Failed to initialize” is often a busted install or antivirus blocking stuff. Fix EA anti-cheat and EA Sports FC 27 first. Save HWID tools for when every login fails on the same PC.',
     },
   ],
   external: [
@@ -130,11 +130,11 @@ export const humanSeoSectionsBySlug: Record<string, BlogBlock[]> = {
       text: 'Record 30 seconds in OBS, watch it back, fix capture if boxes show. Stream-proof helps but you still check. Dual PC setups behave different from single PC.',
     },
   ],
-  'warframe-esp-explained': [
+  'fc27-match-reads': [
     { type: 'h2', text: 'Map hack, box ESP, and health bars' },
     {
       type: 'p',
-      text: 'Map hack here means Lite player ESP plus 2D radar. Boxes and skeletons cover angles; health bars tell you when to swing. Loot tags tie to the [gadget ESP guide](/blog/warframe-loot-esp/).',
+      text: 'Map hack here means Lite player ESP plus 2D radar. Boxes and skeletons cover angles; health bars tell you when to swing. Loot tags tie to the [gadget ESP guide](/blog/fc27-rewards-overlay/).',
     },
     { type: 'h2', text: 'Player ESP in plain words' },
     {
@@ -151,37 +151,37 @@ export const humanSeoSectionsBySlug: Record<string, BlogBlock[]> = {
       text: 'Lots of people google “radar hack” and mean the 2D top-down map on Lite. Cap range so crowded mid-mission halls do not look like a light show, then tweak from there.',
     },
   ],
-  'warframe-loot-esp': [
+  'fc27-rewards-overlay': [
     { type: 'h2', text: 'Gadget ESP on cameras and traps' },
     {
       type: 'p',
-      text: 'Gadget ESP tags drones, resource caches and pickups, and similar utility—the stuff that speeds up farms in Warframe. Lite uses the same filter list as the product page.',
+      text: 'Gadget ESP tags drones, resource caches and pickups, and similar utility—the stuff that speeds up farms in EA Sports FC 27. Lite uses the same filter list as the product page.',
     },
     { type: 'h2', text: 'Filters that actually help' },
     {
       type: 'p',
-      text: 'Keep the Warframes you run and the gadgets you roam against. Mute the rest. Plant and defuser timing matters more than marking every icon on screen.',
+      text: 'Keep the formations you run and the traits you care about. Mute the rest. Kick-off and set-piece timing matters more than marking every icon on screen.',
     },
   ],
-  'warframe-modes-guide': [
+  'fc27-modes-guide': [
     { type: 'h2', text: 'Different modes, different presets' },
     {
       type: 'p',
-      text: 'Steel Path / Sorties want tighter boxes; void fissures can run a lighter overlay. Copy your main preset and trim junk before you swap modes.',
+      text: 'Ultimate Team and Rivals want tighter boxes; Squad Battles and friendlies can run a lighter overlay. Copy your main preset and trim junk before you swap modes.',
     },
   ],
   'ban-risk-official': [
     { type: 'h2', text: 'Straight talk on bans' },
     {
       type: 'p',
-      text: 'Easy Anti-Cheat (EAC), reports, and manual review all happen. Nobody can promise safety. Low settings, fresh builds, and staying off when status is red is the boring stuff that actually helps.',
+      text: 'EA anti-cheat, reports, and manual review all happen. Nobody can promise safety. Low settings, fresh builds, and staying off when status is red is the boring stuff that actually helps.',
     },
   ],
-  'compare-warframe-hacks': [
+  'compare-fc27-cheats': [
     { type: 'h2', text: 'Prices you can verify' },
     {
       type: 'p',
-      text: '“Best Warframe cheats 2026” should mean modules you can verify on our hub, not a random YouTube tier list. Prices show on product cards before checkout.',
+      text: '“Best FC 27 cheats 2026” should mean modules you can verify on our hub, not a random YouTube tier list. Prices show on product cards before checkout.',
     },
     { type: 'h2', text: 'How to compare shops' },
     {
@@ -205,7 +205,7 @@ export const humanSeoSectionsBySlug: Record<string, BlogBlock[]> = {
       text: 'Huge FOV and zero smoothing look wrong on death screens and clips. Write down your hotkeys so you do not toggle the wrong thing mid-fight. The range beats guessing.',
     },
   ],
-  'warframe-hacks-features': [
+  'fc27-cheats-features': [
     { type: 'h2', text: 'Cheat list at a glance' },
     {
       type: 'p',

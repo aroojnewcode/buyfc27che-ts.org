@@ -19,8 +19,8 @@ function escapeCsv(value) {
 function primaryKeywords(title, h1) {
   const combined = `${title} ${h1}`.toLowerCase();
   const terms = [
-    'warframe cheats',
-    'warframe hacks',
+    'EA Sports FC 27 cheats',
+    'EA Sports FC 27 hacks',
     'esp',
     'aimbot',
     'wallhack',

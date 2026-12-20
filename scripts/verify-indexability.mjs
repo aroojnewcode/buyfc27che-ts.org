@@ -12,7 +12,7 @@ const sitemapIndex = path.join(dist, 'sitemap-index.xml');
 
 const NOINDEX_OK = new Set([
   '404.html',
-  'go/warframe/index.html',
+  'go/fc27/index.html',
   'go/skin-changer/index.html',
   'go/hwid-spoofer/index.html',
   'go/ugc/index.html',
@@ -80,7 +80,7 @@ for (const file of htmlFiles) {
     failures.push(`missing index,follow robots meta: ${rel}`);
     continue;
   }
-  if (!/<link rel="canonical" href="https:\/\/buywarframecheats\.net\//i.test(html)) {
+  if (!/<link rel="canonical" href="https:\/\/buyfc27cheats\.net\//i.test(html)) {
     failures.push(`canonical not https apex: ${rel}`);
   }
   indexable += 1;

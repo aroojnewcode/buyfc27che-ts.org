@@ -1,143 +1,143 @@
 import type { PageSeoEntry } from './pageSeoTypes';
 
-/** Per-article SEO. Titles ~50–60 chars; descriptions ≤150 chars. H1: white line — purple line (em dash split). */
+/** Per-article SEO. Titles ~50–60 chars; descriptions ≤150 chars. H1: no “radar”. */
 export const BLOG_PAGE_SEO: Record<string, PageSeoEntry> = {
   '/blog/cheat-codes/': {
-    title: 'Warframe Cheat Codes vs Loader | Live Queues',
+    title: 'FC 27 Cheat Codes vs Loader | What Works Online',
     description:
-      'Custom game codes are not ranked wallhacks. What Warframe ESP loaders actually run in matchmaking and when Lite is enough on PC.',
-    h1: 'Warframe cheat codes — What works in live matchmaking',
+      'Offline tricks are not Ultimate Team cheats. What FC 27 loaders actually run in Rivals and how Lite fits before you buy.',
+    h1: 'FC 27 Cheat Codes — What Works in Live Matchmaking',
   },
   '/blog/client-tips/': {
-    title: 'Warframe Simulacrum to Ranked | Practice Guide',
+    title: 'FC 27 Squad Battles to Rivals | Practice Guide',
     description:
-      'Move from Simulacrum to live Warframe with ESP and aim help. What changes on real servers and which tier fits how you play.',
-    h1: 'Warframe practice range — Live matches & ESP picks',
+      'Move from Squad Battles to live FC 27 with overlays and Pro finishing. Which tier matches how you play WL and Rivals.',
+    h1: 'FC 27 Practice to Live — Squad Battles & Tier Picks',
   },
   '/blog/use-codes/': {
-    title: 'Warframe Loader Setup | After Checkout',
+    title: 'FC 27 Loader Setup | After You Checkout',
     description:
-      'Download the portal loader, import presets, test in the Simulacrum, then enter a match. Step-by-step Warframe hack setup after you pay.',
-    h1: 'Warframe loader setup — First launch after checkout',
+      'Portal login, loader download, presets, and a safe first match test. Step-by-step FC 27 setup right after payment.',
+    h1: 'FC 27 Loader Setup — First Launch After Checkout',
   },
   '/blog/features/': {
-    title: 'Warframe Cheat Features | Lite & Pro Module List',
+    title: 'FC 27 Cheat Features | Lite & Pro List',
     description:
-      'Map ESP, radar, soft aim, and utilities to Warframe Lite, Pro, and standalone tools. Know what each checkout tier unlocks on PC.',
-    h1: 'Warframe Cheat Features — Lite ESP & Pro Aimbot List',
+      'Map every FC 27 module to Lite, Pro, or utilities. Know what you are buying before partner checkout on PC.',
+    h1: 'FC 27 Cheat Features — Lite ESP & Pro Finishing List',
   },
   '/blog/console-cmds/': {
-    title: 'Warframe Debug vs Live Wallhack | PC Guide',
+    title: 'FC 27 Debug vs Live Tools | PC Guide',
     description:
-      'Practice Range tweaks are not Steel Path runs wallhacks. Compare scope, Easy Anti-Cheat (EAC) risk, and loader paths for Warframe on Windows.',
-    h1: 'Warframe console commands — Not the same as live ESP',
+      'Practice mode tweaks are not Division Rivals overlays. Scope, EA anti-cheat risk, and when to buy a real loader.',
+    h1: 'FC 27 Debug Commands — Not the Same as Live ESP',
   },
   '/blog/lite-vs-pro/': {
-    title: 'Warframe Lite vs Pro | Which Cheat to Buy',
+    title: 'FC 27 Lite vs Pro | Which to Buy 2026',
     description:
-      'Lite is ESP and radar only. Pro adds soft aim and triggerbot. Side-by-side Warframe modules and honest queue fit before checkout.',
-    h1: 'Warframe Lite vs Pro — Which Cheat Tier to Buy',
+      'Lite is awareness on the pitch; Pro adds finishing help. Honest FC 27 tier comparison before you checkout.',
+    h1: 'FC 27 Lite vs Pro — Which Cheat Tier to Buy',
   },
   '/blog/script/': {
-    title: 'Warframe Soft Aim Settings | Pro Triggerbot Guide',
+    title: 'FC 27 Soft Aim Settings | Pro Finishing Guide',
     description:
-      'Tune smoothing, FOV, and triggerbot on Warframe Pro. Skip rage presets and set aim that still looks natural in live missions.',
-    h1: 'Warframe soft aim — Natural-looking aim settings',
+      'Tune smoothing and timing on FC 27 Pro so Rivals goals look natural—not rage presets that get reported.',
+    h1: 'FC 27 Soft Aim — Natural Finishing Settings',
   },
   '/blog/fov/': {
-    title: 'Warframe FOV Hack | Wider View + ESP',
+    title: 'FC 27 Camera FOV | Wider View + ESP',
     description:
-      'Widen FOV on Warframe Lite or Pro without breaking aim feel. Pair with ESP in open fights. Extreme values look obvious on replay.',
-    h1: 'Warframe FOV hack — Wider view with your ESP',
+      'Widen camera FOV on Lite or Pro without breaking your shot feel. Sensible values for Ultimate Team and Rivals.',
+    h1: 'FC 27 FOV Settings — Wider View With Your Overlay',
   },
   '/blog/skins/': {
-    title: 'Warframe Skin Changer Guide | Local Preview',
+    title: 'FC 27 Kit Preview Guide | Utility Setup',
     description:
-      'Local weapon skin and buddy preview on your client. Teammates keep real inventories. Cosmetic utility checkout apart from combat tiers.',
-    h1: 'Warframe skin changer — Local preview & Unlock All',
+      'Preview kits and stadiums on your client only. Buy the cosmetic utility apart from combat tiers when you are ready.',
+    h1: 'FC 27 Kit Preview — Local Unlock All Cosmetics',
   },
   '/blog/security-patch/': {
-    title: 'Warframe Patch Day | Easy Anti-Cheat (EAC) Loader Status',
+    title: 'FC 27 Patch Day | Loader Status Guide',
     description:
-      'After Warframe or Easy Anti-Cheat (EAC) updates: check status, pull a fresh loader, and skip undetected ads until the build note is green.',
-    h1: 'Warframe update day — Easy Anti-Cheat (EAC) & loader status',
+      'After EA FC title updates: check status, pull a fresh loader, and skip queue until the site shows green.',
+    h1: 'FC 27 Patch Day — EA Anti-Cheat & Loader Status',
   },
   '/blog/hwid/': {
-    title: 'Warframe HWID Spoofer | After Easy Anti-Cheat (EAC) Ban',
+    title: 'FC 27 HWID Spoofer | After Hardware Ban',
     description:
-      'New account dies on one PC only? Hardware may be flagged. Spoof steps, restore points, and when ban appeals beat another purchase.',
-    h1: 'Warframe HWID spoofer — After a hardware ban',
+      'New account fails on one PC? Hardware may be flagged. When to buy the FC 27 HWID utility vs a ban appeal.',
+    h1: 'FC 27 HWID Spoofer — After a Hardware Ban',
   },
   '/blog/buy-guide/': {
-    title: 'How to Buy Warframe cheats | 2026 Checkout',
+    title: 'How to Buy FC 27 Cheats | 2026 Checkout',
     description:
-      'Pick Lite or Pro, pay on partner checkout, open the buyer portal for loader and configs. Status checks and pricing tips included.',
-    h1: 'How to Buy Warframe Hacks — Prices, Tiers & Checkout',
+      'Pick Lite or Pro, pay on partner checkout, open the portal for loader and configs. Status and pricing in one guide.',
+    h1: 'How to Buy FC 27 Cheats — Prices, Tiers & Checkout',
   },
   '/blog/bones/': {
-    title: 'Warframe Aimbot Bones | Head vs Body Picks',
+    title: 'FC 27 Finishing Priority | Near vs Far Post',
     description:
-      'Head vs body priority and gun profiles on Warframe Pro. Example settings for live missions without looking robotic on kill replay.',
-    h1: 'Warframe aimbot bones — Head vs thorax profiles',
+      'Near-post vs far-post profiles on FC 27 Pro. Example settings for WL without robotic finishes on replay.',
+    h1: 'FC 27 Finishing Priority — Near Post vs Far Post',
   },
   '/blog/security-error/': {
-    title: 'Easy Anti-Cheat (EAC) Failed to Init | Warframe Fix Guide',
+    title: 'EA Anti-Cheat Failed | FC 27 Fix Guide',
     description:
-      'Easy Anti-Cheat (EAC) startup errors are often broken installs, not instant bans. Repair steps before you buy HWID tools or appeal help.',
-    h1: 'Easy Anti-Cheat (EAC) init errors — Fix before you relaunch',
+      'Startup errors are often broken installs, not instant bans. Repair steps before you buy HWID or appeal tools.',
+    h1: 'EA Anti-Cheat Errors — Fix Before You Relaunch FC 27',
   },
   '/blog/external/': {
-    title: 'External vs Internal Warframe cheats',
+    title: 'External FC 27 Cheats | How Loaders Work',
     description:
-      'Why we use an external Warframe loader, how overlays attach, and how portal updates differ from injected internal DLLs.',
-    h1: 'External Warframe cheats — How the loader stays separate',
+      'Why we ship an external FC 27 loader, how overlays attach, and how portal updates differ from injected DLLs.',
+    h1: 'External FC 27 Cheats — How the Loader Stays Separate',
   },
   '/blog/stream-proof/': {
-    title: 'Stream-Proof Warframe ESP | OBS Capture Test',
+    title: 'Stream-Proof FC 27 ESP | OBS Test',
     description:
-      'Streamproof Warframe ESP for OBS, GeForce Experience, and Medal—test capture before you go live. Record-and-review steps for Lite and Pro on Windows.',
-    h1: 'Stream-proof Warframe ESP — Test before you go live',
+      'Hide FC 27 overlays from OBS and Medal before you stream. Quick record-and-review test for Lite and Pro.',
+    h1: 'Stream-Proof FC 27 ESP — Test Before You Go Live',
   },
-  '/blog/warframe-esp-explained/': {
-    title: 'Warframe Map Hack | ESP Boxes & Radar',
+  '/blog/fc27-match-reads/': {
+    title: 'FC 27 ESP Guide | Pitch Reads & Overlays',
     description:
-      'Warframe ESP plus 2D radar: player boxes, health, distance caps, and gadget tags. Lite tuning tips before your first Steel Path runs.',
-    h1: 'Warframe ESP & Wallhack — Player Boxes & 2D Radar',
+      'Player markers, spacing, and stamina cues for Ultimate Team. Lite tuning before your first Division Rivals run.',
+    h1: 'FC 27 ESP Guide — Pitch Reads & Player Overlays',
   },
-  '/blog/warframe-loot-esp/': {
-    title: 'Warframe Gadget ESP | Mines, Drones & Objectives',
+  '/blog/fc27-rewards-overlay/': {
+    title: 'FC 27 Rewards Overlay | UT Objectives',
     description:
-      'Gadget ESP for cameras, mines, drones, and mission objective markers on Warframe. Filter what Lite shows so overlays stay readable in co-op.',
-    h1: 'Warframe Gadget ESP — Mines, Drones & Objectives',
+      'Track SBC steps, duplicates, and weekly objectives on screen. Filter what Lite shows so WL sessions stay clean.',
+    h1: 'FC 27 Rewards Overlay — SBCs & Ultimate Team Objectives',
   },
-  '/blog/warframe-modes-guide/': {
-    title: 'Warframe Modes Guide | Steel Path & Public Squads',
+  '/blog/fc27-modes-guide/': {
+    title: 'FC 27 Modes Guide | UT, Rivals & Champions',
     description:
-      'How co-op missions, offline, and the Simulacrum map to Warframe hack modules. Search terms vs product labels on buywarframecheats.net.',
-    h1: 'Warframe mission modes — Steel Path, fissures & Simulacrum',
+      'How Ultimate Team, Rivals, Squad Battles, and friendlies map to FC 27 Lite and Pro modules before you buy.',
+    h1: 'FC 27 Game Modes — Ultimate Team, Rivals & Squad Battles',
   },
   '/blog/ban-risk-official/': {
-    title: 'Warframe Ban Risk | Easy Anti-Cheat (EAC) & Reports',
+    title: 'FC 27 Ban Risk | EA Anti-Cheat Online',
     description:
-      'Easy Anti-Cheat (EAC), player reports, and patch-day risk in official Warframe matchmaking. What buyers should expect, no undetected promises.',
-    h1: 'Warframe ban risk — Easy Anti-Cheat (EAC) on official servers',
+      'EA anti-cheat, reports, and patch-day risk in official FC 27 matchmaking. What to expect before you checkout.',
+    h1: 'FC 27 Ban Risk — EA Anti-Cheat on Official Servers',
   },
-  '/blog/compare-warframe-hacks/': {
-    title: 'Best Warframe cheats 2026 | Compare Prices',
+  '/blog/compare-fc27-cheats/': {
+    title: 'Best FC 27 Cheats 2026 | Compare Prices',
     description:
-      'Best Warframe cheats 2026: Lite vs Pro modules, real hub prices, status workflow, and support paths before you checkout on PC.',
-    h1: 'Best Warframe hacks 2026 — Compare Lite, Pro & prices',
+      'Compare FC 27 Lite vs Pro, hub pricing, status workflow, and support—then checkout when you are ready on PC.',
+    h1: 'Best FC 27 Cheats 2026 — Compare Lite, Pro & Prices',
   },
   '/blog/script-limits/': {
-    title: 'Warframe Aimbot Limits | FOV & Smoothing',
+    title: 'FC 27 Aimbot Limits | FOV & Smoothing',
     description:
-      'FOV circles, smoothing caps, and hotkeys on Warframe Pro. Why rage aim burns accounts and how to test safely in Simulacrum.',
-    h1: 'Warframe aimbot limits — FOV, smoothing & reports',
+      'FOV caps and smoothing on FC 27 Pro. Why max settings burn accounts and how to test in Squad Battles first.',
+    h1: 'FC 27 Finishing Limits — FOV, Smoothing & Reports',
   },
-  '/blog/warframe-hacks-features/': {
-    title: 'Warframe Cheats List 2026 | All Modules',
+  '/blog/fc27-cheats-features/': {
+    title: 'FC 27 Cheats List 2026 | All Modules',
     description:
-      'Full Warframe cheats list: Lite vs Pro ESP, aimbot stacks, pricing, status workflow, and links to ban risk and loader setup.',
-    h1: 'Warframe cheats list — Every Lite & Pro module',
+      'Full FC 27 cheats list: Lite vs Pro stacks, pricing, status workflow, and links to setup and ban-risk guides.',
+    h1: 'FC 27 Cheats List — Every Lite & Pro Module',
   },
 };

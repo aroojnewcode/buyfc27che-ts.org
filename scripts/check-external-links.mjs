@@ -26,7 +26,7 @@ async function checkUrl(url, chain = []) {
       method: 'GET',
       redirect: 'manual',
       signal: controller.signal,
-      headers: { 'User-Agent': 'buywarframecheats-seo-link-check/1.0' },
+      headers: { 'User-Agent': 'buyfc27cheats-seo-link-check/1.0' },
     });
     clearTimeout(timer);
 

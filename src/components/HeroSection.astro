@@ -1,6 +1,12 @@
 ---
 import { t } from '../i18n';
-import { HOME_HERO_H1 } from '../config/homeCopy';
+import { HOME_HERO_H1, HOME_HERO_SUBTITLE } from '../config/homeCopy';
+import {
+  aggregateStatusLevel,
+  HERO_STATUS_PILL,
+  STATUS_MODULES,
+  type StatusLevel,
+} from '../data/statusModules';
 import { compatibilityIcons, heroStatIcons, heroStatusPills } from '../data/sectionIcons';
 import ImageSlider from './ImageSlider.astro';
 import { HERO_CAROUSEL_SLIDES } from '../config/media';
@@ -17,6 +23,14 @@ const { heroTitle } = Astro.props;
 
 const h = t.hero;
 const heroHeading = heroTitle ?? HOME_HERO_H1;
+
+const heroStatusLevel: StatusLevel = aggregateStatusLevel(STATUS_MODULES);
+const heroStatusCopy = HERO_STATUS_PILL[heroStatusLevel];
+const heroStatusClass: Record<StatusLevel, string> = {
+  online: 'hero-live-status-pill--online',
+  updating: 'hero-live-status-pill--updating',
+  maintenance: 'hero-live-status-pill--maintenance',
+};
 
 const heroMetrics = h.metrics.map((m, i) => ({ metric: m, icon: heroStatIcons[i] ?? 'check' }));
 
@@ -43,11 +57,17 @@ const heroMarqueePills = [
     <div class="hero-layout grid min-w-0 items-center gap-10 lg:grid-cols-2 lg:gap-16 xl:gap-20">
       <div class="hero-layout__copy w-full min-w-0 max-w-full space-y-6 text-left sm:max-w-xl md:space-y-7 lg:max-w-none lg:pr-4 xl:pr-8">
         <div class="hero-headstack">
-          {h.eyebrow ? (
-            <p class="hero-eyebrow-badge" data-hero-eyebrow>
-              {h.eyebrow}
-            </p>
-          ) : null}
+          <a
+            href="/status/"
+            class:list={['hero-live-status-pill', heroStatusClass[heroStatusLevel]]}
+            data-hero-live-status
+          >
+            <span class="hero-live-status-pill__dot" aria-hidden="true" />
+            <span class="hero-live-status-pill__text">
+              <span class="hero-live-status-pill__label">{heroStatusCopy.label}</span>
+              <span class="hero-live-status-pill__detail">{heroStatusCopy.detail}</span>
+            </span>
+          </a>
 
           <PageHeading
             title={heroHeading}
@@ -59,7 +79,7 @@ const heroMarqueePills = [
         </div>
 
         <p class="max-w-xl text-sm leading-relaxed text-neutral-900 dark:text-neutral-300 md:text-base">
-          {h.subtitle}
+          {HOME_HERO_SUBTITLE}
         </p>
 
         <div class="flex flex-wrap items-center justify-start gap-3 sm:gap-4">
@@ -109,3 +129,83 @@ const heroMarqueePills = [
     </div>
   </div>
 </section>
+
+<style>
+  .hero-live-status-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.55rem;
+    margin: 0 0 1rem;
+    padding: 0.45rem 0.85rem 0.45rem 0.55rem;
+    border-radius: 9999px;
+    border: 1px solid color-mix(in oklch, var(--foreground) 12%, transparent);
+    text-decoration: none;
+    transition:
+      border-color 0.15s ease,
+      box-shadow 0.15s ease;
+  }
+
+  .hero-live-status-pill:hover {
+    border-color: color-mix(in oklch, var(--primary) 45%, transparent);
+    box-shadow: 0 4px 20px color-mix(in oklch, var(--primary) 12%, transparent);
+  }
+
+  .hero-live-status-pill__dot {
+    width: 0.55rem;
+    height: 0.55rem;
+    border-radius: 9999px;
+    flex-shrink: 0;
+  }
+
+  .hero-live-status-pill--online .hero-live-status-pill__dot {
+    background: #22c55e;
+    box-shadow: 0 0 0 3px color-mix(in oklch, #22c55e 28%, transparent);
+    animation: hero-status-pulse 2s ease-in-out infinite;
+  }
+
+  .hero-live-status-pill--updating .hero-live-status-pill__dot {
+    background: #eab308;
+    box-shadow: 0 0 0 3px color-mix(in oklch, #eab308 28%, transparent);
+  }
+
+  .hero-live-status-pill--maintenance .hero-live-status-pill__dot {
+    background: var(--muted-foreground);
+  }
+
+  .hero-live-status-pill__text {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.1rem;
+    line-height: 1.15;
+  }
+
+  .hero-live-status-pill__label {
+    font-family: var(--font-heading, ui-sans-serif, system-ui, sans-serif);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--foreground);
+  }
+
+  .hero-live-status-pill__detail {
+    font-size: 0.68rem;
+    font-weight: 500;
+    color: var(--muted-foreground);
+  }
+
+  .hero-live-status-pill--online .hero-live-status-pill__label {
+    color: color-mix(in oklch, #22c55e 75%, var(--foreground));
+  }
+
+  @keyframes hero-status-pulse {
+    0%,
+    100% {
+      opacity: 1;
+    }
+    50% {
+      opacity: 0.55;
+    }
+  }
+</style>

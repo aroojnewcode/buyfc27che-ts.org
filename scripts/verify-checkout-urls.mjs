@@ -1,5 +1,5 @@
 import {
-  WARFRAME_CHECKOUT_URL,
+  FC27_CHECKOUT_URL,
   HWID_SPOOFER_CHECKOUT_URL,
   UGC_CHECKOUT_URL,
   CLOUD_DMA_CHECKOUT_URL,
@@ -8,7 +8,7 @@ import {
 } from '../src/config/checkout-redirects.mjs';
 
 const expected = {
-  warframe: 'https://zadeyo.com/go/UROOJ?to=%2Fproducts%2Fwarframe&sf=zadeyo',
+  fc27: 'https://zadeyo.com/go/UROOJ?to=%2Fproducts%2Fea-sports-fc-27&sf=zadeyo',
   skinChanger: 'https://zadeyo.com/go/UROOJ?to=%2Fproducts%2Fskin-changer&sf=zadeyo',
   hwidSpoofer: 'https://zadeyo.com/go/UROOJ?to=%2Fproducts%2Fhwid-spoofer&sf=zadeyo',
   ugc: 'https://zadeyo.com/go/UROOJ?to=%2Fproducts%2Fugc&sf=zadeyo',
@@ -24,7 +24,7 @@ for (const [key, url] of Object.entries(expected)) {
 }
 
 const singles = [
-  ['WARFRAME_CHECKOUT_URL', WARFRAME_CHECKOUT_URL, expected.warframe],
+  ['FC27_CHECKOUT_URL', FC27_CHECKOUT_URL, expected.fc27],
   ['SKIN_CHANGER_CHECKOUT_URL', SKIN_CHANGER_CHECKOUT_URL, expected.skinChanger],
   ['HWID_SPOOFER_CHECKOUT_URL', HWID_SPOOFER_CHECKOUT_URL, expected.hwidSpoofer],
   ['UGC_CHECKOUT_URL', UGC_CHECKOUT_URL, expected.ugc],

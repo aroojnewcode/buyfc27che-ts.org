@@ -3,7 +3,7 @@ import '../../styles/forum.css';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import Icon from '../../components/icons/Icon.astro';
-import { FORUM_LOGO } from '../../config/site';
+import { FORUM_LOGO, SITE_ICON_VERSION } from '../../config/site';
 import { forumCategories, forumPosts } from '../../data/forum';
 import { blogPosts, getBlogPostTimestamp } from '../../data/blog';
 import { resolvePageSeo } from '../../config/seo';
@@ -12,8 +12,9 @@ import PageHeading from '../../components/PageHeading.astro';
 import { breadcrumbSchema, collectionPageSchema, organizationSchema } from '../../utils/schema';
 
 const seo = resolvePageSeo('/forum/');
-const forumH1 = getPageH1('/forum/', 'Warframe forum — ESP, aimbot & loader talk');
+const forumH1 = getPageH1('/forum/', 'FC 27 Cheats Forum — Ultimate Team & Rivals Discussion');
 const breadcrumbs = [{ name: 'Home', path: '/' }, { name: 'Forum', path: '/forum/' }];
+const forumMark = `${FORUM_LOGO}?v=${SITE_ICON_VERSION}`;
 const categoryKey = (name: string) => name.toLowerCase().replace(/[^a-z0-9]/g, '');
 const sourceTimestamp = (path?: string) => {
   const slug = path?.split('/').filter(Boolean).at(-1);
@@ -35,7 +36,7 @@ const sourceTimestamp = (path?: string) => {
           <p class="section-header__eyebrow">Community forum</p>
           <PageHeading title={forumH1} variant="page" class="forum-hero__title" />
           <p class="forum-hero__copy">
-            Player threads on ESP presets, loader headaches, patch days, and match habits. Not official Warframe support, just folks who bought the same tiers.
+            Player threads on ESP presets, loader headaches, patch days, and match habits. Not official EA Sports FC 27 support, just folks who bought the same tiers.
           </p>
         </div>
         <a class="forum-create" href="/blog/"><Icon name="messageCircle" size={17} /> Explore the guides</a>
@@ -104,13 +105,20 @@ const sourceTimestamp = (path?: string) => {
           <section class="forum-side-card forum-about" id="community-guidelines">
             <div class="forum-side-card__banner"></div>
             <div class="forum-about__content">
-              <div class="forum-about__title">
-                <div class="forum-brand-block forum-brand-block--discussions" aria-hidden="true">
-                  <img src={FORUM_LOGO} alt="" width={40} height={40} class="forum-brand-logo forum-brand-logo--sidebar" loading="lazy" decoding="async" />
-                </div>
-                <h2>Player discussions</h2>
+              <div class="forum-about__title forum-about__title--mark-only">
+                <img
+                  src={forumMark}
+                  alt=""
+                  width={72}
+                  height={72}
+                  class="site-mark--inverted forum-brand-logo--mark"
+                  loading="lazy"
+                  decoding="async"
+                  aria-hidden="true"
+                />
+                <h2 class="sr-only">Player discussions</h2>
               </div>
-              <p>Maps, loadouts, ESP vs radar, patches, and account safety—plus setup Q&amp;A linked from the guides.</p>
+              <p>Ultimate Team and Rivals overlays, patch days, loader setup, and account safety—plus Q&amp;A linked from the guides.</p>
               <div class="forum-stats"><span><b>{forumPosts.length}</b> discussions</span><span><b>{forumCategories.length}</b> topics</span></div>
               <a class="forum-join" href="/blog/">Explore all guides</a>
             </div>
@@ -129,7 +137,7 @@ const sourceTimestamp = (path?: string) => {
             <ol><li>Keep it friendly and constructive</li><li>Stay on topic and add context</li><li>Mark spoilers and sensitive content</li></ol>
             <a href="#community-guidelines">Read the full guidelines <Icon name="arrowRight" size={14} /></a>
           </section>
-          <p class="forum-sidebar-foot">About · Guidelines · Privacy · Terms<br />© {new Date().getFullYear()} buywarframecheats.net</p>
+          <p class="forum-sidebar-foot">About · Guidelines · Privacy · Terms<br />© {new Date().getFullYear()} buyfc27che-ts.org</p>
         </aside>
       </div>
     </div>

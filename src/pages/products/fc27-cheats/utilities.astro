@@ -24,22 +24,22 @@ import {
 } from '@/components/starwind/table';
 
 const utilities = productPages.filter((p) => p.kind === 'utility');
-const seo = resolvePageSeo('/products/warframe-hacks/utilities/');
-const seoEntry = getPageSeoEntry('/products/warframe-hacks/utilities/');
-const utilitiesH1 = seoEntry?.h1 ?? 'Warframe Cheat Utilities — HWID Spoofer, Appeals & Skins';
+const seo = resolvePageSeo('/products/fc27-cheats/utilities/');
+const seoEntry = getPageSeoEntry('/products/fc27-cheats/utilities/');
+const utilitiesH1 = seoEntry?.h1 ?? 'Buy FC 27 Utilities — HWID, Appeals, Kits & DMA';
 const breadcrumbs = [
   { name: 'Home', path: '/' },
   { name: 'Products', path: productHub.path },
-  { name: 'Compare utilities', path: '/products/warframe-hacks/utilities/' },
+  { name: 'Compare utilities', path: '/products/fc27-cheats/utilities/' },
 ];
 
-const checkout = checkoutPath('warframe');
+const checkout = checkoutPath('fc27');
 const checkoutAttrs = externalLinkProps(checkout);
 
 const utilityUseCases: Record<string, string> = {
   'hwid-spoofer': 'New PC or hardware flag after a ban—reset how your machine appears before a new account.',
   ugc: 'Structured appeal and account recovery workflows when access is restricted.',
-  'unlock-all': 'Local cosmetic preview and loadouts without unlocking every Warframe cosmetic locally.',
+  'unlock-all': 'Local cosmetic preview and loadouts without unlocking every EA Sports FC 27 cosmetic locally.',
 };
 ---
 
@@ -50,7 +50,7 @@ const utilityUseCases: Record<string, string> = {
     webPageSchema({
       name: utilitiesH1,
       description: seo.description,
-      url: '/products/warframe-hacks/utilities/',
+      url: '/products/fc27-cheats/utilities/',
     }),
     breadcrumbSchema(breadcrumbs),
     itemListSchema(
@@ -70,22 +70,22 @@ const utilityUseCases: Record<string, string> = {
         <p class="text-lg text-muted-foreground">
           Cheat utility comparison for PC—match HWID Spoofer or account recovery recovery to your ban or appeal goal before checkout.
           For Skin preview and Unlock All, see the{' '}
-          <a href="/products/warframe-hacks/unlock-all/" class="text-primary underline-offset-2 hover:underline">Unlock All product page</a>.
+          <a href="/products/fc27-cheats/unlock-all/" class="text-primary underline-offset-2 hover:underline">Unlock All product page</a>.
         </p>
       </header>
 
       <Prose class="mt-8 max-w-none text-muted-foreground">
         <h2>When to buy HWID Spoofer or account recovery instead of an access plan</h2>
         <p>
-          HWID Spoofer helps when Easy Anti-Cheat (EAC) flagged your machine. Ban appeal tools organize cases when your account or hardware is restricted
+          HWID Spoofer helps when EA anti-cheat flagged your machine. Ban appeal tools organize cases when your account or hardware is restricted
           access is restricted. Cosmetic previews live on the{' '}
-          <a href="/products/warframe-hacks/unlock-all/">Unlock All / Skin preview</a> page. Combat access (combat and utility listings)
+          <a href="/products/fc27-cheats/unlock-all/">Unlock All / Skin preview</a> page. Combat access (combat and utility listings)
           are on the <a href={productHub.path}>products hub</a> when you need ESP or script.
         </p>
         <h3>How checkout works</h3>
         <p>
           Open a utility product page for screenshots and requirements, then use Get access on that page for secure
-          checkout. Need combat modules too? Compare the <a href="/products/warframe-hacks/pro/">Pro</a> or read{' '}
+          checkout. Need combat modules too? Compare the <a href="/products/fc27-cheats/pro/">Pro</a> or read{' '}
           <a href="/blog/features/">the features guide</a> before you buy.
         </p>
       </Prose>
@@ -142,7 +142,7 @@ const utilityUseCases: Record<string, string> = {
         <Button as="a" href={productHub.path} variant="outline">Back to products</Button>
       </div>
 
-      <SeoRelatedLinks title="Shop Warframe hacks & utilities" />
+      <SeoRelatedLinks title="Shop FC 27 tools & utilities" />
     </div>
   </section>
 </BaseLayout>

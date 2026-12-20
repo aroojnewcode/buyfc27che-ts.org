@@ -1809,3 +1809,289 @@ html:not(.dark) .product-feature-check .icon-app:hover {
     animation: none;
   }
 }
+
+/* Reference layout — 3×2 uniform feature cards */
+.every-edge__grid--ref {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+@media (min-width: 640px) {
+  .every-edge__grid--ref {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.1rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .every-edge__grid--ref {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.15rem;
+  }
+}
+
+.edge-card--ref {
+  min-height: 100%;
+}
+
+.edge-card__head {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.75rem 1rem 0;
+}
+
+.edge-card__head-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  flex-shrink: 0;
+  border-radius: 0.5rem;
+  border: 1px solid color-mix(in oklch, var(--primary) 40%, var(--border));
+  background: color-mix(in oklch, var(--primary) 10%, #0a0814);
+  color: var(--primary);
+}
+
+.edge-card__head .edge-module-meta {
+  margin: 0;
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+}
+
+.edge-card__stage--ref {
+  min-height: 9.5rem;
+  margin: 0.65rem 0.85rem 0;
+  padding: 0.65rem 0.75rem 0.75rem;
+  border-radius: 0.75rem;
+  border: 1px solid color-mix(in oklch, var(--primary) 28%, transparent);
+  background: linear-gradient(180deg, #100e18 0%, #08070c 100%);
+  border-bottom: none;
+}
+
+.edge-stage__top--compact {
+  margin-bottom: 0.45rem;
+}
+
+.edge-card__body--ref {
+  padding: 0.85rem 1rem 1.1rem;
+  border-top: none;
+}
+
+.edge-feature-bullets {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.edge-feature-bullets__title {
+  margin: 0;
+  font-size: 0.82rem;
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--foreground);
+}
+
+.edge-feature-bullets__desc {
+  margin: 0.2rem 0 0;
+  font-size: 0.76rem;
+  line-height: 1.5;
+  color: var(--muted-foreground);
+}
+
+.edge-esp-scene--ref {
+  height: 7.25rem;
+  min-height: 0;
+  border: none;
+  background: transparent;
+}
+
+.edge-combat-viz {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.edge-combat-scene {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  flex: 1;
+  min-height: 6.5rem;
+}
+
+.edge-combat-curve {
+  width: 6.5rem;
+  height: auto;
+  color: color-mix(in oklch, var(--primary) 88%, white);
+  filter: drop-shadow(0 0 8px color-mix(in oklch, var(--primary) 40%, transparent));
+}
+
+.edge-combat-cross {
+  position: relative;
+  width: 1.1rem;
+  height: 1.1rem;
+  flex-shrink: 0;
+}
+
+.edge-combat-cross::before,
+.edge-combat-cross::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  background: color-mix(in oklch, var(--foreground) 80%, transparent);
+  transform: translate(-50%, -50%);
+}
+
+.edge-combat-cross::before {
+  width: 1px;
+  height: 1.15rem;
+}
+
+.edge-combat-cross::after {
+  width: 1.15rem;
+  height: 1px;
+}
+
+.edge-intel-viz {
+  position: relative;
+  height: 7.5rem;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  background: radial-gradient(ellipse 90% 60% at 50% 100%, color-mix(in oklch, var(--primary) 15%, #0a0812) 0%, #07060b 70%);
+}
+
+.edge-intel-floor {
+  position: absolute;
+  inset: 40% 0 0;
+  background: repeating-linear-gradient(
+    90deg,
+    transparent 0 14px,
+    color-mix(in oklch, var(--primary) 18%, transparent) 14px 15px
+  );
+  transform: perspective(120px) rotateX(58deg);
+  transform-origin: top center;
+  opacity: 0.7;
+}
+
+.edge-intel-route {
+  position: absolute;
+  left: 0.65rem;
+  top: 0.5rem;
+  font-size: 0.55rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: color-mix(in oklch, var(--primary) 80%, white);
+}
+
+.edge-intel-arrow {
+  position: absolute;
+  left: 28%;
+  top: 38%;
+  width: 42%;
+  height: 2px;
+  background: linear-gradient(90deg, color-mix(in oklch, var(--primary) 70%, transparent), var(--primary));
+  transform: rotate(-18deg);
+  box-shadow: 0 0 10px color-mix(in oklch, var(--primary) 50%, transparent);
+}
+
+.edge-intel-arrow::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  top: 50%;
+  border: 5px solid transparent;
+  border-left-color: var(--primary);
+  transform: translateY(-50%);
+}
+
+.edge-intel-node {
+  position: absolute;
+  width: 0.45rem;
+  height: 0.45rem;
+  border-radius: 50%;
+  background: var(--primary);
+  box-shadow: 0 0 8px var(--primary);
+}
+
+.edge-intel-node--a {
+  left: 22%;
+  top: 52%;
+}
+
+.edge-intel-node--b {
+  right: 18%;
+  top: 28%;
+}
+
+.edge-stealth-viz--ref {
+  width: 100%;
+  gap: 0.5rem;
+}
+
+.edge-qol-viz {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  width: 100%;
+  padding: 0.15rem 0;
+}
+
+.edge-qol-sync {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.65rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--muted-foreground);
+}
+
+.edge-qol-badge {
+  padding: 0.15rem 0.45rem;
+  border-radius: 999px;
+  background: color-mix(in oklch, #4ade80 25%, transparent);
+  color: #86efac;
+  font-size: 0.58rem;
+}
+
+.edge-qol-bars {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  font-size: 0.58rem;
+  color: var(--muted-foreground);
+}
+
+.edge-qol-bars li {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.2rem;
+}
+
+.edge-qol-bar {
+  display: block;
+  height: 0.28rem;
+  border-radius: 999px;
+  background: color-mix(in oklch, var(--muted) 50%, #1a1528);
+  overflow: hidden;
+}
+
+.edge-qol-bar > span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, var(--primary), color-mix(in oklch, var(--primary) 60%, white));
+}

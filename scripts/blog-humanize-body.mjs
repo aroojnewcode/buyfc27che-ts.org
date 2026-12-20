@@ -8,9 +8,9 @@ const file = path.join(process.cwd(), 'src/data/blog/posts.ts');
 let s = fs.readFileSync(file, 'utf8');
 
 const reps = [
-  ['Warframe on PC via the Warframe.', 'Warframe on PC via your launcher.'],
-  ['combat tiers through buywarframecheats.net', 'tiers through buywarframecheats.net'],
-  ['through buywarframecheats.net instead', 'through us instead'],
+  ['EA Sports FC 27 on PC via the EA Sports FC 27.', 'EA Sports FC 27 on PC via your launcher.'],
+  ['combat tiers through buyfc27che-ts.org', 'tiers through buyfc27che-ts.org'],
+  ['through buyfc27che-ts.org instead', 'through us instead'],
   ['Pick an access plan at', 'Pick a tier at'],
   ['access plan', 'tier'],
   ['feature set', 'tier'],
@@ -26,10 +26,10 @@ for (const [from, to] of reps) {
   s = s.split(from).join(to);
 }
 
-// Second mention in a row: long form game name -> Warframe in prose (careful: keep SEO in titles already done)
+// Second mention in a row: long form game name -> EA Sports FC 27 in prose (careful: keep SEO in titles already done)
 s = s.replace(
-  /(text: "[^"]{0,80})Warframe(?=[^"]{0,120}")/g,
-  '$1Warframe',
+  /(text: "[^"]{0,80})EA Sports FC 27(?=[^"]{0,120}")/g,
+  '$1EA Sports FC 27',
 );
 
 fs.writeFileSync(file, s, 'utf8');

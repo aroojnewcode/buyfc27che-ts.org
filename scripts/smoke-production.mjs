@@ -1,11 +1,11 @@
 /**
  * Post-deploy smoke: fetch live HTML/assets from SMOKE_ORIGIN (Workers or custom domain).
- * Canonical/sitemap/robots content is always validated against CANONICAL_ORIGIN (buywarframecheats.net).
+ * Canonical/sitemap/robots content is always validated against CANONICAL_ORIGIN (buyfc27che-ts.org).
  *
  * Env:
  *   SMOKE_ORIGIN — where to HTTP-fetch (default: Workers preview URL below)
- *   CANONICAL_ORIGIN / SITE_ORIGIN — expected apex in HTML & sitemap (default: buywarframecheats.net)
- *   SMOKE_DOMAIN_CHECKS=1 — run http/www redirect checks against buywarframecheats.net (needs live DNS)
+ *   CANONICAL_ORIGIN / SITE_ORIGIN — expected apex in HTML & sitemap (default: buyfc27che-ts.org)
+ *   SMOKE_DOMAIN_CHECKS=1 — run http/www redirect checks against buyfc27che-ts.org (needs live DNS)
  */
 import { loadDotEnv } from './load-dotenv.mjs';
 import { resolveIndexNowKey } from './resolve-indexnow-key.mjs';
@@ -14,11 +14,11 @@ loadDotEnv();
 
 const apexMode = process.argv.includes('--apex');
 
-const DEFAULT_WORKERS_ORIGIN = 'https://buywarframecheats-net.rijaroziroti.workers.dev';
+const DEFAULT_WORKERS_ORIGIN = 'https://buyfc27cheats-net.rijaroziroti.workers.dev';
 const canonicalOrigin = (
   process.env.CANONICAL_ORIGIN ||
   process.env.SITE_ORIGIN ||
-  'https://buywarframecheats.net'
+  'https://buyfc27che-ts.org'
 ).replace(/\/$/, '');
 const smokeOrigin = (
   apexMode ? canonicalOrigin : process.env.SMOKE_ORIGIN || DEFAULT_WORKERS_ORIGIN
@@ -110,8 +110,8 @@ for (const [label, path, expect200] of [
 
 if (runDomainChecks) {
   for (const [label, url] of [
-    ['HTTP apex redirect', `http://buywarframecheats.net/`],
-    ['HTTPS www redirect', `https://www.buywarframecheats.net/`],
+    ['HTTP apex redirect', `http://buyfc27che-ts.org/`],
+    ['HTTPS www redirect', `https://www.buyfc27che-ts.org/`],
   ]) {
     try {
       const res = await headOrGet(url, 'HEAD');
@@ -131,7 +131,7 @@ if (runDomainChecks) {
   }
 } else {
   skipped.push(
-    'Custom-domain redirects (http://buywarframecheats.net/, https://www.buywarframecheats.net/) — run after DNS attaches apex; use: npm run seo:smoke:apex',
+    'Custom-domain redirects (http://buyfc27che-ts.org/, https://www.buyfc27che-ts.org/) — run after DNS attaches apex; use: npm run seo:smoke:apex',
   );
 }
 

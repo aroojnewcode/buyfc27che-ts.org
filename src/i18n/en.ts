@@ -6,11 +6,11 @@ const productBase = PRODUCT_BASE;
 
 export const en: Translations = {
   site: {
-    name: 'Warframe Cheats',
-    domain: 'buywarframecheats.net',
-    title: 'Warframe Cheats 2026 | ESP, Loot Radar & Aimbot PC',
+    name: 'FC 27 Cheats',
+    domain: 'buyfc27che-ts.org',
+    title: 'Buy FC 27 Cheats 2026 | Ultimate Team & Rivals PC',
     description:
-      'Undetected Warframe cheats for co-op missions: Grineer ESP, loot hack radar, wallhack boxes, and Pro soft aim on Windows. Check live status after DE patches.',
+      'Lite and Pro FC 27 tools for UT and Rivals. Check /status after EA anti-cheat patches before checkout—ban risk always applies.',
     discord: PRIMARY_CHECKOUT_PATH,
   },
   nav: [
@@ -23,15 +23,15 @@ export const en: Translations = {
   ],
   hero: {
     status: 'Loader build is live',
-    eyebrow: 'Undetected Warframe cheats · 2026',
-    title: 'Warframe Cheats — ESP, Loot Radar, Aimbot & Wallhack',
+    eyebrow: '',
+    title: 'Buy FC 27 Cheats — Ultimate Team ESP & Pro Finishing',
     subtitle:
-      'ESP, loot radar, and optional Pro aim for Steel Path, Sorties, and fissures. External loader—check live status after patches, then pick Lite or Pro.',
+      'Lite and Pro PC tools for Ultimate Team, Division Rivals, and FUT Champions. EA runs anti-cheat on live servers and updates it with the game—check /status for build notes before checkout. Ban risk always applies; we do not sell ban-proof access.',
     ctaPrimary: 'Get access',
     ctaPrimaryHref: PRIMARY_CHECKOUT_PATH,
     ctaDiscord: 'Shop products',
-    modesLabel: 'Warframe game modes',
-    modes: ['Steel Path & Sorties', 'Void fissures', 'Open worlds', 'Simulacrum'],
+    modesLabel: 'EA Sports FC 27 game modes',
+    modes: ['Ultimate Team & Seasons', 'Rivals and friendlies', 'Clubs and offline', 'Squad Battles'],
     metrics: [
       { label: 'Stream-safe', strong: 'Yes' },
       { label: 'Patch speed', strong: '<24h' },
@@ -42,52 +42,52 @@ export const en: Translations = {
   features: {
     eyebrow: 'Features',
     title: 'What ships with Lite and Pro',
-    subtitle: 'Lite is for info on screen; Pro adds fight help. Pay once, then grab portal updates whenever Warframe patches.',
+    subtitle: 'Lite is for info on screen; Pro adds fight help. Pay once, then grab portal updates whenever EA Sports FC 27 patches.',
     items: [
       {
         title: 'Aimbot / soft aim',
         subtitle: 'Help in fights, not obvious snaps.',
-        desc: 'Smoothing, FOV caps, bone ESP priority, and recoil profiles you tune yourself—including no-recoil and no-spread style control on Pro when you want it tame in co-op.',
+        desc: 'Smoothing, camera FOV caps, and shot-timing presets you tune yourself—timed finishing and soft pull on Pro when you want help without cartoon snaps.',
         bullets: [
-          'Aimbot with smoothing and FOV circle limits',
-          'Soft aim that pulls the crosshair without hard snaps',
-          'Target priority: head, chest, or nearest bone',
-          'Spread and recoil reduction; optional hit-timing assist shoppers label instant hit—dial it back in public squads',
-          'Weak-point emphasis for bosses, liches, and Sentient fights when your preset allows',
+          'Finishing assist with smoothing and FOV circle limits',
+          'Soft aim that nudges the shot without hard locks',
+          'Target priority: near post, far post, or nearest marker',
+          'Power and placement helpers—dial them back in Division Rivals if it feels obvious',
+          'Keeper reads when your preset enables advanced markers',
         ],
-        tags: ['Warframe aimbot', 'soft aim', 'no recoil', 'bone ESP', 'Warframe triggerbot'],
+        tags: ['fc 27 finishing assist', 'soft aim', 'timed shots', 'player markers', 'fc 27 skill moves'],
         bento: 'sm:col-span-2 lg:col-span-8 lg:col-start-1 lg:row-start-1',
       },
       {
         title: 'Player ESP',
-        subtitle: 'Grineer, Corpus, and Infested before they notice you.',
-        desc: 'Player ESP with warframe wallhack-style boxes that stays readable in crowded tiles and late-mission spam.',
+        subtitle: 'See shape before the pass lane closes.',
+        desc: 'Player markers with pitch-read boxes that stay readable in crowded halves and late-game pressing.',
         bullets: [
-          'Grineer, Corpus, and Infested ESP with boxes, bone ESP skeletons, and distance',
-          'Line-of-sight checks, snaplines, and facing indicators',
-          'Health and armor readouts with team filters and distance caps',
+          'On-pitch markers with spacing boxes, stamina hints, and distance',
+          'Line-of-sight checks, run paths, and facing indicators',
+          'Team filters and distance caps so the HUD does not turn to soup',
         ],
-        tags: ['Grineer ESP', 'Warframe wallhack', 'bone ESP', 'snaplines', 'facing indicator'],
+        tags: ['player markers', 'EA Sports FC 27 wallhack', 'player highlight', 'snaplines', 'facing indicator'],
         bento: 'sm:col-span-2 lg:col-span-4 lg:col-start-9 lg:row-start-1',
       },
       {
-        title: 'Loot and objective ESP',
-        subtitle: 'Mission context, not just red dots.',
-        desc: 'Objective markers, resource highlights, and warframe loot hack style filters so you stop wandering empty halls.',
+        title: 'Rewards and objective overlay',
+        subtitle: 'Match context, not just red dots.',
+        desc: 'Objective trackers, SBC reminders, and rewards filters so you stop tabbing out mid-session.',
         bullets: [
-          'Pickups, caches, relics, and objective markers on screen',
-          'Resource and mod highlights when your preset enables them',
-          'Boss, lich, and Sentient weak-point markers when enabled on Pro',
+          'Weekly objectives, rival rewards, and campaign steps on screen',
+          'Duplicate and SBC requirement highlights when enabled',
+          'Keeper and set-piece markers on Pro when you enable advanced reads',
         ],
-        tags: ['warframe loot hack', 'loot ESP', 'relic farm', 'mod drops', 'Sentient ESP'],
+        tags: ['rewards overlay', 'rewards ESP', 'SBC grinding', 'pack drops', 'keeper reads'],
         bento: 'sm:col-span-2 lg:col-span-6 lg:col-start-1 lg:row-start-2',
       },
       {
         title: 'Recoil control macros / Timing precision',
         subtitle: 'Keep the beam on target.',
-        desc: 'Recoil help per gun. Start low and bump up after the Simulacrum tests.',
-        bullets: ['Per-weapon recoil profiles', 'Smoothing you can dial back', 'Saved presets in the portal'],
-        tags: ['recoil control macros', 'Warframe recoil', 'assault rifle recoil', 'aim profiles', 'pro tier'],
+        desc: 'Recoil help per gun. Start low and bump up after the Squad Battles tests.',
+        bullets: ['Per-weapon shot timing presets', 'Smoothing you can dial back', 'Saved presets in the portal'],
+        tags: ['recoil control macros', 'EA Sports FC 27 recoil', 'assault rifle recoil', 'aim profiles', 'pro tier'],
         bento: 'sm:col-span-2 lg:col-span-6 lg:col-start-7 lg:row-start-2',
       },
       {
@@ -105,14 +105,14 @@ export const en: Translations = {
       {
         title: 'Queue presets',
         subtitle: 'Load, queue, done.',
-        desc: 'Save ESP and aim profiles for Steel Path, fissures, and open-world runs so you are not rebuilding sliders every night.',
+        desc: 'Save ESP and aim profiles for Ultimate Team and Rivals, and open-world runs so you are not rebuilding sliders every night.',
         bullets: [
           'Per-mode distance and FOV defaults',
           'Conservative live match starter preset',
           'Cloud backup in the buyer portal',
           'Quick reset after patch days',
         ],
-        tags: ['public-server preset', 'Steel Path runs', 'live match', 'portal config', 'Warframe presets'],
+        tags: ['public-server preset', 'Division Rivals', 'live match', 'portal config', 'EA Sports FC 27 presets'],
         bento: 'sm:col-span-2 lg:col-span-4 lg:row-span-2 lg:col-start-9 lg:row-start-3',
       },
       {
@@ -134,8 +134,8 @@ export const en: Translations = {
       {
         title: 'Cloud Config & Updates',
         subtitle: 'Same config on every PC.',
-        desc: 'Same presets on every PC. Portal updates follow season patches, client updates, and Easy Anti-Cheat (EAC) patch days.',
-        bullets: ['Cloud backup for slider profiles', 'Loader updates after patches', 'status channel for build notes'],
+        desc: 'Same presets on every PC. Portal updates follow season patches, client updates, and EA anti-cheat patch days.',
+        bullets: ['Cloud backup for slider profiles', 'Loader updates after patches', '/status page for build notes'],
         tags: ['cloud sync', 'auto update', 'presets'],
         bento: 'sm:col-span-2 lg:col-span-4 lg:col-start-9 lg:row-start-5',
       },
@@ -143,15 +143,15 @@ export const en: Translations = {
   },
   whyUs: {
     eyebrow: 'Why us',
-    title: 'Why buyers stick with buywarframecheats.net',
+    title: 'Why buyers stick with buyfc27che-ts.org',
     subtitle:
       'Dead loaders and maxed sliders get people banned. We post status when patches land, ship calm defaults, and reply to tickets with steps that work.',
-    usLabel: 'Warframe Cheats',
+    usLabel: 'FC 27 Cheats',
     otherLabel: 'Typical provider',
     rows: [
       {
         title: 'Patch-day loader updates',
-        desc: 'We push loader builds soon after Warframe patches. Glance at status before you queue.',
+        desc: 'We push loader builds soon after EA Sports FC 27 patches. Glance at status before you queue.',
       },
       {
         title: 'Humanized aim & delays',
@@ -163,7 +163,7 @@ export const en: Translations = {
       },
       {
         title: 'External loader + stream proof',
-        desc: 'Overlay suite with OBS-safe modes—no risky DLL injection into the Warframe process like legacy providers still sell.',
+        desc: 'Overlay suite with OBS-safe modes—no risky DLL injection into the EA Sports FC 27 process like legacy providers still sell.',
       },
       {
         title: 'Cloud preset sync',
@@ -178,7 +178,7 @@ export const en: Translations = {
       {
         value: '<24h',
         title: 'Patch turnaround',
-        desc: 'Loader build notes after major Warframe or Easy Anti-Cheat (EAC) changes. Check status for timing.',
+        desc: 'Loader build notes after major EA Sports FC 27 or EA anti-cheat changes. Check status for timing.',
       },
       {
         value: '24/7',
@@ -188,7 +188,7 @@ export const en: Translations = {
       {
         value: '300+',
         title: 'Active users',
-        desc: 'Warframe PC players running ESP, aim assist and utilities from buywarframecheats.net.',
+        desc: 'EA Sports FC 27 PC players running ESP, aim assist and utilities from buyfc27che-ts.org.',
       },
     ],
   },
@@ -215,20 +215,20 @@ export const en: Translations = {
       },
       {
         step: 'Step 3',
-        title: 'Verify status & play Warframe',
-        desc: 'Check the live status banner, launch Warframe, and play with cloud-backed profiles saved in the portal.',
+        title: 'Verify status & play EA Sports FC 27',
+        desc: 'Check the live status banner, launch EA Sports FC 27, and play with cloud-backed profiles saved in the portal.',
       },
     ],
   },
   compatibility: {
     eyebrow: 'Platform support',
     title: 'Runs on your rig.',
-    subtitle: 'Check the live status banner before launching Warframe after updates.',
-    items: ['Windows 10 & 11', 'Warframe', 'Easy Anti-Cheat (EAC) ready', 'Patch-ready status', 'Auto updater', 'Instant delivery', 'live support', 'HWID spoofer', 'External cheat loader'],
+    subtitle: 'Check the live status banner before launching EA Sports FC 27 after updates.',
+    items: ['Windows 10 & 11', 'EA Sports FC 27', 'EA anti-cheat ready', 'Patch-ready status', 'Auto updater', 'Instant delivery', 'live support', 'HWID spoofer', 'External cheat loader'],
   },
   cheats: {
     eyebrow: 'Combat access',
-    title: 'Warframe Cheats: Features, Pricing & Access',
+    title: 'FC 27 Cheats: Features, Pricing & Access',
     subtitle: 'Lite is awareness, Pro adds aim and recoil help. Check status before you queue.',
     viewAll: 'Shop all products',
     explore: 'Get access',
@@ -237,7 +237,7 @@ export const en: Translations = {
         badge: 'Available',
         tier: 'Lite',
         name: 'Lite',
-        title: 'Warframe Lite — ESP & Radar for PC',
+        title: 'FC 27 Lite — ESP & Radar for PC',
         desc: 'Player ESP, extract timers, radar, and FOV. Info on screen without anything moving your crosshair for you.',
         features: ['Player & gadget ESP', 'Radar overlay', 'FOV hack', 'Stream-proof mode'],
         more: 18,
@@ -248,8 +248,8 @@ export const en: Translations = {
         badge: 'Popular',
         tier: 'Pro',
         name: 'Pro',
-        title: 'Warframe Pro — ESP, Aim Help & Combat Tools',
-        desc: 'Everything in Lite plus aim help, target priority, and recoil profiles. The usual pick if you play Steel Path runs or pubs most nights.',
+        title: 'FC 27 Pro — ESP, Aim Help & Combat Tools',
+        desc: 'Everything in Lite plus aim help, target priority, and shot timing presets. The usual pick if you play Division Rivals or pubs most nights.',
         features: ['All awareness modules', 'Aimbot & soft aim', 'Recoil profiles', 'Target priority'],
         more: 28,
         href: `${productBase}pro/`,
@@ -259,7 +259,7 @@ export const en: Translations = {
   },
   products: {
     eyebrow: 'Products',
-    title: 'All Warframe Hack Products & Utilities',
+    title: 'All EA Sports FC 27 Hack Products & Utilities',
     subtitle:
       'Combat tiers plus HWID spoofer, account recovery, skin preview, and Cloud DMA. Each page lists what you get before checkout.',
     viewAll: 'Shop all products',
@@ -269,9 +269,9 @@ export const en: Translations = {
       {
         badge: 'Available',
         category: 'System utility',
-        title: 'Warframe HWID Spoofer — Reset Hardware After Easy Anti-Cheat (EAC) Ban',
-        subtitle: 'HWID spoofer for PC after a Easy Anti-Cheat (EAC) hardware flag',
-        desc: 'This HWID spoofer rotates disk serials, MAC addresses and GPU IDs after Easy Anti-Cheat (EAC) flags your machine—portal setup included before you relaunch Warframe.',
+        title: 'EA Sports FC 27 HWID Spoofer — Reset Hardware After EA anti-cheat Ban',
+        subtitle: 'HWID spoofer for PC after a EA anti-cheat hardware flag',
+        desc: 'This HWID spoofer rotates disk serials, MAC addresses and GPU IDs after EA anti-cheat flags your machine—portal setup included before you relaunch EA Sports FC 27.',
         features: [
           'Spoofer & cleanup tools',
           'Serial profile rotation',
@@ -285,9 +285,9 @@ export const en: Translations = {
       {
         badge: 'Available',
         category: 'UGC',
-        title: 'Warframe UGC — Ban Appeal & Case Workspace',
+        title: 'EA Sports FC 27 UGC — Ban Appeal & Case Workspace',
         subtitle: 'UGC appeal tools for banned or restricted accounts',
-        desc: 'Buy Warframe UGC for platform holds, Easy Anti-Cheat (EAC) and kernel bans, and account restrictions—custom appeal workflows, case docs, and status tracking in one workspace.',
+        desc: 'Buy EA Sports FC 27 UGC for platform holds, EA anti-cheat and kernel bans, and account restrictions—custom appeal workflows, case docs, and status tracking in one workspace.',
         features: [
           'Custom appeal workflows',
           'Dispute automation',
@@ -334,7 +334,7 @@ export const en: Translations = {
   },
   blog: {
     eyebrow: 'Blog',
-    title: 'Warframe buy guides',
+    title: 'EA Sports FC 27 buy guides',
     subtitle: 'Tier picks, ESP tuning, loader setup, and what to do on patch day. Written for buyers, not search bots.',
     latestTitle: 'Guides for buyers',
     latestSubtitle: 'Pick a tier, pay safely, and launch the loader without guessing what each module does.',
@@ -350,28 +350,28 @@ export const en: Translations = {
     items: [
       {
         tag: 'Guides',
-        title: 'Warframe console codes vs live-match loaders',
+        title: 'EA Sports FC 27 console codes vs live-match loaders',
         slug: 'cheat-codes',
         image: '/images/blog/cheat-codes.png',
-        desc: 'Debug codes only work when you host the lobby. Learn what actually runs on live co-op missions matches, and when an external loader makes sense.',
+        desc: 'Debug codes only work when you host the lobby. Learn what actually runs on live online matches, and when an external loader makes sense.',
         date: 'Aug 20, 2026',
         readTime: '10 min read',
       },
       {
         tag: 'Guides',
-        title: 'From practice commands to live Warframe ESP & script',
+        title: 'From practice commands to live EA Sports FC 27 ESP & script',
         slug: 'client-tips',
         image: '/images/blog/client-tips.png',
-        desc: 'Moving from practice lobbies to live match? Compare Lite ESP with Pro aimbot options before you buy for live Warframe queues.',
+        desc: 'Moving from practice lobbies to live match? Compare Lite ESP with Pro aimbot options before you buy for live EA Sports FC 27 queues.',
         date: 'Aug 19, 2026',
         readTime: '6 min read',
       },
       {
         tag: 'Setup',
-        title: 'How to get Warframe cheats working after checkout',
+        title: 'How to get FC 27 cheats working after checkout',
         slug: 'use-codes',
         image: '/images/blog/use-codes.png',
-        desc: 'Bought Warframe cheats? Portal login, loader download, conservative presets and first-launch checks so your ESP and aimbot run on live Steel Path / Sorties and void fissures matches.',
+        desc: 'Bought FC 27 cheats? Portal login, loader download, conservative presets and first-launch checks so your ESP and aimbot run on live Ultimate Team and Division Rivals matches.',
         date: 'Aug 18, 2026',
         readTime: '7 min read',
       },
@@ -386,7 +386,7 @@ export const en: Translations = {
       },
       {
         tag: 'Guides',
-        title: 'Private loader vs debug commands on live Warframe servers',
+        title: 'Private loader vs debug commands on live EA Sports FC 27 servers',
         slug: 'console-cmds',
         image: '/images/blog/console-cmds.png',
         desc: 'Offline or local debug tools do not work on servers you do not own. Why buyers choose a private loader with ESP and script—tiers, checkout and portal access.',
@@ -395,7 +395,7 @@ export const en: Translations = {
       },
       {
         tag: 'Guides',
-        title: 'Warframe Lite vs Pro: which tier fits your queues',
+        title: 'FC 27 Lite vs Pro: which tier fits your queues',
         slug: 'lite-vs-pro',
         image: '/images/blog/lite-vs-pro.png',
         desc: 'Lite is ESP and radar. Pro adds aimbot, soft aim, and recoil control macros. Side-by-side list before you checkout for co-op or solo missions matches.',
@@ -404,7 +404,7 @@ export const en: Translations = {
       },
       {
         tag: 'Setup',
-        title: 'Warframe Pro scripts and recoil control macros explained',
+        title: 'FC 27 Pro scripts and recoil control macros explained',
         slug: 'script',
         image: '/images/blog/aimbot.png',
         desc: 'What soft aim, target priority, and timing profiles do on Pro, and how to tune them without obvious snap aim on live servers.',
@@ -413,16 +413,16 @@ export const en: Translations = {
       },
       {
         tag: 'Setup',
-        title: 'Warframe Lite ESP and radar setup after purchase',
-        slug: 'warframe-esp-explained',
+        title: 'FC 27 Lite ESP and radar setup after purchase',
+        slug: 'fc27-match-reads',
         image: '/images/blog/esp.png',
-        desc: 'Portal download, first preset, and the Simulacrum test before matching online. When Lite is enough and when Pro scripts are worth the upgrade.',
+        desc: 'Portal download, first preset, and the Squad Battles test before matching online. When Lite is enough and when Pro scripts are worth the upgrade.',
         date: 'Aug 15, 2026',
         readTime: '5 min read',
       },
       {
         tag: 'Setup',
-        title: 'Warframe FOV widen with ESP on Lite and Pro',
+        title: 'EA Sports FC 27 FOV widen with ESP on Lite and Pro',
         slug: 'fov',
         image: '/images/blog/fov.png',
         desc: 'FOV widening ships on Lite and stays on Pro. How much to push the slider before live match fights start to look unnatural.',
@@ -431,28 +431,28 @@ export const en: Translations = {
       },
       {
         tag: 'Guides',
-        title: 'Buy Warframe Skin preview / Unlock All utility',
+        title: 'Buy EA Sports FC 27 Skin preview / Unlock All utility',
         slug: 'skins',
         image: '/images/blog/skins.png',
-        desc: 'Buy Warframe Skin preview standalone or bundled with Pro. Preview cosmetic skins and emotes locally—see what you get and where to check out.',
+        desc: 'Buy EA Sports FC 27 Skin preview standalone or bundled with Pro. Preview cosmetic skins and emotes locally—see what you get and where to check out.',
         date: 'Aug 14, 2026',
         readTime: '6 min read',
       },
       {
         tag: 'Guides',
-        title: 'game patch day checklist before checkout',
+        title: 'title update day checklist before checkout',
         slug: 'security-patch',
         image: '/images/blog/security-patch.png',
-        desc: 'Warframe or Easy Anti-Cheat (EAC) patch just dropped? Check live status, pick the right tier and buy safely—patch-day checklist for checkout and first launch.',
+        desc: 'EA Sports FC 27 or EA anti-cheat patch just dropped? Check live status, pick the right tier and buy safely—patch-day checklist for checkout and first launch.',
         date: 'Aug 13, 2026',
         readTime: '5 min read',
       },
       {
         tag: 'Guides',
-        title: 'Buy Warframe HWID Spoofer after a ban',
+        title: 'Buy EA Sports FC 27 HWID Spoofer after a ban',
         slug: 'hwid',
         image: '/images/blog/hwid.png',
-        desc: 'Hardware flagged after a Easy Anti-Cheat (EAC) ban? Buy Warframe HWID Spoofer, compare it to a new account, and see when account recovery appeal help fits. Checkout at buywarframecheats.net.',
+        desc: 'Hardware flagged after a EA anti-cheat ban? Buy EA Sports FC 27 HWID Spoofer, compare it to a new account, and see when account recovery appeal help fits. Checkout at buyfc27che-ts.org.',
         date: 'Aug 13, 2026',
         readTime: '7 min read',
       },
@@ -479,22 +479,22 @@ export const en: Translations = {
         title: 'Security errors vs buying account recovery recovery / HWID help',
         slug: 'security-error',
         image: '/images/blog/external.png',
-        desc: 'anti-cheat failed to initialize is usually not a ban. Quick checks first, then when to buy account recovery appeal workflows or HWID Spoofer. Then get access to Warframe cheats.',
+        desc: 'anti-cheat failed to initialize is usually not a ban. Quick checks first, then when to buy account recovery appeal workflows or HWID Spoofer. Then get access to FC 27 cheats.',
         date: 'Aug 11, 2026',
         readTime: '6 min read',
       },
       {
         tag: 'Guides',
-        title: 'Buy external Warframe cheats: safer loader delivery',
+        title: 'Buy external FC 27 cheats: safer loader delivery',
         slug: 'external',
         image: '/images/blog/external.png',
-        desc: 'Why buyers choose external Warframe cheats: private loader, portal updates and cloud configs. Compare products and get access instead of risky free downloads.',
+        desc: 'Why buyers choose external FC 27 cheats: private loader, portal updates and cloud configs. Compare products and get access instead of risky free downloads.',
         date: 'Aug 11, 2026',
         readTime: '7 min read',
       },
       {
         tag: 'Setup',
-        title: 'Buy stream-proof Warframe cheats for creators',
+        title: 'Buy stream-proof FC 27 cheats for creators',
         slug: 'stream-proof',
         image: '/images/blog/stream-proof.png',
         desc: 'Test OBS and Discord capture before you go live. Stream-proof modes on Lite and Pro for creators who still need overlays on their own screen.',
@@ -511,9 +511,9 @@ export const en: Translations = {
       { num: '01', label: 'Combat', title: 'Aim assist that adapts to your weapon', desc: 'Aimbot, soft aim, target priority, and smoothing in one combat tab.' },
       { num: '02', label: 'Vision', title: 'ESP that stays readable', desc: 'Filter by distance, team color, player type, and utility tiers.' },
       { num: '03', label: 'Radar', title: 'Awareness on a compact overlay', desc: 'Minimap-style radar with rotations, objectives and missing-call hints.' },
-      { num: '04', label: 'Weapons', title: 'Per-gun recoil profiles', desc: 'Save R4-C, 556XI, and ranked profiles and swap with hotkeys.' },
-      { num: '05', label: 'Movement', title: 'FOV and round awareness', desc: 'FOV widening plus mission timer and extract callouts so you rotate before the plant without tabbing to the map.' },
-      { num: '06', label: 'Profiles', title: 'Configs for every queue', desc: 'Separate co-op missions, and the Simulacrum presets with cloud backup.' },
+      { num: '04', label: 'Weapons', title: 'Per-gun shot timing presets', desc: 'Save R4-C, 556XI, and ranked profiles and swap with hotkeys.' },
+      { num: '05', label: 'Movement', title: 'FOV and round awareness', desc: 'FOV widening plus match clock and extract callouts so you rotate before the plant without tabbing to the map.' },
+      { num: '06', label: 'Profiles', title: 'Configs for every queue', desc: 'Separate online matches, and the Squad Battles presets with cloud backup.' },
     ],
   },
   workflow: {
@@ -530,8 +530,8 @@ export const en: Translations = {
       {
         num: '01',
         phase: 'Before purchase',
-        title: 'Check Easy Anti-Cheat (EAC) status',
-        desc: 'Read the live banner on buywarframecheats.net before you buy or launch.',
+        title: 'Check EA anti-cheat status',
+        desc: 'Read the live banner on buyfc27che-ts.org before you buy or launch.',
       },
       {
         num: '02',
@@ -555,7 +555,7 @@ export const en: Translations = {
   },
   fieldNotes: {
     eyebrow: 'Field notes',
-    title: 'Built for how Warframe plays.',
+    title: 'Built for how EA Sports FC 27 plays.',
     items: [
       { num: '01', title: 'Patch-day ready', desc: 'Patch notes hit Support and the portal before the official blog—check before you queue for a session.' },
       { num: '02', title: 'Conservative defaults', desc: 'Start with safe smoothing and ESP ranges, then tune up—not the other way around.' },
@@ -564,7 +564,7 @@ export const en: Translations = {
   },
   support: {
     eyebrow: 'Support',
-    title: 'Warframe Cheats support',
+    title: 'FC 27 Cheats support',
     subtitle: 'Loader, HWID, checkout and account help.',
     channels: [
       {
@@ -579,7 +579,7 @@ export const en: Translations = {
         title: 'Products',
         desc: 'Compare utilities, features, and checkout paths before you buy.',
         linkLabel: 'View products',
-        href: '/products/warframe-hacks/',
+        href: '/products/fc27-cheats/',
       },
       {
         icon: 'messageCircle',
@@ -603,7 +603,7 @@ export const en: Translations = {
           num: '01',
           icon: 'target',
           title: 'Pick your plan',
-          desc: 'Open a product on the hub, check live status and feature lists, and choose Lite, Pro, or a utility that fits how you play Warframe.',
+          desc: 'Open a product on the hub, check live status and feature lists, and choose Lite, Pro, or a utility that fits how you play EA Sports FC 27.',
         },
         {
           num: '02',
@@ -618,10 +618,10 @@ export const en: Translations = {
           desc: 'After payment confirms, your buyer portal unlocks the loader, setup guide, and configs. Bookmark the order confirmation link.',
         },
       ],
-      chooseTitle: 'How to choose a Warframe hack',
+      chooseTitle: 'How to choose a FC 27 tool',
       chooseParagraphs: [
-        'Compare tiers on the <a href="/products/warframe-hacks/">products hub</a> and open Lite or Pro for screenshots, system requirements, and module lists. Utilities—HWID Spoofer, account recovery, Skin preview, Cloud DMA—have their own checkout paths when you need hardware, appeals, or cosmetics only.',
-        'Check <a href="/status/">live status</a> and key availability before you buy. The status page and homepage banner show when builds were last verified—especially important after Warframe or Easy Anti-Cheat (EAC) patches.',
+        'Compare tiers on the <a href="/products/fc27-cheats/">products hub</a> and open Lite or Pro for screenshots, system requirements, and module lists. Utilities—HWID Spoofer, account recovery, Skin preview, Cloud DMA—have their own checkout paths when you need hardware, appeals, or cosmetics only.',
+        'Check <a href="/status/">live status</a> and key availability before you buy. The status page and homepage banner show when builds were last verified—especially important after EA Sports FC 27 or EA anti-cheat patches.',
         'This support page covers loader delivery and tickets; <a href="/terms/">Terms of Sale</a> explain refunds and license rules. Read the <a href="/blog/buy-guide/">buying guide</a> if your preferred plan shows offline while a new build is in progress.',
       ],
     },
@@ -636,9 +636,9 @@ export const en: Translations = {
           num: '01',
           label: 'Before you open a ticket',
           steps: [
-            'Check the live <a href="/status/">status banner</a> on the homepage and in the status channel—especially after a Warframe update or Easy Anti-Cheat (EAC) patch. If status is offline, wait for the new build instead of forcing an old loader.',
+            'Check the live <a href="/status/">status banner</a> on the homepage and /status page—especially after a EA Sports FC 27 update or EA anti-cheat patch. If status is offline, wait for the new build instead of forcing an old loader.',
             'Download the loader only from your buyer portal (linked in your order email). Do not run files from DMs, YouTube links, or forum attachments.',
-            'Have your checkout order ID, Windows version (10 or 11), Warframe build, product tier, and a screenshot of the exact error ready. Redact unrelated personal info from screenshots when possible.',
+            'Have your checkout order ID, Windows version (10 or 11), EA Sports FC 27 build, product tier, and a screenshot of the exact error ready. Redact unrelated personal info from screenshots when possible.',
           ],
         },
         {
@@ -646,9 +646,9 @@ export const en: Translations = {
           num: '02',
           label: 'Loader and in-game issues',
           steps: [
-            'Start the loader before Warframe, use the setup guide for your tier, and test on a private or offline practice or Simulacrum with conservative ESP ranges and aimbot smoothing.',
-            'If Easy Anti-Cheat (EAC) shows “failed to initialize,” read the <a href="/blog/security-error/">security errors guide</a> on the blog first—many cases are driver or overlay conflicts, not a ban. Include whether the issue started right after a patch.',
-            'For aimbot or ESP tuning, say which loadout and server type (co-op missions) you use. Staff can suggest portal presets; they cannot guarantee ban immunity.',
+            'Start the loader before EA Sports FC 27, use the setup guide for your tier, and test on a private or offline practice or Squad Battles with conservative ESP ranges and aimbot smoothing.',
+            'If EA anti-cheat shows “failed to initialize,” read the <a href="/blog/security-error/">security errors guide</a> on the blog first—many cases are driver or overlay conflicts, not a ban. Include whether the issue started right after a patch.',
+            'For aimbot or ESP tuning, say which loadout and server type (online matches) you use. Staff can suggest portal presets; they cannot guarantee ban immunity.',
           ],
         },
         {
@@ -668,7 +668,7 @@ export const en: Translations = {
           steps: [
             'Use the payment email that matches checkout—portal keys are tied to that address.',
             'If login fails, say whether you completed payment, which product slug you bought, and any SmartScreen or antivirus blockers.',
-            'For wrong tier purchased, say whether you bought Lite or Pro before asking for a swap. See the <a href="/products/warframe-hacks/">products hub</a> first.',
+            'For wrong tier purchased, say whether you bought Lite or Pro before asking for a swap. See the <a href="/products/fc27-cheats/">products hub</a> first.',
           ],
         },
         {
@@ -696,23 +696,23 @@ export const en: Translations = {
   },
   faq: {
     eyebrow: 'FAQ',
-    title: 'Warframe cheats FAQ: checkout, tiers, and ban risk',
+    title: 'FC 27 cheats FAQ: checkout, tiers, and ban risk',
     subtitle: 'Tiers, loader delivery, Windows reqs, and what can get you banned. Short answers, no fluff.',
     items: [
       {
         num: '01',
-        q: 'Where do I check if Warframe cheats are online?',
-        a: 'The live status banner is on buywarframecheats.net and in the status channel. Always check after a season patch, patch or Easy Anti-Cheat (EAC) update.',
+        q: 'Where do I check if FC 27 cheats are online?',
+        a: 'The live status banner and /status page are on buyfc27che-ts.org. Always check after a season patch or EA anti-cheat update.',
       },
       {
         num: '02',
         q: 'What happens after I buy?',
-        a: 'Your portal unlocks the loader, setup guide and config library via our secure checkout. Follow the guide before launching Warframe.',
+        a: 'Your portal unlocks the loader, setup guide and config library via our secure checkout. Follow the guide before launching EA Sports FC 27.',
       },
       {
         num: '03',
-        q: 'Can I get banned using third-party Warframe cheats?',
-        a: 'Yes—any modification carries risk. Easy Anti-Cheat (EAC), server-side checks and matchmaking enforcement keep evolving detection and reports. Read current status and accept the risk before use.',
+        q: 'Can I get banned using third-party FC 27 cheats?',
+        a: 'Yes—any modification carries risk. EA anti-cheat, server-side checks and matchmaking enforcement keep evolving detection and reports. Read current status and accept the risk before use.',
       },
       {
         num: '04',
@@ -727,17 +727,17 @@ export const en: Translations = {
       {
         num: '06',
         q: 'Where are products and utilities listed?',
-        a: 'Hack tiers, HWID Spoofer, account recovery and Skin preview live at buywarframecheats.net/products/warframe-hacks with feature lists and checkout via our partner.',
+        a: 'Hack tiers, HWID Spoofer, account recovery and Skin preview live at buyfc27che-ts.org/products/fc27-cheats with feature lists and checkout via our partner.',
       },
     ],
   },
   footer: {
-    tagline: 'Warframe cheats for PC: Lite ESP, Pro scripts, and utilities. Check status, then checkout at buywarframecheats.net',
+    tagline: 'FC 27 cheats for PC: Lite pitch reads, Pro finishing, and utilities. Check /status after patches, then checkout.',
     explore: 'Shop',
     exploreLinks: [
       { href: '/', label: 'What you can buy', ariaLabel: 'Features', scrollTarget: 'features' },
-      { href: '/products/warframe-hacks/pro/', label: 'Buy the Pro Warframe cheats', ariaLabel: 'Pro tools' },
-      { href: '/products/warframe-hacks/', label: 'Shop all products', ariaLabel: 'Products' },
+      { href: '/products/fc27-cheats/pro/', label: 'Buy the Pro FC 27 cheats', ariaLabel: 'Pro tools' },
+      { href: '/products/fc27-cheats/', label: 'Shop all products', ariaLabel: 'Products' },
       { href: '/reviews/', label: 'Buyer reviews', ariaLabel: 'Reviews' },
       { href: '/blog/', label: 'Buy guides & tier tips', ariaLabel: 'Blog' },
       { href: '/faq/', label: 'Pre-purchase FAQ', ariaLabel: 'FAQ' },
@@ -752,13 +752,13 @@ export const en: Translations = {
     about: {
       title: 'About Our Cheats Store',
       description:
-        'Meet the team behind buywarframecheats.net: Warframe Lite and Pro on PC, plus utilities, with honest guides and support after checkout.',
+        'Meet the team behind buyfc27che-ts.org: FC 27 Lite and Pro on PC, plus utilities, with honest guides and support after checkout.',
       sections: [
         {
           heading: 'Who we are',
           paragraphs: [
-            'Warframe Cheats (buywarframecheats.net) is a buyer-focused storefront for Warframe tools on PC. We publish feature comparisons, setup guides, and honest risk notes so you know what you are buying before checkout.',
-            'We are not affiliated with Digital Extremes. Product names here describe third-party software (ESP, aim help, utilities), not official game features.',
+            'FC 27 Cheats (buyfc27che-ts.org) is a buyer-focused storefront for EA Sports FC 27 tools on PC. We publish feature comparisons, setup guides, and honest risk notes so you know what you are buying before checkout.',
+            'We are not affiliated with EA Sports. Product names here describe third-party software (ESP, aim help, utilities), not official game features.',
           ],
         },
         {
@@ -773,14 +773,14 @@ export const en: Translations = {
           heading: 'How buying works',
           paragraphs: [
             'Use Get access on the homepage or product page to open checkout. You will complete payment on our partner checkout, then receive portal access for downloads. Keep your order confirmation email—support tickets ask for that order ID.',
-            'Not sure which tier to pick? Start with the feature comparison guide on the blog, the features guide for every module, or the pre-purchase FAQ. Buyer reviews on /reviews/ describe real setups on live Steel Path / Sorties and void fissures matches (ESP tuning, stream-proof overlays, spoofer workflows).',
+            'Not sure which tier to pick? Start with the feature comparison guide on the blog, the features guide for every module, or the pre-purchase FAQ. Buyer reviews on /reviews/ describe real setups on live Ultimate Team and Division Rivals matches (ESP tuning, stream-proof overlays, spoofer workflows).',
             'We do not sell loader files through unsolicited DMs or random download links. Only use files from your portal after checkout.',
           ],
         },
         {
-          heading: 'How we update after Warframe patches',
+          heading: 'How we update after EA Sports FC 27 patches',
           paragraphs: [
-            'season patch days and Easy Anti-Cheat (EAC) updates can disable modules until a new build ships. We post status on the homepage banner and in status channel when builds are online, testing, or offline.',
+            'Season patch days and EA anti-cheat updates can disable modules until a new build ships. We post notes on the homepage banner and /status when builds are online, testing, or offline.',
             'When the banner shows offline, do not launch modules. Wait for the updated loader and read the patch day checklist on the blog before you rejoin co-op or solo missions matches.',
             'Blog posts cover post-patch workflows: checking status, downloading the latest loader, loading conservative presets, and when HWID Spoofer or account recovery help applies after a ban.',
           ],
@@ -788,23 +788,23 @@ export const en: Translations = {
         {
           heading: 'Proof and self-serve answers',
           paragraphs: [
-            'The FAQ answers feature differences, ban risk, Windows/Warframe requirements, and what happens after checkout. The forum hosts buyer-style Q&A on ESP setup, aim smoothing, and utility choice—search there before opening a ticket.',
+            'The FAQ answers feature differences, ban risk, Windows/EA Sports FC 27 requirements, and what happens after checkout. The forum hosts buyer-style Q&A on ESP setup, aim smoothing, and utility choice—search there before opening a ticket.',
             'Product pages include gameplay screenshots updated for current seasons. Reviews are labeled by product (Pro, HWID Spoofer, account recovery, Skin preview) so you can read feedback relevant to your purchase.',
           ],
         },
         {
           heading: 'Support',
           paragraphs: [
-            'Loader errors, HWID Spoofer setup, and checkout questions go through Support tickets (linked on the Support page). Include your order ID, Windows build, Warframe session type, and a screenshot of any error text.',
-            'We aim to respond to loader and checkout tickets within one business day (Monday–Friday, UTC+5). On Warframe update days, read /status/ before you open a ticket—most “not working” reports are offline builds until we publish an update.',
+            'Loader errors, HWID Spoofer setup, and checkout questions go through Support tickets (linked on the Support page). Include your order ID, Windows build, EA Sports FC 27 session type, and a screenshot of any error text.',
+            'We aim to respond to loader and checkout tickets within one business day (Monday–Friday, UTC+5). On EA Sports FC 27 update days, read /status/ before you open a ticket—most “not working” reports are offline builds until we publish an update.',
             'For billing or refund policy questions, read the Terms of Sale first—then open a ticket if your case matches the supported refund criteria (fault on our side on a supported setup with the status banner online).',
           ],
         },
         {
           heading: 'Checkout partner & independence',
           paragraphs: [
-            'Payments and card processing run on our checkout partner’s domain—you leave buywarframecheats.net during purchase. We never store full card numbers on this marketing site; portal access and loader delivery happen after the partner confirms payment.',
-            'Warframe Cheats is not affiliated with Digital Extremes or Easy Anti-Cheat (EAC). Product names describe third-party software, not official in-game features.',
+            'Payments and card processing run on our checkout partner’s domain—you leave buyfc27che-ts.org during purchase. We never store full card numbers on this marketing site; portal access and loader delivery happen after the partner confirms payment.',
+            'FC 27 Cheats is not affiliated with EA Sports or EA anti-cheat. Product names describe third-party software, not official in-game features.',
           ],
         },
       ],
@@ -812,28 +812,28 @@ export const en: Translations = {
     brand: {
       title: 'Brand kit & link to us',
       description:
-        'Official buywarframecheats.net name, logo files, preferred anchor text, and citation URLs for reviews, affiliates, and partners.',
+        'Official buyfc27che-ts.org name, logo files, preferred anchor text, and citation URLs for reviews, affiliates, and partners.',
       sections: [
         {
           heading: 'Site identity',
           paragraphs: [
-            'Brand name: Warframe cheats (storefront on buywarframecheats.net). Canonical URL: https://buywarframecheats.net/ — always use HTTPS and the apex host (no www).',
-            'One-line description: Warframe PC cheats with Lite ESP/radar and Pro aimbot modules, live status after patches, and setup guides before checkout.',
-            'Primary pillar guides to cite: /blog/compare-warframe-hacks/ (comparison), /blog/use-codes/ (loader setup), /blog/ban-risk-official/ (Easy Anti-Cheat (EAC) risk), /faq/ (pre-purchase answers).',
+            'Brand name: FC 27 cheats (storefront on buyfc27che-ts.org). Canonical URL: https://buyfc27che-ts.org/ — always use HTTPS and the apex host (no www).',
+            'One-line description: EA Sports FC 27 PC tools with Lite pitch reads and Pro finishing—live /status notes after EA anti-cheat patches and setup guides before checkout.',
+            'Primary pillar guides to cite: /blog/compare-fc27-cheats/ (comparison), /blog/use-codes/ (loader setup), /blog/ban-risk-official/ (EA anti-cheat risk), /faq/ (pre-purchase answers).',
           ],
         },
         {
           heading: 'Preferred anchor text',
           paragraphs: [
-            'Use natural anchors: “Warframe Cheats”, “buywarframecheats.net”, “Warframe Lite and Pro guides”, or the exact article title you are referencing. Avoid misleading anchors such as “official Warframe” or “ban-proof forever”.',
-            'When linking to a product, point to /products/warframe-hacks/ or the specific tier page (Lite, Pro, utilities) rather than checkout gateways under /go/.',
+            'Use natural anchors: “FC 27 Cheats”, “buyfc27che-ts.org”, “FC 27 Lite and Pro guides”, or the exact article title you are referencing. Avoid misleading anchors such as “official EA Sports FC 27” or “ban-proof forever”.',
+            'When linking to a product, point to /products/fc27-cheats/ or the specific tier page (Lite, Pro, utilities) rather than checkout gateways under /go/.',
           ],
         },
         {
           heading: 'Logo assets',
           paragraphs: [
-            'Navbar mark: /brand/nav-gun-logo.png · Lotus wordmark: /brand/warframe-wordmark.png · Favicons: /logo.svg, /favicon-192.png, /apple-touch-icon.png. Hotlinking allowed; keep aspect ratio; do not recolor.',
-            'For dark backgrounds, use the default logo. Attribute as “Warframe Cheats (buywarframecheats.net)” when the logo appears in a review, comparison table, or partner page.',
+            'Navbar mark: /brand/nav-fc-logo.png · FC wordmark: /brand/fc27-wordmark.png · Favicons: /logo.svg, /favicon-192.png, /apple-touch-icon.png. Hotlinking allowed; keep aspect ratio; do not recolor.',
+            'For dark backgrounds, use the default logo. Attribute as “FC 27 Cheats (buyfc27che-ts.org)” when the logo appears in a review, comparison table, or partner page.',
           ],
         },
         {
@@ -846,7 +846,7 @@ export const en: Translations = {
         {
           heading: 'Partnership contact',
           paragraphs: [
-            'Review copies, comparison listings, and affiliate requests: email support@buywarframecheats.net with your site URL, audience, and planned anchor text. We do not pay for paid link schemes or PBN placements.',
+            'Review copies, comparison listings, and affiliate requests: email support@buyfc27che-ts.org with your site URL, audience, and planned anchor text. We do not pay for paid link schemes or PBN placements.',
             'If you publish a hands-on review, mention /reviews/ so buyers can find your write-up when we syndicate quotes.',
           ],
         },
@@ -855,12 +855,12 @@ export const en: Translations = {
     privacy: {
       title: 'Privacy Policy — Data, Cookies & Checkout',
       description:
-        'Privacy policy for buywarframecheats.net: how we handle cookies, analytics, Support tickets, checkout partners, data retention and your rights as a shopper.',
+        'Privacy policy for buyfc27che-ts.org: how we handle cookies, analytics, Support tickets, checkout partners, data retention and your rights as a shopper.',
       sections: [
         {
           heading: 'Scope',
           paragraphs: [
-            'This privacy policy covers buywarframecheats.net—the marketing site, guides, and product pages. It does not govern third-party checkout, payment processing, or your buyer portal; those services have their own policies when you leave our domain.',
+            'This privacy policy covers buyfc27che-ts.org—the marketing site, guides, and product pages. It does not govern third-party checkout, payment processing, or your buyer portal; those services have their own policies when you leave our domain.',
             'Last updated: October 2026. We may revise this page when our analytics or support tools change; material updates will be reflected in the date above.',
           ],
         },
@@ -869,7 +869,7 @@ export const en: Translations = {
           paragraphs: [
             'When Google Analytics is enabled, we may receive aggregated metrics such as pages viewed, referral source, device category, browser, and approximate geography. We use this to see which buy guides and product pages help shoppers—not to build individual advertising profiles on this site.',
             'If you open a live support ticket, we see what you send there: Support username, message text, attachments you choose to upload, and any order ID or email you provide for billing lookup.',
-            'We do not ask for your Warframe account password on buywarframecheats.net. We do not store payment card numbers, CVV codes, or full billing addresses on this domain.',
+            'We do not ask for your EA Sports FC 27 account password on buyfc27che-ts.org. We do not store payment card numbers, CVV codes, or full billing addresses on this domain.',
           ],
         },
         {
@@ -890,7 +890,7 @@ export const en: Translations = {
           paragraphs: [
             'Analytics cookies (when enabled) measure traffic volume. You can block or delete cookies in your browser; the site remains readable without them.',
             'We store theme preference (light or dark) in local storage so your choice persists between visits. That value stays on your device unless you clear site data.',
-            'We do not use advertising cookies on buywarframecheats.net for retargeting across unrelated websites.',
+            'We do not use advertising cookies on buyfc27che-ts.org for retargeting across unrelated websites.',
           ],
         },
         {
@@ -903,7 +903,7 @@ export const en: Translations = {
         {
           heading: 'Security',
           paragraphs: [
-            'buywarframecheats.net is served over HTTPS. Do not send payment details or portal passwords through Support tickets; use the official checkout and portal only.',
+            'buyfc27che-ts.org is served over HTTPS. Do not send payment details or portal passwords through Support tickets; use the official checkout and portal only.',
           ],
         },
         {
@@ -917,40 +917,40 @@ export const en: Translations = {
           heading: 'Your choices and rights',
           paragraphs: [
             'You can opt out of analytics cookies via browser settings or extensions. For portal or billing data held by the checkout provider, contact that provider using the links in your order email.',
-            'For privacy questions about buywarframecheats.net or Support tickets, open a ticket from the Support page. For purchase disputes, see the Terms of Sale.',
+            'For privacy questions about buyfc27che-ts.org or Support tickets, open a ticket from the Support page. For purchase disputes, see the Terms of Sale.',
           ],
         },
         {
           heading: 'Children',
           paragraphs: [
-            'buywarframecheats.net is not directed at children under 13, and we do not knowingly collect personal information from children. Warframe is rated for mature audiences; purchasers must comply with Warframe account and local age rules.',
+            'buyfc27che-ts.org is not directed at children under 13, and we do not knowingly collect personal information from children. EA Sports FC 27 is rated for mature audiences; purchasers must comply with EA Sports FC 27 account and local age rules.',
           ],
         },
       ],
     },
     terms: {
-      title: 'Warframe Cheats Terms of Sale',
+      title: 'FC 27 Cheats Terms of Sale',
       description:
-        'Rules for purchasing Warframe hack licenses on buywarframecheats.net—delivery, personal use, refunds, ban risk and acceptable product use.',
+        'Rules for purchasing FC 27 tool licenses on buyfc27che-ts.org—delivery, personal use, refunds, ban risk and acceptable product use.',
       sections: [
         {
           heading: 'Agreement',
           paragraphs: [
-            'Last updated: September 2026. By using buywarframecheats.net or completing checkout for any product listed here, you agree to these Terms & Conditions and our Privacy Policy.',
+            'Last updated: September 2026. By using buyfc27che-ts.org or completing checkout for any product listed here, you agree to these Terms & Conditions and our Privacy Policy.',
           ],
         },
         {
           heading: 'What you purchase',
           paragraphs: [
-            'We sell access to Warframe combat packages and utility tools (HWID Spoofer, account recovery, Skin preview / Unlock All) delivered through a portal and loader for the Warframe on Windows.',
-            'Feature lists on each product page describe what is included at the time of purchase. Modules can change when Warframe or Easy Anti-Cheat (EAC) updates.',
+            'We sell access to EA Sports FC 27 combat packages and utility tools (HWID Spoofer, account recovery, Skin preview / Unlock All) delivered through a portal and loader for the EA Sports FC 27 on Windows.',
+            'Feature lists on each product page describe what is included at the time of purchase. Modules can change when EA Sports FC 27 or EA anti-cheat updates.',
           ],
         },
         {
           heading: 'Checkout and delivery',
           paragraphs: [
-            'Payment and license delivery run on external checkout pages. buywarframecheats.net does not process or store payment card numbers.',
-            'After purchase, use the portal linked from your order flow to download the current loader and setup guide before launching Warframe.',
+            'Payment and license delivery run on external checkout pages. buyfc27che-ts.org does not process or store payment card numbers.',
+            'After purchase, use the portal linked from your order flow to download the current loader and setup guide before launching EA Sports FC 27.',
           ],
         },
         {
@@ -962,15 +962,15 @@ export const en: Translations = {
         {
           heading: 'Refunds and purchases',
           paragraphs: [
-            'All sales are final once checkout completes. We do not refund change-of-mind purchases, account bans, Easy Anti-Cheat (EAC) or account restrictions, or issues caused by ignoring setup guides or running modules while the status banner shows offline.',
-            'If the product does not work as described on a supported setup—Warframe on Windows 10/11, current loader from the portal, and the live status banner showing online when you started—open a ticket on our Support. Include your order ID, Windows version, Warframe build, and screenshots or exact error text from the loader.',
+            'All sales are final once checkout completes. We do not refund change-of-mind purchases, account bans, EA anti-cheat or account restrictions, or issues caused by ignoring setup guides or running modules while the status banner shows offline.',
+            'If the product does not work as described on a supported setup—EA Sports FC 27 on Windows 10/11, current loader from the portal, and the live status banner showing online when you started—open a ticket on our Support. Include your order ID, Windows version, EA Sports FC 27 build, and screenshots or exact error text from the loader.',
             'We may, at our discretion, offer a fix, replacement access, or partial/full refund when we confirm a fault on our side. We are not obligated to approve every request.',
           ],
         },
         {
           heading: 'Availability and risk',
           paragraphs: [
-            'Third-party tools for Warframe can conflict with game updates and Easy Anti-Cheat (EAC) patches. Matchmaking enforcement may take action against accounts. You use this software at your own risk, including possible bans.',
+            'Third-party tools for EA Sports FC 27 can conflict with game updates and EA anti-cheat patches. Matchmaking enforcement may take action against accounts. You use this software at your own risk, including possible bans.',
             'Check the homepage status banner before every session. Do not join servers while modules are offline or misaligned after a patch.',
           ],
         },
@@ -989,31 +989,31 @@ export const en: Translations = {
       ],
     },
     support: {
-      title: 'Warframe Cheats live support',
+      title: 'FC 27 Cheats live support',
       description:
-        'Get live support for Warframe loader errors, HWID Spoofer setup and checkout questions at buywarframecheats.net.',
+        'Get live support for EA Sports FC 27 loader errors, HWID Spoofer setup and checkout questions at buyfc27che-ts.org.',
       sections: [
         {
           heading: 'Before you open a ticket',
           paragraphs: [
-            'Check the live status banner on the homepage and in the status channel—especially after a Warframe update or game patch. If status is offline, wait for the new build instead of forcing an old loader.',
+            'Check the live status banner on the homepage and /status page—especially after a EA Sports FC 27 update or title update. If status is offline, wait for the new build instead of forcing an old loader.',
             'Download the loader only from your buyer portal (linked in your order email). Do not run files from DMs, YouTube links, or forum attachments.',
-            'Have your checkout order ID, Windows version (10 or 11), Warframe build, and a screenshot of the exact error ready. Redact unrelated personal info from screenshots when possible.',
+            'Have your checkout order ID, Windows version (10 or 11), EA Sports FC 27 build, and a screenshot of the exact error ready. Redact unrelated personal info from screenshots when possible.',
           ],
         },
         {
           heading: 'Loader and in-game issues',
           paragraphs: [
-            'Start the loader before Warframe, use the setup guide tier for your purchase, and test on a private or offline practice or Simulacrum with conservative ESP ranges and aim smoothing.',
-            'If Easy Anti-Cheat (EAC) shows “failed to initialize,” read the Security errors guide on the blog first—many cases are driver or overlay conflicts, not a ban. Include whether the issue started right after a patch.',
-            'For aimbot or ESP tuning, say which loadout and server type (Steel Path / Sorties and void fissures, co-op missions matches) you use. Staff can suggest portal presets; they cannot guarantee ban immunity.',
+            'Start the loader before EA Sports FC 27, use the setup guide tier for your purchase, and test on a private or offline practice or Squad Battles with conservative ESP ranges and aim smoothing.',
+            'If EA anti-cheat shows “failed to initialize,” read the Security errors guide on the blog first—many cases are driver or overlay conflicts, not a ban. Include whether the issue started right after a patch.',
+            'For aimbot or ESP tuning, say which loadout and server type (Ultimate Team and Division Rivals, online matches) you use. Staff can suggest portal presets; they cannot guarantee ban immunity.',
           ],
         },
         {
           heading: 'HWID Spoofer and utilities',
           paragraphs: [
-            'HWID tickets: note whether you are on a fresh Warframe account, if Easy Anti-Cheat (EAC) flagged hardware, and whether you ran the compatibility scan from the spoofer guide. Follow cleanup steps before relaunching Warframe.',
-            'account recovery tickets: describe ban type (Warframe account, Easy Anti-Cheat (EAC), live match restrictions) and what appeal steps you already tried. account recovery tools organize cases—they do not automatically remove bans.',
+            'HWID tickets: note whether you are on a fresh EA Sports FC 27 account, if EA anti-cheat flagged hardware, and whether you ran the compatibility scan from the spoofer guide. Follow cleanup steps before relaunching EA Sports FC 27.',
+            'account recovery tickets: describe ban type (EA Sports FC 27 account, EA anti-cheat, live match restrictions) and what appeal steps you already tried. account recovery tools organize cases—they do not automatically remove bans.',
             'Skin preview tickets: confirm you purchased the utility or Pro that includes it, and whether the issue is preview-only (client-side) versus a loader error.',
           ],
         },
@@ -1036,7 +1036,7 @@ export const en: Translations = {
           heading: 'What to expect from support',
           paragraphs: [
             'Tickets are answered in Support when staff are online—peak times follow EU and US evenings. One ticket per issue keeps threads clear; bump only after 24 hours with new logs if nothing changed.',
-            'We do not provide ban guarantees, server unbans, or instructions to evade Warframe rules. We help with loader delivery, setup, and product behavior described on buywarframecheats.net.',
+            'We do not provide ban guarantees, server unbans, or instructions to evade EA Sports FC 27 rules. We help with loader delivery, setup, and product behavior described on buyfc27che-ts.org.',
           ],
         },
       ],
@@ -1046,9 +1046,9 @@ export const en: Translations = {
     skipLink: 'Skip to main content',
     browseCheats: 'Get access',
     browseCheatsMobile: 'Get access',
-    homeAria: 'Warframe Cheats home',
-    checkoutAria: 'Get access to Warframe cheats',
-    discordAria: 'Join Warframe cheats community',
+    homeAria: 'FC 27 Cheats home',
+    checkoutAria: 'Get access to FC 27 cheats',
+    discordAria: 'Join FC 27 cheats community',
     menuOpen: 'Open menu',
     menuClose: 'Close menu',
     themeLight: 'Switch to light mode',

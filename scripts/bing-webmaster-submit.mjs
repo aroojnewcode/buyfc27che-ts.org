@@ -15,14 +15,14 @@ if (!apiKey) {
   process.exit(0);
 }
 
-const origin = (process.env.SITE_ORIGIN || 'https://buywarframecheats.net').replace(/\/$/, '');
+const origin = (process.env.SITE_ORIGIN || 'https://buyfc27che-ts.org').replace(/\/$/, '');
 const strict = process.env.BING_SUBMIT_STRICT === '1' || process.env.BING_SUBMIT_STRICT === 'true';
 const dist = path.join(process.cwd(), 'dist');
 const maxUrls = Number(process.env.BING_SUBMIT_MAX_URLS || 10);
 
 const urls = collectSitemapUrls(dist, maxUrls);
 if (urls.length === 0) {
-  urls.push(`${origin}/`, `${origin}/products/warframe-hacks/`, `${origin}/blog/`);
+  urls.push(`${origin}/`, `${origin}/products/fc27-cheats/`, `${origin}/blog/`);
 }
 
 const endpoint = `https://ssl.bing.com/webmaster/api.svc/json/SubmitUrl?apikey=${encodeURIComponent(apiKey)}`;
@@ -56,7 +56,7 @@ for (const pageUrl of urls.slice(0, maxUrls)) {
 }
 
 if (ok === 0 && failed > 0) {
-  console.log('bing-webmaster-submit: verify https://buywarframecheats.net/ in Bing Webmaster Tools first, then retry.');
+  console.log('bing-webmaster-submit: verify https://buyfc27che-ts.org/ in Bing Webmaster Tools first, then retry.');
   if (strict) process.exit(1);
 }
 console.log(`bing-webmaster-submit: submitted ${ok}/${urls.length} URL(s).`);
